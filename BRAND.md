@@ -57,6 +57,26 @@ Kanal ini kanal data: grafik, statistik, dan diagram **dibentuk dari nilai data 
 
 Setiap video ditutup dengan adegan ajakan interaktif untuk mendukung kanal: maskot pose **senang**, banner "SUPPORT KANAL INI", kalimat ajakan "Satu follow dan satu share darimu membuat kanal edukasi ini tetap hidup dan gratis.", lalu dua tombol bergaya antarmuka platform: pil **FOLLOW** amber dengan ikon lonceng dan pil **BAGIKAN** putih dengan ikon panah berbagi, keduanya beranimasi seolah ditekan (maskot menunjuk, tombol memantul). Blok sosial media tetap tampil di bawah. Ajakan bersifat undangan, bukan paksaan atau clickbait; tidak ada janji imbalan.
 
+## Desain Suara (dikunci Adryan 2026-12-04)
+
+Video tidak boleh terasa datar: setiap video memakai musik latar dan efek suara pada titik titik gerak. Perpustakaan efek resmi ada di `video/public/sfx/` (disintesis program oleh `tools/build_sfx.py`, bebas lisensi):
+
+| Efek | Berkas | Dipakai pada |
+|---|---|---|
+| Whoosh | `whoosh.wav` | transisi Sapuan Amber |
+| Whoosh Bulu | `whoosh-bulu.wav` | transisi Usapan Bulu |
+| Geser Kertas | `geser-kertas.wav` | transisi Geser Papan |
+| Pop | `pop.wav` | banner dan teks yang muncul |
+| Ding | `ding.wav` | sorotan angka dan poin penting |
+| Koin | `koin.wav` | momen uang, dividen, cuan |
+| Naik | `naik.wav` | data baik, grafik naik |
+| Turun | `turun.wav` | data buruk, grafik jatuh |
+| Klik | `klik.wav` | tombol dan elemen antarmuka |
+| Lonceng | `lonceng.wav` | penutup CTA (follow) |
+| Musik Latar | `musik-latar.wav` | bed musik tenang 16 detik, di-loop, volume rendah di bawah narasi (±0,15) |
+
+Aturan: storyboard tertulis wajib mencantumkan isyarat efek suara per beat (gerak tanpa suara adalah cacat produksi); efek tidak boleh menutupi narasi; musik latar selalu hadir kecuali beat hening yang disengaja untuk penekanan.
+
 ## Transisi Khas (aset brand)
 
 Perpustakaan transisi tersimpan di repo sebagai komponen resmi dan dipakai ulang di semua video: **Sapuan Amber** (strip banner menyapu layar), **Usapan Bulu** (sapuan berbentuk bulu maskot), **Geser Papan** (panel papan tulis bergeser), **Dorong Maskot** (zoom lembut mengikuti maskot). Setiap transisi baru harus lolos penilaian Adryan sebelum masuk perpustakaan.
