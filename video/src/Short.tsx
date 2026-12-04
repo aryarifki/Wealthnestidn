@@ -124,74 +124,45 @@ const HookAOpening: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
-/* ---------- Caption gaya referensi TikTok @aimasukptn (ditetapkan Adryan 2026-12-04):
-   pill gelap membulat, font Baloo tebal sentence-case, kata kunci berwarna amber.
-   Menggantikan Caption C yang garis progresnya bertubrukan dengan elemen visual. */
-const HIGHLIGHTS: Record<number, string[]> = {
-  3: ["sakit fisik"],
-  4: ["dua kali lipat"],
-  5: ["tiga menit", "menekan tombol jual"],
-  6: ["rasa sakitnya berhenti"],
+/* ---------- Caption karaoke kata-per-kata (gaya referensi TikTok @aimasukptn,
+   dikoreksi Adryan 2026-12-04 17:18): SATU kata tampil bergantian tersinkron
+   dengan suara, bukan satu kalimat penuh, supaya ruang visual tetap lega.
+   Kata kunci berwarna amber. Waktu dari props.words (teks naskah + timing whisper). */
+const WORD_HL: Record<number, string[]> = {
+  3: ["sakit", "fisik"],
+  4: ["dua", "kali", "lipat"],
+  5: ["tiga", "menit", "menekan", "tombol", "jual"],
+  6: ["rasa", "sakitnya", "berhenti"],
   7: ["pulih"],
   8: ["permanen"],
   9: ["tulis"],
   10: ["baca"],
-  11: ["rencanamu", "bukan jarimu"],
+  11: ["rencanamu", "bukan", "jarimu"],
 };
 
-const renderCaptionText = (text: string, phrases: string[]) => {
-  if (!phrases.length) return text;
-  const lower = text.toLowerCase();
-  const segs: { t: string; hl: boolean }[] = [];
-  let i = 0;
-  while (i < text.length) {
-    const hit = phrases
-      .filter((p) => lower.startsWith(p.toLowerCase(), i))
-      .sort((a, b) => b.length - a.length)[0];
-    if (hit) {
-      segs.push({ t: text.slice(i, i + hit.length), hl: true });
-      i += hit.length;
-    } else {
-      let next = text.length;
-      for (const p of phrases) {
-        const at = lower.indexOf(p.toLowerCase(), i + 1);
-        if (at !== -1 && at < next) next = at;
-      }
-      segs.push({ t: text.slice(i, next), hl: false });
-      i = next;
-    }
-  }
-  return segs.map((sg, k) =>
-    sg.hl ? (
-      <span key={k} style={{ color: "#ffc24d", fontWeight: 800 }}>
-        {sg.t}
-      </span>
-    ) : (
-      <span key={k}>{sg.t}</span>
-    ),
-  );
-};
-
-const CaptionBaru: React.FC<{ captions: Caption[] }> = ({ captions }) => {
+const CaptionKaraoke: React.FC<{ words: WordT[] }> = ({ words }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
-  const idx = captions.findIndex((c) => t >= c.start && t < c.end);
-  // Lewati hook (0-1), kartu judul (2), dan kalimat penutup (terakhir, punya kartu sendiri)
-  if (idx < 3 || idx === captions.length - 1) return null;
-  const active = captions[idx];
+  const wi = words.findIndex((w) => t >= w.start && t < w.end + 0.1);
+  if (wi < 0) return null;
+  const w = words[wi];
+  // Lewati hook (cap 0-1), kartu judul (2), dan penutup (12, punya kartu sendiri)
+  if (w.cap < 3 || w.cap > 11) return null;
+  const clean = w.text.toLowerCase().replace(/[^a-z]/g, "");
+  const hl = (WORD_HL[w.cap] ?? []).includes(clean);
   const pop = spring({
-    frame: frame - Math.round(active.start * fps),
+    frame: frame - Math.round(w.start * fps),
     fps,
-    config: { damping: 14, mass: 0.6 },
+    config: { damping: 12, mass: 0.5 },
   });
   return (
     <div
       style={{
         position: "absolute",
-        left: 64,
-        right: 64,
-        bottom: 250,
+        left: 0,
+        right: 0,
+        bottom: 290,
         zIndex: 25,
         display: "flex",
         justifyContent: "center",
@@ -200,21 +171,19 @@ const CaptionBaru: React.FC<{ captions: Caption[] }> = ({ captions }) => {
       <div
         style={{
           backgroundColor: "rgba(30,26,23,0.88)",
-          borderRadius: 30,
-          padding: "30px 44px",
-          maxWidth: 930,
+          borderRadius: 28,
+          padding: "24px 46px",
           fontFamily: "Baloo",
-          fontWeight: 700,
-          fontSize: 55,
-          lineHeight: 1.28,
-          color: "#fff8ec",
-          textAlign: "center",
+          fontWeight: 800,
+          fontSize: 88,
+          lineHeight: 1.1,
+          color: hl ? "#ffc24d" : "#fff8ec",
           boxShadow: "0 18px 44px rgba(30,26,23,0.28)",
           opacity: pop,
-          transform: `scale(${0.94 + pop * 0.06}) translateY(${(1 - pop) * 16}px)`,
+          transform: `scale(${0.82 + pop * 0.18}) translateY(${(1 - pop) * 14}px)`,
         }}
       >
-        {renderCaptionText(active.text, HIGHLIGHTS[idx] ?? [])}
+        {w.text}
       </div>
     </div>
   );
@@ -386,7 +355,7 @@ export const Short: React.FC<ShortProps> = (props) => {
         }}
       />
 
-      <CaptionBaru captions={caps} />
+      <CaptionKaraoke words={props.words} />
 
       {/* batang progres */}
       <div
