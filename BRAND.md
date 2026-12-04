@@ -17,6 +17,7 @@ Disahkan Adryan pada 2026-12-04 malam lewat rangkaian keputusan gaya baru (refer
 - Aset pose transparan di `video/public/`: `maskot-jelaskan.png` (satu sayap menunjuk ke atas, satu terbuka), `maskot-pikir.png` (sayap di dagu), `maskot-senang.png` (dua sayap terangkat), `maskot-tunjuk.png` (menunjuk ke samping, untuk adegan data). Pose baru dibuat dari referensi yang sama di latar hijau polos lalu dibuang latarnya; jangan mengganti rupa karakter.
 - **Animasi tingkat 1 (standar semua adegan):** gerakan berbasis pose di Remotion: meluncur masuk/keluar, melayang lembut, pop membesar, miring ringan, dan potongan ganti pose mengikuti ketukan narasi.
 - **Animasi tingkat 2 (khusus pembuka dan penutup):** klip gerak cair dari pose diam lewat Google Flow (akun amadryanrifky@gmail.com), dipakai hemat karena memakan kredit dan rupa bisa bergeser antar klip.
+- **Kehadiran selektif (ditetapkan Adryan 2026-12-04):** maskot TIDAK wajib muncul di setiap adegan. Ia tampil hanya pada beat yang membutuhkan presenter, penjelas, atau reaksi (pembuka, transisi bab, penekanan, penutup CTA). Adegan data dan visual isi boleh berdiri sendiri tanpa maskot.
 
 ## Bahasa Visual Adegan
 
@@ -52,7 +53,7 @@ Perpustakaan transisi tersimpan di repo sebagai komponen resmi dan dipakai ulang
 
 ## Sampul / Thumbnail
 
-Setiap video wajib punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Template sampul mengikuti gaya versi 2 (maskot profesor + banner amber + teks raksasa tinta hijau), kanvas 1080x1920 untuk vertikal dan 1280x720 untuk video panjang, teks maksimal ±7 kata, satu elemen dominan. Penerapan per platform mengikuti aturan versi 1 (Instagram diunggah saat publish, YouTube Shorts dan TikTok dipilih dari bingkai di aplikasi, Facebook dari bingkai awal).
+Setiap video wajib punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Template sampul mengikuti gaya versi 2 (maskot profesor + banner amber + teks raksasa tinta hijau), kanvas 1080x1920 untuk vertikal dan 1280x720 untuk video panjang, teks maksimal ±7 kata, satu elemen dominan. **Judul sampul memakai Archivo Black ukuran raksasa agar benar benar tebal terbaca; maskot tampil besar dan terangkat mengisi bidang bawah sampai tengah bingkai; dilarang menyisakan ruang kosong besar yang mengganggu di tengah sampul.** Penerapan per platform mengikuti aturan versi 1 (Instagram diunggah saat publish, YouTube Shorts dan TikTok dipilih dari bingkai di aplikasi, Facebook dari bingkai awal).
 
 ## Aturan Produksi
 
