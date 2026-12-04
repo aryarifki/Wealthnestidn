@@ -57,6 +57,8 @@ Kanal ini kanal data: grafik, statistik, dan diagram **dibentuk dari nilai data 
 
 Setiap video ditutup dengan adegan ajakan interaktif untuk mendukung kanal: maskot pose **senang**, banner "SUPPORT KANAL INI", kalimat ajakan "Satu follow dan satu share darimu membuat kanal edukasi ini tetap hidup dan gratis.", lalu dua tombol bergaya antarmuka platform: pil **FOLLOW** amber dengan ikon lonceng dan pil **BAGIKAN** putih dengan ikon panah berbagi, keduanya beranimasi seolah ditekan (maskot menunjuk, tombol memantul). Blok sosial media tetap tampil di bawah. Ajakan bersifat undangan, bukan paksaan atau clickbait; tidak ada janji imbalan.
 
+**Voice over penutup (dikunci dari produksi #2, 2026-12-05):** adegan penutup WAJIB bersuara dengan kalimat baku "Kalau video ini bermanfaat, follow akun ini dan bagikan ke temanmu." Kalimat ini TIDAK dirender sebagai klip terpisah: ia ditulis menyatu di ujung naskah utama dan dirender dalam SATU tarikan bersama seluruh narasi, lalu segmen ekornya dipotong untuk adegan penutup, supaya suara dan intonasinya identik dengan narasi utama (render terpisah terbukti mengubah intonasi dan tempo). Efek klik dipaskan ke kata "follow" di dalam kalimat itu.
+
 ## Desain Suara (dikunci Adryan 2026-12-04)
 
 Video tidak boleh terasa datar: setiap video memakai musik latar dan efek suara pada titik titik gerak. Perpustakaan efek resmi ada di `video/public/sfx/` (disintesis program oleh `tools/build_sfx.py`, bebas lisensi):
@@ -85,12 +87,22 @@ Perpustakaan transisi tersimpan di repo sebagai komponen resmi dan dipakai ulang
 
 Setiap video wajib punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Template sampul mengikuti gaya versi 2 (maskot profesor + banner amber + teks raksasa tinta hijau), kanvas 1080x1920 untuk vertikal dan 1280x720 untuk video panjang, teks maksimal ±7 kata, satu elemen dominan. **Judul sampul memakai Archivo Black ukuran raksasa agar benar benar tebal terbaca; maskot tampil besar dan terangkat mengisi bidang bawah sampai tengah bingkai; dilarang menyisakan ruang kosong besar yang mengganggu di tengah sampul.** Penerapan per platform mengikuti aturan versi 1 (Instagram diunggah saat publish, YouTube Shorts dan TikTok dipilih dari bingkai di aplikasi, Facebook dari bingkai awal).
 
+## Standar Gerak (dikunci dari produksi #2, 2026-12-05)
+
+Panel Flow adalah PANGGUNG, bukan video itu sendiri. Video yang hanya memajang panel diam dengan zoom lambat adalah cacat produksi (slideshow), bukan gaya channel ini. Yang membuat video hidup adalah lapisan gerak penjelas di atas panel, meniru bahasa dua referensi yang ditetapkan Adryan (Saham dari Nol di YouTube dan @galihry.id di TikTok):
+
+1. **Kamera berarah** di setiap panel: dorongan masuk atau geser menuju titik fokus adegan dengan easing, bukan zoom datar satu arah.
+2. **Elemen penjelas beranimasi per beat narasi**: panah yang menggambar dirinya, koin atau confetti yang jatuh, lencana angka yang muncul di kalimatnya, daftar centang bergaya papan tulis yang terbangun baris demi baris, garis data yang terbentuk, titik ujung yang berdenyut. Setiap kalimat punya gerak penjelasnya sendiri.
+3. **Maskot hidup**: meluncur masuk dengan spring, lalu melayang dan miring halus selama tampil. Maskot diam sebagai gambar tempel tidak diterima.
+4. **Transisi penutup potong**: perpindahan adegan besar memakai bahasa perpustakaan transisi (Usapan Bulu, Sapuan Amber, Geser Papan, Dorong Maskot) dalam bentuk penutup yang meluncur menutupi layar; potongan adegan terjadi tepat saat layar tertutup penuh, lalu penutup meluncur keluar. Strip tipis yang melesat tanpa menutup potongan tidak diterima. Lapisan transisi harus dirender DI ATAS kedua adegan yang disambungnya.
+5. **Sinkronisasi dari timing kata asli**: semua timing adegan dan elemen diambil dari timing kata ASR atas render narasi FINAL, bukan dari perkiraan jumlah kata (penyelarasan hitung kata terbukti bergeser ±1 detik di ekor naskah). Elemen penjelas bertahan sampai kalimat yang dijelaskannya selesai diucapkan; urutan kemunculan elemen mengikuti urutan narasi persis.
+
 ## Aturan Produksi
 
 1. Tidak ada segmen dengan latar kosong; setiap beat punya visual isi.
 2. Caption tidak menutupi maskot atau subjek data utama.
 3. Adegan berjalan seirama kalimat yang diucapkan (pemetaan per kalimat dari timing caption).
-4. Sebelum render final: cek still di tiap pergantian adegan. Sebelum unggah: dengarkan dan ASR-cek narasi.
+4. Sebelum render final: cek still di tiap pergantian adegan DAN di titik tengah setiap transisi (penutup harus menutupi layar penuh di titik potong). Sebelum unggah: dengarkan dan ASR-cek narasi.
 5. Konten edukasi, bukan rekomendasi. Topik sensitif dibahas dengan empati dan mekanisme, tanpa menghakimi.
 6. Sampul rancangan dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun.
 7. Adegan data hanya dari data bersumber (aturan Visual Data); bila data belum tersedia, adegan ditunda, bukan diisi angka karangan.
