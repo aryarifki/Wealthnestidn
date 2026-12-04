@@ -31,9 +31,9 @@ Setiap beat narasi digambarkan oleh adegan animasi, bukan teks diam di latar kos
 
 ## Lapisan Teks
 
-- **Hook A, Rapi Jakarta:** informatif dan bersih. **Hook B, Kinetik Archivo:** hook utama untuk pembuka keras, kata muncul satu per satu, kata kunci terakhir emas. **Hook C, Serif Sinematik:** topik reflektif dan penutup.
-- **Caption B, Pop per Kata (utama):** karaoke per kata mengikuti timing whisper; kata aktif emas dan membesar. Token sambung seperti "mu", "nya", "ku" wajib digabung ke kata sebelumnya.
-- **Caption A, Pil Emas:** segmen tenang atau kutipan. **Caption C, Garis Tipis:** segmen minimal dan elegan.
+- **Hook A, Rapi Jakarta (UTAMA, dipilih Adryan 2026-12-04):** hook pembuka semua video; Jakarta 800 krem rata kiri di latar emerald polos, batang emas tumbuh di atas teks. **Hook B, Kinetik Archivo:** varian untuk pembuka yang lebih keras, kata muncul satu per satu, kata kunci terakhir emas. **Hook C, Serif Sinematik:** topik reflektif dan penutup.
+- **Caption C, Garis Tipis (SUBTITLE UTAMA, dipilih Adryan 2026-12-04):** subtitle resmi di dalam video; Space Grotesk 500 kapital berjarak huruf, krem, di tengah bawah, dengan garis progres emas per kalimat di atasnya. Teks subtitle selalu dari naskah, bukan token whisper.
+- **Caption B, Pop per Kata:** varian penekanan, karaoke per kata mengikuti timing whisper; kata aktif emas dan membesar. Token sambung seperti "mu", "nya", "ku" wajib digabung ke kata sebelumnya. **Caption A, Pil Emas:** varian segmen tenang atau kutipan.
 - **Header standar:** logo 80px sudut kiri atas + "WEALTHNEST IDN" Jakarta 800 emas, selalu tampil di luar adegan hook.
 
 ## Aturan Produksi

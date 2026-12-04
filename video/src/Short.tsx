@@ -20,9 +20,10 @@ import {
 
 /**
  * Template Short Wealthnest — dibangun dari BRAND.md (Brand Lab 2026-12-04).
- * Struktur: Hook Kinetik Archivo -> transisi geser emas -> adegan visual isi
- * per kalimat (pemetaan dari timing caption) -> caption karaoke per kata ->
- * kartu penutup. Narasi menentukan durasi total.
+ * Struktur: Hook A Rapi Jakarta (pilihan Adryan) -> transisi geser emas ->
+ * adegan visual isi per kalimat (pemetaan dari timing caption) -> subtitle
+ * Caption C Garis Tipis (pilihan Adryan) -> kartu penutup.
+ * Narasi menentukan durasi total.
  */
 
 const GOLD = "#e3b341";
@@ -73,94 +74,98 @@ const Header: React.FC = () => (
   </div>
 );
 
-/* ---------- Hook kinetik (Hook B): kata memantul satu per satu ---------- */
-const HookKinetic: React.FC<{ words: WordT[] }> = ({ words }) => {
+/* ---------- Hook utama (Hook A, Rapi Jakarta): pilihan Adryan 2026-12-04 ---------- */
+const HookAOpening: React.FC<{ text: string }> = ({ text }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const sp = spring({ frame, fps, config: { damping: 16, mass: 0.8 } });
+  const barW = interpolate(frame, [6, 26], [0, 120], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
   return (
-    <div style={{ position: "absolute", left: 72, right: 72, top: 400 }}>
+    <AbsoluteFill style={{ backgroundColor: "#07271e" }}>
       <div
         style={{
-          fontFamily: "Archivo",
-          fontSize: 88,
-          lineHeight: 1.14,
-          textTransform: "uppercase",
-          color: "#ffffff",
+          position: "absolute",
+          left: 72,
+          right: 72,
+          top: 620,
+          transform: `translateY(${(1 - sp) * 60}px)`,
         }}
       >
-        {words.map((w, i) => {
-          const s = spring({
-            frame: frame - F(w.start),
-            fps,
-            config: { damping: 11, mass: 0.55 },
-          });
-          const isLast = i === words.length - 1;
-          return (
-            <span
-              key={i}
-              style={{
-                display: "inline-block",
-                marginRight: 22,
-                opacity: s,
-                transform: `scale(${0.55 + s * 0.45}) translateY(${(1 - s) * 26}px)`,
-                color: isLast ? GOLD : "#ffffff",
-              }}
-            >
-              {w.text.replace(".", "")}
-              {isLast ? "." : ""}
-            </span>
-          );
-        })}
+        <div
+          style={{
+            width: barW,
+            height: 10,
+            backgroundColor: GOLD,
+            marginBottom: 40,
+          }}
+        />
+        <div
+          style={{
+            fontFamily: "Jakarta",
+            fontWeight: 800,
+            fontSize: 86,
+            lineHeight: 1.14,
+            color: CREAM,
+          }}
+        >
+          {text}
+        </div>
       </div>
-    </div>
+    </AbsoluteFill>
   );
 };
 
-/* ---------- Caption karaoke per kata (Caption B) ---------- */
-const Karaoke: React.FC<{ captions: Caption[]; words: WordT[] }> = ({
-  captions,
-  words,
-}) => {
+/* ---------- Subtitle utama (Caption C, Garis Tipis): pilihan Adryan 2026-12-04 ---------- */
+const SubtitleCapC: React.FC<{ captions: Caption[] }> = ({ captions }) => {
   const frame = useCurrentFrame();
   const t = frame / 30;
-  const idx = captions.findIndex((c) => t >= c.start - 0.05 && t <= c.end + 0.25);
-  if (idx < 2 || idx === captions.length - 1) return null;
-  const ws = words.filter((w) => w.cap === idx);
-  if (!ws.length) return null;
+  const idx = captions.findIndex((c) => t >= c.start && t < c.end);
+  // Lewati hook (0-1), kartu judul (2), dan kalimat penutup (terakhir, punya kartu sendiri)
+  if (idx < 3 || idx === captions.length - 1) return null;
+  const active = captions[idx];
+  const prog = Math.min(
+    1,
+    Math.max(0, (t - active.start) / (active.end - active.start)),
+  );
   return (
     <div
       style={{
         position: "absolute",
-        left: 84,
-        right: 84,
-        bottom: 290,
-        textAlign: "center",
+        left: 90,
+        right: 90,
+        bottom: 300,
         zIndex: 25,
       }}
     >
-      {ws.map((w, i) => {
-        const active = t >= w.start && t < w.end;
-        const done = t >= w.end;
-        return (
-          <span
-            key={i}
-            style={{
-              display: "inline-block",
-              fontFamily: "Jakarta",
-              fontWeight: 700,
-              fontSize: 54,
-              lineHeight: 1.3,
-              color: active ? GOLD : done ? "#ffffff" : "rgba(255,255,255,0.38)",
-              transform: active ? "scale(1.08)" : "scale(1)",
-              marginLeft: active ? 10 : 0,
-              marginRight: active ? 30 : 18,
-              textShadow: "0 4px 22px rgba(0,0,0,0.75)",
-            }}
-          >
-            {w.text}
-          </span>
-        );
-      })}
+      <div
+        style={{
+          height: 3,
+          backgroundColor: "rgba(255,255,255,0.18)",
+          marginBottom: 30,
+        }}
+      >
+        <div
+          style={{ height: "100%", width: `${prog * 100}%`, backgroundColor: GOLD }}
+        />
+      </div>
+      <div
+        style={{
+          fontFamily: "Grotesk",
+          fontWeight: 500,
+          fontSize: 43,
+          letterSpacing: 3,
+          lineHeight: 1.45,
+          textTransform: "uppercase",
+          color: CREAM,
+          textAlign: "center",
+          textShadow: "0 4px 22px rgba(0,0,0,0.75)",
+        }}
+      >
+        {active.text}
+      </div>
     </div>
   );
 };
@@ -307,12 +312,12 @@ export const Short: React.FC<ShortProps> = (props) => {
     "800 40px Jakarta",
     "700 40px Jakarta",
     "500 40px Jakarta",
+    "500 40px Grotesk",
     "40px Archivo",
   ]);
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const caps = props.captions;
-  const hookWords = props.words.filter((w) => w.cap === 0 || w.cap === 1);
   const wipe = interpolate(frame, [F(6.15), F(6.5), F(6.85)], [-1080, 0, 1080], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -342,9 +347,9 @@ export const Short: React.FC<ShortProps> = (props) => {
       </div>
       <Header />
 
-      {/* Hook: kalimat 1-2 */}
+      {/* Hook: kalimat 1-2 (Hook A) */}
       <Sequence from={0} durationInFrames={F(6.25)}>
-        <HookKinetic words={hookWords} />
+        <HookAOpening text={props.hookText} />
       </Sequence>
 
       {/* Judul bab: kalimat 3 */}
@@ -408,7 +413,7 @@ export const Short: React.FC<ShortProps> = (props) => {
         }}
       />
 
-      <Karaoke captions={caps} words={props.words} />
+      <SubtitleCapC captions={caps} />
 
       {/* batang progres */}
       <div
