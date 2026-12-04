@@ -31,3 +31,6 @@ video/public/fx-*.mp4
 __pycache__/
 *.pyc
 .DS_Store
+
+# Perpustakaan efek suara resmi (aset brand, bukan render)
+!video/public/sfx/*.wav
