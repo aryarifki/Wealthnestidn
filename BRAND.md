@@ -1,58 +1,65 @@
-# BRAND.md — Wealthnest IDN
+# BRAND.md — Wealthnest IDN (Versi 2, Gaya Maskot Profesor)
 
-Dokumen identitas produksi kanal. Semua video mengikuti dokumen ini.
-Disahkan Adryan pada 2026-12-04 lewat Brand Lab Ronde 1 dan Ronde 2 (15 sampel, semuanya Keep).
+Dokumen identitas produksi kanal. Semua video mulai produksi kedua mengikuti dokumen ini.
+Disahkan Adryan pada 2026-12-04 malam lewat rangkaian keputusan gaya baru (referensi kanal Saham dari Nol, maskot unggahan Adryan, uji Google Flow). Versi 1 (Pastel Terminal, hook A, sampul A/C lama) berlaku untuk video #1 yang sudah terbit dan menjadi arsip era pertama.
 
 ## Identitas
 
-- **Logo:** huruf W jangka-penggaris emas dengan infinity di tengah, di atas hitam (`video/public/logo.webp`).
-- **Warna:** Emerald `#0b3d2e`, Emerald Gelap `#05231b`, Emas `#e3b341`, Krem `#f5efe0`, Merah Panik `#e05d4f`, Hijau Naik `#3fae6a`.
-- **Font:** Plus Jakarta Sans (utama, hook bersih dan caption), Archivo Black (hook keras dan angka besar), Playfair Display (nuansa reflektif/sinematik), Space Grotesk (caption minimal).
+- **Logo master:** huruf W jangka-penggaris emas dengan infinity di tengah, di atas hitam (`video/public/logo.webp`), untuk avatar dan profil.
+- **Logo overlay:** versi transparan bergoresan ditebalkan (`video/public/logo-mark.png`), satu satunya bentuk logo di dalam video, selalu di pojok kanan atas, ikon saja tanpa teks nama kanal.
+- **Warna:** Tinta hijau gelap `#173F35`, Amber `#F5A623`, Hijau data `#1FA84A`, Merah data `#E5484D`, latar Sage `#DCE8DC`, latar Kertas `#F7F5EF`, krem wajah `#F7EBD7`.
+- **Font:** Baloo (banner, judul, angka besar, caption), Plus Jakarta Sans (teks isi dan label).
 - **Suara:** Gemini TTS preset **Charon** (model `gemini-2.5-flash-preview-tts` bila memakai style prompt; buka hasil render selalu dicek ASR sebelum dipakai). Angka dalam naskah selalu dieja.
 
-## Kosakata Visual Isi (lapisan utama)
+## Maskot: Profesor Burung Hantu
 
-Setiap beat narasi digambarkan oleh adegan animasi, bukan teks diam di latar kosong.
+- Karakter orisinal Wealthnest dari referensi yang dipilih Adryan: burung hantu 3D berbulu cokelat krem berbintik, kacamata bundar hitam besar, mata emas, paruh oranye, dasi kupu kupu merah, rompi tweed cokelat, topi toga hitam. **Maskot tidak memegang buku.**
+- Aset pose transparan di `video/public/`: `maskot-jelaskan.png` (satu sayap menunjuk ke atas, satu terbuka), `maskot-pikir.png` (sayap di dagu), `maskot-senang.png` (dua sayap terangkat), `maskot-tunjuk.png` (menunjuk ke samping, untuk adegan data). Pose baru dibuat dari referensi yang sama di latar hijau polos lalu dibuang latarnya; jangan mengganti rupa karakter.
+- **Animasi tingkat 1 (standar semua adegan):** gerakan berbasis pose di Remotion: meluncur masuk/keluar, melayang lembut, pop membesar, miring ringan, dan potongan ganti pose mengikuti ketukan narasi.
+- **Animasi tingkat 2 (khusus pembuka dan penutup):** klip gerak cair dari pose diam lewat Google Flow (akun amadryanrifky@gmail.com), dipakai hemat karena memakan kredit dan rupa bisa bergeser antar klip.
 
-| Visual | Komponen | Dipakai untuk beat |
-|---|---|---|
-| Candlestick amblas + nilai portofolio merosot | `VisualJatuh` | harga turun, crash, portofolio berdarah |
-| Panel aplikasi trading + jari menekan JUAL | `VisualJual` | keputusan impulsif, tombol jual, aksi di ponsel |
-| Jantung + garis ECG melonjak ke PANIK | `VisualOtak` | emosi, stres, rasa sakit karena rugi |
-| Figur investor menular panik ke pintu JUAL SEMUA | `VisualKawanan` | herding, FOMO, semua ikut menjual/membeli |
-| Timer 3 menit vs kalender 3 bulan robek | `VisualKalender` | kontras waktu: keputusan sesaat vs hasil lama |
+## Bahasa Visual Adegan
 
-## Elemen Pendukung
+- **Latar ilustrasi kaya** dibuat lewat Google Flow (mode gambar, palet sage dan krem hangat, nuansa Indonesia), disimpan sebagai aset repo, lalu maskot, banner, dan lapisan data ditumpuk di atasnya secara program. Adegan datar program (papan tulis, data) tetap dipakai bila isinya menuntut kejelasan.
+- **Banner judul:** strip amber sedikit miring, teks Baloo tinta hijau gelap, frasa kunci satu sampai dua baris. Banner putih sekunder untuk subjudul.
+- **Adegan papan tulis:** panel putih dengan baki spidol (tinta, hijau, merah), kartu daftar centang hijau, maskot berpikir di sisi kanan.
+- **Aturan storyboard penuh tetap berlaku:** setiap kalimat/beat wajib direncanakan visualnya dalam dokumen storyboard sebelum produksi; tidak boleh ada segmen berlatar kosong; tidak ada label teks penjelasan di dalam visual, semua penjelasan adalah tugas caption.
 
-- **Panel Angka** (`ElemenAngka`): statistik satu angka besar. Ukuran huruf wajib muat frame (perbaikan dari sampel: jangan sampai terpotong tepi).
-- **Grafik Garis** (`ElemenGrafik`): tren abstrak yang digambar bergerak. Untuk harga saham sungguhan, utamakan `VisualJatuh`.
-- **Panel Liquid Glass** (`ElemenKaca`): kalimat kunci atau temuan riset, satu panel per segmen penting.
-- **Transisi Geser Emas** (`TransisiGeser`): perpindahan bab utama, sapuan emas layar penuh.
+## Visual Data (di-generate dari angka)
 
-## Lapisan Teks
+Kanal ini kanal data: grafik, statistik, dan diagram **dibentuk dari nilai data sungguhan**, bukan hiasan yang digambar bebas.
 
-- **Hook A, Rapi Jakarta (UTAMA, dipilih Adryan 2026-12-04):** hook pembuka semua video; Jakarta 800 krem rata kiri di latar emerald polos, batang emas tumbuh di atas teks. **Hook B, Kinetik Archivo:** varian untuk pembuka yang lebih keras, kata muncul satu per satu, kata kunci terakhir emas. **Hook C, Serif Sinematik:** topik reflektif dan penutup.
-- **Caption Karaoke Kata-per-Kata (SUBTITLE UTAMA sejak 2026-12-04 17:18, koreksi Adryan):** meniru gaya caption video TikTok @aimasukptn yang ditunjuk Adryan dengan benar: SATU kata tampil bergantian tersinkron dengan suara (bukan satu kalimat penuh, yang memakan ruang visual), pill gelap membulat seukuran kata (rgba(30,26,23,0.88)), font Baloo 800 krem hangat, kata kunci berwarna amber #FFC24D, pop spring per kata. Timing dari props.words (teks naskah + timing whisper). Caption C dan caption pill satu-kalimat sama-sama pensiun. Label teks di dalam visual dilarang: semua teks penjelasan adalah tugas caption.
-- **Palet Pastel Terminal (berlaku sejak 2026-12-04 sore, menggantikan emerald gelap):** mengikuti token mode terang terminal.avenia.my.id: latar krem #F9EDE1, panel putih/#F3E7DB/#EDDFD3, teks tinta #1E1A17, sekunder #4E453F, primary cokelat #8C5000, container peach #FFDCC2, amber #FFC24D, positif #166534, negatif #991B1B (di video dipakai #C62828/#2E7D32 untuk bentuk besar). Logo hitam-emas tetap sebagai jangkar header.
-- **Aturan storyboard penuh (ditetapkan Adryan 2026-12-04, dari diagram alurnya 2026-11-30):** sebelum produksi, setiap kalimat/beat WAJIB direncanakan visual dinamisnya dalam dokumen storyboard (langkah "7 prompt" pada diagram), dan gaya visual Wealthnest adalah ANIMASI DINAMIS yang menjelaskan isi, bukan gambar statis. Tidak boleh ada segmen berlatar kosong. Gambar hasil generate hanya referensi konsep bila diperlukan, bukan isi video.
-- **Caption B, Pop per Kata:** varian penekanan, karaoke per kata mengikuti timing whisper; kata aktif emas dan membesar. Token sambung seperti "mu", "nya", "ku" wajib digabung ke kata sebelumnya. **Caption A, Pil Emas:** varian segmen tenang atau kutipan.
-- **Header standar:** logo 80px sudut kiri atas + "WEALTHNEST IDN" Jakarta 800 emas, selalu tampil di luar adegan hook.
+- Komponen menerima data (deret, kategori, nilai) dan membentuk dirinya: batang tumbuh sebanding nilai, garis tergambar mengikuti deret, angka berjalan menghitung, proporsi diagram dihitung dari data.
+- **Sumber data:** infrastruktur data milik Adryan (data IDX/lazytrader di deb-arya) sebagai sumber utama, dan **https://transparency.idx.co.id/** (keterbukaan informasi BEI: laporan keuangan, aksi korporasi, pengumuman emiten) sebagai pelengkap dan verifikasi.
+- Setiap adegan data mencantumkan sumbernya kecil di layar, mengikuti etika kanal referensi.
+- Angka contoh untuk contoh gaya tidak boleh tampil di video terbit; video terbit hanya memakai data yang sumbernya bisa ditunjuk.
 
-## Sampul / Thumbnail (dikunci 2026-12-04, pilihan Adryan: Cover A dan Cover C)
+## Tata Letak Bingkai (semua format)
 
-Setiap video WAJIB punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Kanvas 1080x1920, palet Pastel Terminal, kepala logo + nama kanal di atas, pil "SERI PSIKOLOGI UANG" di bawah. Komponen: `video/src/CoverLab.tsx`.
+- Logo transparan ikon saja, pojok kanan atas.
+- **Caption karaoke kata per kata versi kecil:** satu kata bergantian tersinkron suara, pil tinta hijau gelap seukuran kata, Baloo krem, kata kunci amber. Timing dari props.words (teks naskah + timing whisper).
+- **Blok sosial media mungil di BAWAH caption:** ikon Instagram, TikTok, YouTube + `@wealthnestidn` dalam pil putih kecil.
+- Batang progres amber di tepi bawah.
+- Berlaku untuk 9:16 (Shorts) dan 16:9 (video panjang); komposisi menyesuaikan rasio, urutan lapisan tidak berubah.
 
-- **Template A "Tanya Raksasa" (utama):** judul video sebagai teks sampul, satu kata kunci diperbesar dan diwarnai merah (#C62828), satu elemen visual isi di bawahnya (mis. grafik lilin jatuh). Dipakai untuk judul berbentuk pertanyaan atau pernyataan judul.
-- **Template C "Angka Kontras" (alternatif):** dua angka atau frasa kontras ditumpuk (Archivo Black, satu baris per frasa), kata hasil akhir dicoret merah bila konsepnya menuntut. Dipakai untuk topik berbingkai angka atau perbandingan waktu/skala. Dilarang menumpuk garis grafik di atas coretan.
-- Teks sampul maksimal ±7 kata, harus terbaca pada ukuran grid ponsel. Satu elemen visual dominan, tanpa teks penjelasan kecil.
-- Penerapan per platform: Instagram sampul diunggah sebagai cover saat publish; YouTube Shorts sampul dipilih dari bingkai video lewat aplikasi (pastikan bingkai hook kuat; untuk video panjang gunakan varian 1280x720 dari template yang sama); TikTok sampul dipilih dari bingkai video di aplikasi saat posting; Facebook mengikuti pilihan otomatis dari bingkai awal, jadi bingkai 0-1 detik video harus layak sampul.
-- Cover B "Tombol JUAL" di-drop oleh Adryan 2026-12-04; komponennya tetap di repo sebagai referensi, bukan template aktif.
+## Penutup: Ajakan Follow dan Share (wajib, ditetapkan Adryan 2026-12-04)
+
+Setiap video ditutup dengan adegan ajakan interaktif untuk mendukung kanal: maskot pose **senang**, banner "SUPPORT KANAL INI", kalimat ajakan "Satu follow dan satu share darimu membuat kanal edukasi ini tetap hidup dan gratis.", lalu dua tombol bergaya antarmuka platform: pil **FOLLOW** amber dengan ikon lonceng dan pil **BAGIKAN** putih dengan ikon panah berbagi, keduanya beranimasi seolah ditekan (maskot menunjuk, tombol memantul). Blok sosial media tetap tampil di bawah. Ajakan bersifat undangan, bukan paksaan atau clickbait; tidak ada janji imbalan.
+
+## Transisi Khas (aset brand)
+
+Perpustakaan transisi tersimpan di repo sebagai komponen resmi dan dipakai ulang di semua video: **Sapuan Amber** (strip banner menyapu layar), **Usapan Bulu** (sapuan berbentuk bulu maskot), **Geser Papan** (panel papan tulis bergeser), **Dorong Maskot** (zoom lembut mengikuti maskot). Setiap transisi baru harus lolos penilaian Adryan sebelum masuk perpustakaan.
+
+## Sampul / Thumbnail
+
+Setiap video wajib punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Template sampul mengikuti gaya versi 2 (maskot profesor + banner amber + teks raksasa tinta hijau), kanvas 1080x1920 untuk vertikal dan 1280x720 untuk video panjang, teks maksimal ±7 kata, satu elemen dominan. Penerapan per platform mengikuti aturan versi 1 (Instagram diunggah saat publish, YouTube Shorts dan TikTok dipilih dari bingkai di aplikasi, Facebook dari bingkai awal).
 
 ## Aturan Produksi
 
-1. Tidak ada segmen panjang dengan latar kosong; setiap beat punya visual isi atau panel.
-2. Caption tidak pernah menutupi subjek visual utama; area bawah frame disisakan untuk caption.
-3. Adegan visual berjalan seirama kalimat yang sedang diucapkan (pemetaan per kalimat dari timing caption).
+1. Tidak ada segmen dengan latar kosong; setiap beat punya visual isi.
+2. Caption tidak menutupi maskot atau subjek data utama.
+3. Adegan berjalan seirama kalimat yang diucapkan (pemetaan per kalimat dari timing caption).
 4. Sebelum render final: cek still di tiap pergantian adegan. Sebelum unggah: dengarkan dan ASR-cek narasi.
-5. Konten edukasi, bukan rekomendasi. Topik sensitif (utang, judi, kehilangan) dibahas dengan empati dan mekanisme, tanpa menghakimi.
-6. Sampul rancangan (Template A atau C) dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun; tahap ini setara wajibnya dengan cek narasi.
+5. Konten edukasi, bukan rekomendasi. Topik sensitif dibahas dengan empati dan mekanisme, tanpa menghakimi.
+6. Sampul rancangan dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun.
+7. Adegan data hanya dari data bersumber (aturan Visual Data); bila data belum tersedia, adegan ditunda, bukan diisi angka karangan.

@@ -23,6 +23,10 @@ import {
   VisualOtak,
 } from "./BrandLab2";
 import { CoverA, CoverB, CoverC } from "./CoverLab";
+import { GayaKantor916, GayaPapan916, GayaData916, GayaData169, PenutupCTA916, PenutupCTA169 } from "./StyleLab";
+import { ContohData916 } from "./DataViz";
+import { TransisiSapuanAmber, TransisiUsapanBulu, TransisiGeserPapan, TransisiDorongMaskot } from "./Transisi";
+import { CoverProfA916 } from "./CoverV2";
 
 const FPS = 30;
 
@@ -53,6 +57,21 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverA", component: CoverA },
   { id: "CoverB", component: CoverB },
   { id: "CoverC", component: CoverC },
+  { id: "GayaKantor916", component: GayaKantor916 },
+  { id: "GayaPapan916", component: GayaPapan916 },
+  { id: "GayaData916", component: GayaData916 },
+  { id: "PenutupCTA916", component: PenutupCTA916 },
+  { id: "ContohData916", component: ContohData916 },
+  { id: "TransisiSapuanAmber", component: TransisiSapuanAmber },
+  { id: "TransisiUsapanBulu", component: TransisiUsapanBulu },
+  { id: "TransisiGeserPapan", component: TransisiGeserPapan },
+  { id: "TransisiDorongMaskot", component: TransisiDorongMaskot },
+  { id: "CoverProfA916", component: CoverProfA916 },
+];
+
+const labWide: { id: string; component: React.FC }[] = [
+  { id: "GayaData169", component: GayaData169 },
+  { id: "PenutupCTA169", component: PenutupCTA169 },
 ];
 
 export const Root: React.FC = () => {
@@ -83,6 +102,17 @@ export const Root: React.FC = () => {
           component={component}
           width={1080}
           height={1920}
+          fps={FPS}
+          durationInFrames={FPS * 8}
+        />
+      ))}
+      {labWide.map(({ id, component }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={component}
+          width={1920}
+          height={1080}
           fps={FPS}
           durationInFrames={FPS * 8}
         />
