@@ -19,9 +19,19 @@ Disahkan Adryan pada 2026-12-04 malam lewat rangkaian keputusan gaya baru (refer
 - **Animasi tingkat 2 (khusus pembuka dan penutup):** klip gerak cair dari pose diam lewat Google Flow (akun amadryanrifky@gmail.com), dipakai hemat karena memakan kredit dan rupa bisa bergeser antar klip.
 - **Kehadiran selektif (ditetapkan Adryan 2026-12-04):** maskot TIDAK wajib muncul di setiap adegan. Ia tampil hanya pada beat yang membutuhkan presenter, penjelas, atau reaksi (pembuka, transisi bab, penekanan, penutup CTA). Adegan data dan visual isi boleh berdiri sendiri tanpa maskot.
 
+## Alur Produksi Storyboard Flow (dikunci Adryan 2026-12-04)
+
+Alur resmi setiap produksi mulai video kedua, tanpa pengecualian:
+
+1. **Storyboard tertulis oleh GRIM:** naskah dipecah per kalimat; setiap beat diputuskan isi visualnya, perlu maskot atau tidak, data apa yang tampil, dan teks bannernya. Dokumen storyboard disimpan di repo sebelum produksi mulai.
+2. **Seluruh panel storyboard dikerjakan Google Flow:** SETIAP adegan dalam storyboard dibuatkan panel ilustrasinya oleh Flow (akun Pro amadryanrifky@gmail.com, mode gambar). Tidak ada adegan yang hanya mengandalkan gambar program buatan GRIM; panel Flow adalah dasar visual semua adegan agar hasilnya maksimal. Prompt tiap panel diturunkan dari storyboard tertulis.
+3. **Eksekusi oleh GRIM:** panel Flow dirakit menjadi video bergerak di Remotion: maskot selektif di beat yang perlu, banner dan teks, lapisan data, caption karaoke kecil, transisi khas, dan penutup CTA. Lapisan angka dan grafik data TETAP dibentuk program dari data sungguhan di atas panel Flow, karena Flow tidak bisa menggambar angka akurat (aturan Visual Data tidak berubah).
+4. **Klip gerak Flow** untuk pembuka dan penutup (animasi maskot tingkat 2) dibuat pada tahap yang sama.
+5. **Cek mutu:** still tiap adegan dibandingkan dengan panel storyboardnya sebelum render final.
+
 ## Bahasa Visual Adegan
 
-- **Latar ilustrasi kaya** dibuat lewat Google Flow (mode gambar, palet sage dan krem hangat, nuansa Indonesia), disimpan sebagai aset repo, lalu maskot, banner, dan lapisan data ditumpuk di atasnya secara program. Adegan datar program (papan tulis, data) tetap dipakai bila isinya menuntut kejelasan.
+- **Panel ilustrasi kaya** dibuat lewat Google Flow untuk SELURUH adegan (lihat Alur Produksi Storyboard Flow), palet sage dan krem hangat, nuansa Indonesia, disimpan sebagai aset repo, lalu maskot, banner, dan lapisan data ditumpuk di atasnya secara program.
 - **Banner judul:** strip amber sedikit miring, teks Baloo tinta hijau gelap, frasa kunci satu sampai dua baris. Banner putih sekunder untuk subjudul.
 - **Adegan papan tulis:** panel putih dengan baki spidol (tinta, hijau, merah), kartu daftar centang hijau, maskot berpikir di sisi kanan.
 - **Aturan storyboard penuh tetap berlaku:** setiap kalimat/beat wajib direncanakan visualnya dalam dokumen storyboard sebelum produksi; tidak boleh ada segmen berlatar kosong; tidak ada label teks penjelasan di dalam visual, semua penjelasan adalah tugas caption.
