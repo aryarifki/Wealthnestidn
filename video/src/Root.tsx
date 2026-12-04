@@ -26,8 +26,9 @@ import { CoverA, CoverB, CoverC } from "./CoverLab";
 import { GayaKantor916, GayaPapan916, GayaData916, GayaData169, PenutupCTA916, PenutupCTA169 } from "./StyleLab";
 import { ContohData916 } from "./DataViz";
 import { TransisiSapuanAmber, TransisiUsapanBulu, TransisiGeserPapan, TransisiDorongMaskot } from "./Transisi";
-import { CoverProfA916, CoverVideo2 } from "./CoverV2";
+import { CoverProfA916, CoverVideo2, CoverVideo3 } from "./CoverV2";
 import { Short2, SHORT2_FRAMES } from "./Short2";
+import { Short3, SHORT3_FRAMES } from "./Short3";
 
 const FPS = 30;
 
@@ -69,6 +70,7 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "TransisiDorongMaskot", component: TransisiDorongMaskot },
   { id: "CoverProfA916", component: CoverProfA916 },
   { id: "CoverVideo2", component: CoverVideo2 },
+  { id: "CoverVideo3", component: CoverVideo3 },
 ];
 
 const labWide: { id: string; component: React.FC }[] = [
@@ -104,6 +106,14 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={SHORT2_FRAMES}
+      />
+      <Composition
+        id="Short3"
+        component={Short3}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SHORT3_FRAMES}
       />
       {labComps.map(({ id, component }) => (
         <Composition

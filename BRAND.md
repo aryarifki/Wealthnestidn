@@ -106,3 +106,24 @@ Panel Flow adalah PANGGUNG, bukan video itu sendiri. Video yang hanya memajang p
 5. Konten edukasi, bukan rekomendasi. Topik sensitif dibahas dengan empati dan mekanisme, tanpa menghakimi.
 6. Sampul rancangan dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun.
 7. Adegan data hanya dari data bersumber (aturan Visual Data); bila data belum tersedia, adegan ditunda, bukan diisi angka karangan.
+
+## Segmen Pembeda: Jejak Tape (ditetapkan Adryan 2026-12-05)
+
+Pembeda Wealthnest dari kanal saham lain: segmen detektif "Jejak Tape" yang membaca data infrastruktur sendiri (basis data SMtracker/lazytrader: sinyal bandar broker_flow, aktivitas broker per kode, aliran asing/lokal) untuk emiten yang sedang dibahas, divisualkan sebagai papan bukti dengan maskot profesor sebagai pemeriksa.
+
+Aturan segmen:
+1. Semua chip sinyal, angka broker, dan vonis berasal dari query basis data pada hari produksi; tanggal data disebut di sitiran layar.
+2. KEJUJURAN TAPE: laporkan tape apa adanya. Sinyal yang flip-flop dilaporkan berantakan; ketiadaan dalang tunggal adalah temuan yang sah dan sering kali justru intinya. Dilarang mengarang narasi akumulasi/distribusi yang bersih demi cerita.
+3. Vonis segmen berbentuk chip pendek (mis. "DALANG TUNGGAL: TIDAK ADA") dan selalu disambungkan ke pelajaran psikologinya, bukan berhenti sebagai ramalan.
+4. Segmen ini tidak pernah memberi sinyal beli/jual dan tidak memprediksi arah harga emiten yang dibahas.
+
+## Variasi Sampul (koreksi Adryan 2026-12-05)
+
+Sampul TIDAK selalu memakai formula maskot raksasa. Variasikan komposisi antar video agar kanal terlihat hidup: misalnya variasi dominan-grafik (panel ledakan/grafik sebagai pahlawan visual, judul Archivo Black, chip ticker emiten, maskot kecil di pojok sebagai aksen), variasi papan bukti Jejak Tape, atau formula maskot besar. Yang tetap: judul Archivo Black yang terbaca dalam sekejap, logo-mark kanan atas, dan satu elemen angka paling tajam dari cerita videonya.
+
+## Aturan dari Koreksi Produksi (dikunci Adryan 2026-12-05, berlaku semua video berikutnya)
+
+1. PEMBUKA WAJIB HIDUP: motion graphic berjalan sejak detik pertama; nama emiten atau topik utama muncul besar dalam 2 detik pertama (judul ticker huruf demi huruf + garis data yang menggambar dirinya adalah pola baku). Adegan pembuka yang hanya berisi panel diam dengan kamera zoom perlahan DITOLAK, berapa pun bagusnya panelnya.
+2. SUARA NARATOR YANG SUDAH DISETUJUI ADALAH FINAL: file render yang sudah disetujui pemilik kanal tidak pernah diubah, diganti, atau dijadikan dasar render ulang. Perbaikan suara hanya mengganti SEGMEN yang cacat, dan take pengganti dipilih lewat pengukuran timbre terhadap take yang disetujui (nada dasar F0, centroid spektrum, rasio energi rendah; jarak ternormalisasi terkecil menang), lalu diverifikasi telinga pemilik kanal sebelum unggahan diganti. Pelajaran asal: v4 penutupnya lebih berat (F0 85,1, rasio 0,418) dibanding narator (97,0, 0,334); v5 yang mengganti seluruh render DITOLAK karena mengubah narator; v6 yang hanya mengganti segmen dengan take terukur (94,1, 0,337) DITERIMA.
+3. SAMPUL: tipografi ekstra tebal dengan outline tegas, terbaca dalam sekejap pada ukuran kecil; TANPA teks banner "PSIKOLOGI UANG" di sampul; pose maskot harus dinamis dan bervariasi antar video (pose aksi hasil gambar dari referensi karakter boleh dibuat per video), tidak memakai pose berdiri yang sama berulang-ulang.
+4. TERBIT: berbagi otomatis Instagram ke Facebook TIDAK menyala untuk unggahan lewat konektor, jadi Facebook tetap diunggah manual lalu diverifikasi tidak dobel; keterangan otomatis TikTok tidak bisa diatur dari jalur kotak masuk, teks karaoke terbakar di video adalah lapisan teks utama penonton.
