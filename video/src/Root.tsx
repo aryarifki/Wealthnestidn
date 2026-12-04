@@ -3,36 +3,86 @@ import { Composition } from "remotion";
 import { getAudioDurationInSeconds } from "@remotion/media-utils";
 import { staticFile } from "remotion";
 import { Short, ShortProps } from "./Short";
+import {
+  CapA,
+  CapB,
+  CapC,
+  ElemenAngka,
+  ElemenGrafik,
+  ElemenKaca,
+  HookA,
+  HookB,
+  HookC,
+  TransisiGeser,
+} from "./BrandLab";
+import {
+  VisualJatuh,
+  VisualJual,
+  VisualKalender,
+  VisualKawanan,
+  VisualOtak,
+} from "./BrandLab2";
 
 const FPS = 30;
 
 const defaultProps: ShortProps = {
-  narration: "narration.wav",
+  narration: "narasi.wav",
   hookText: "Jarimu lebih cepat dari otakmu",
   title: "Panic selling: 3 menit yang menghapus 3 bulan cuan",
   captions: [],
-  fxClip: "",
+  words: [],
 };
+
+const labComps: { id: string; component: React.FC }[] = [
+  { id: "HookA", component: HookA },
+  { id: "HookB", component: HookB },
+  { id: "HookC", component: HookC },
+  { id: "CapA", component: CapA },
+  { id: "CapB", component: CapB },
+  { id: "CapC", component: CapC },
+  { id: "ElemenAngka", component: ElemenAngka },
+  { id: "ElemenGrafik", component: ElemenGrafik },
+  { id: "ElemenKaca", component: ElemenKaca },
+  { id: "TransisiGeser", component: TransisiGeser },
+  { id: "VisualJatuh", component: VisualJatuh },
+  { id: "VisualJual", component: VisualJual },
+  { id: "VisualOtak", component: VisualOtak },
+  { id: "VisualKawanan", component: VisualKawanan },
+  { id: "VisualKalender", component: VisualKalender },
+];
 
 export const Root: React.FC = () => {
   return (
-    <Composition
-      id="Short"
-      component={Short}
-      width={1080}
-      height={1920}
-      fps={FPS}
-      durationInFrames={FPS * 60}
-      defaultProps={defaultProps}
-      calculateMetadata={async ({ props }) => {
-        const seconds = await getAudioDurationInSeconds(
-          staticFile(props.narration),
-        );
-        return {
-          durationInFrames: Math.ceil((seconds + 0.4) * FPS),
-          props,
-        };
-      }}
-    />
+    <>
+      <Composition
+        id="Short"
+        component={Short}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={FPS * 60}
+        defaultProps={defaultProps}
+        calculateMetadata={async ({ props }) => {
+          const seconds = await getAudioDurationInSeconds(
+            staticFile(props.narration),
+          );
+          return {
+            durationInFrames: Math.ceil((seconds + 0.4) * FPS),
+            props,
+          };
+        }}
+      />
+      {labComps.map(({ id, component }) => (
+        <Composition
+          key={id}
+          id={id}
+          component={component}
+          width={1080}
+          height={1920}
+          fps={FPS}
+          durationInFrames={FPS * 8}
+        />
+      ))}
+    </>
   );
 };
