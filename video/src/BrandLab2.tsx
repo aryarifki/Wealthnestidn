@@ -674,7 +674,7 @@ export const VisualKalender: React.FC<{ bare?: boolean }> = ({ bare }) => {
         </svg>
         <div
           style={{
-            marginTop: -238,
+            marginTop: -215,
             fontFamily: "Jakarta",
             fontWeight: 800,
             fontSize: 92,
@@ -685,7 +685,7 @@ export const VisualKalender: React.FC<{ bare?: boolean }> = ({ bare }) => {
         </div>
         <div
           style={{
-            marginTop: 6,
+            marginTop: 128,
             fontFamily: "Jakarta",
             fontWeight: 700,
             fontSize: 34,
@@ -774,6 +774,7 @@ export const VisualKalender: React.FC<{ bare?: boolean }> = ({ bare }) => {
           );
         })}
       </div>
+      {!bare && (
       <div
         style={{
           position: "absolute",
@@ -789,6 +790,7 @@ export const VisualKalender: React.FC<{ bare?: boolean }> = ({ bare }) => {
       >
         3 BULAN CUAN, LENYAP.
       </div>
+      )}
       {!bare && <Audio src={staticFile("narasi.wav")} />}
     </AbsoluteFill>
   );

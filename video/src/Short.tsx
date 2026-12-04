@@ -146,13 +146,14 @@ const Karaoke: React.FC<{ captions: Caption[]; words: WordT[] }> = ({
             key={i}
             style={{
               display: "inline-block",
-              marginRight: 14,
               fontFamily: "Jakarta",
               fontWeight: 700,
               fontSize: 54,
               lineHeight: 1.3,
               color: active ? GOLD : done ? "#ffffff" : "rgba(255,255,255,0.38)",
-              transform: active ? "scale(1.13)" : "scale(1)",
+              transform: active ? "scale(1.08)" : "scale(1)",
+              marginLeft: active ? 10 : 0,
+              marginRight: active ? 30 : 18,
               textShadow: "0 4px 22px rgba(0,0,0,0.75)",
             }}
           >

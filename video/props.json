@@ -73,84 +73,84 @@
   {
    "text": "Kamu",
    "start": 0.24,
-   "end": 0.37,
+   "end": 0.63,
    "cap": 0
   },
   {
    "text": "tidak",
-   "start": 0.37,
-   "end": 0.83,
+   "start": 0.63,
+   "end": 1.12,
    "cap": 0
   },
   {
    "text": "rugi",
-   "start": 0.83,
-   "end": 1.19,
+   "start": 1.12,
+   "end": 1.52,
    "cap": 0
   },
   {
    "text": "karena",
-   "start": 1.26,
-   "end": 1.76,
+   "start": 1.52,
+   "end": 2.11,
    "cap": 0
   },
   {
    "text": "sahamnya",
-   "start": 1.76,
-   "end": 2.5,
+   "start": 2.11,
+   "end": 2.89,
    "cap": 0
   },
   {
-   "text": "turun,",
-   "start": 2.5,
-   "end": 3.16,
-   "cap": 0
-  },
-  {
-   "text": "kamu",
-   "start": 3.21,
+   "text": "turun.",
+   "start": 2.89,
    "end": 3.48,
    "cap": 0
   },
   {
-   "text": "rugi",
+   "text": "Kamu",
    "start": 3.48,
-   "end": 3.8,
+   "end": 3.78,
+   "cap": 1
+  },
+  {
+   "text": "rugi",
+   "start": 3.78,
+   "end": 4.08,
    "cap": 1
   },
   {
    "text": "karena",
-   "start": 3.8,
-   "end": 4.27,
+   "start": 4.08,
+   "end": 4.53,
    "cap": 1
   },
   {
    "text": "jarimu",
-   "start": 4.28,
-   "end": 4.76,
+   "start": 4.53,
+   "end": 4.98,
    "cap": 1
   },
   {
    "text": "lebih",
-   "start": 4.76,
-   "end": 5.12,
+   "start": 4.98,
+   "end": 5.36,
    "cap": 1
   },
   {
    "text": "cepat",
-   "start": 5.19,
-   "end": 5.56,
+   "start": 5.36,
+   "end": 5.73,
    "cap": 1
   },
   {
    "text": "dari",
-   "start": 5.56,
-   "end": 5.88,
+   "start": 5.73,
+   "end": 6.03,
    "cap": 1
   },
   {
    "text": "otakmu.",
-   "start": 5.88,
+   "start": 6.03,
    "end": 6.56,
    "cap": 1
   },
@@ -173,7 +173,7 @@
    "cap": 2
   },
   {
-   "text": "Seat",
+   "text": "Saat",
    "start": 8.6,
    "end": 8.76,
    "cap": 3
@@ -185,7 +185,7 @@
    "cap": 3
   },
   {
-   "text": "anjloc,",
+   "text": "anjlok,",
    "start": 9.21,
    "end": 9.8,
    "cap": 3
@@ -233,7 +233,7 @@
    "cap": 3
   },
   {
-   "text": "Reset",
+   "text": "Riset",
    "start": 13.71,
    "end": 13.86,
    "cap": 4
@@ -287,7 +287,7 @@
    "cap": 4
   },
   {
-   "text": "2",
+   "text": "dua",
    "start": 17.9,
    "end": 18.08,
    "cap": 4
@@ -361,126 +361,126 @@
   {
    "text": "Akibatnya,",
    "start": 22.09,
-   "end": 22.82,
+   "end": 22.98,
    "cap": 5
   },
   {
    "text": "dalam",
-   "start": 22.82,
-   "end": 23.24,
+   "start": 22.98,
+   "end": 23.42,
    "cap": 5
   },
   {
-   "text": "3",
-   "start": 23.24,
-   "end": 23.48,
+   "text": "tiga",
+   "start": 23.42,
+   "end": 23.78,
    "cap": 5
   },
   {
    "text": "menit",
-   "start": 23.49,
-   "end": 23.9,
+   "start": 23.78,
+   "end": 24.22,
    "cap": 5
   },
   {
    "text": "kepanikan,",
-   "start": 23.9,
-   "end": 24.81,
+   "start": 24.22,
+   "end": 25.11,
    "cap": 5
   },
   {
    "text": "jarimu",
-   "start": 24.81,
-   "end": 25.31,
+   "start": 25.11,
+   "end": 25.64,
    "cap": 5
   },
   {
    "text": "menekan",
-   "start": 25.31,
-   "end": 25.86,
+   "start": 25.64,
+   "end": 26.26,
    "cap": 5
   },
   {
    "text": "tombol",
-   "start": 25.93,
-   "end": 26.37,
+   "start": 26.26,
+   "end": 26.8,
    "cap": 5
   },
   {
    "text": "jual.",
-   "start": 26.37,
-   "end": 26.88,
-   "cap": 5
-  },
-  {
-   "text": "Bukan",
-   "start": 26.88,
+   "start": 26.8,
    "end": 27.24,
    "cap": 5
   },
   {
-   "text": "karena",
+   "text": "Bukan",
    "start": 27.24,
-   "end": 27.68,
+   "end": 27.6,
    "cap": 6
   },
   {
-   "text": "analisisme",
-   "start": 27.68,
-   "end": 28.4,
+   "text": "karena",
+   "start": 27.6,
+   "end": 28.04,
+   "cap": 6
+  },
+  {
+   "text": "analisismu",
+   "start": 28.04,
+   "end": 28.77,
    "cap": 6
   },
   {
    "text": "berubah,",
-   "start": 28.4,
-   "end": 29.04,
+   "start": 28.77,
+   "end": 29.35,
    "cap": 6
   },
   {
    "text": "tapi",
-   "start": 29.04,
-   "end": 29.33,
+   "start": 29.35,
+   "end": 29.64,
    "cap": 6
   },
   {
    "text": "karena",
-   "start": 29.33,
-   "end": 29.5,
+   "start": 29.64,
+   "end": 30.07,
    "cap": 6
   },
   {
    "text": "otakmu",
-   "start": 29.76,
-   "end": 30.19,
+   "start": 30.07,
+   "end": 30.51,
    "cap": 6
   },
   {
    "text": "hanya",
-   "start": 30.19,
-   "end": 30.56,
+   "start": 30.51,
+   "end": 30.87,
    "cap": 6
   },
   {
    "text": "ingin",
-   "start": 30.56,
-   "end": 30.92,
+   "start": 30.87,
+   "end": 31.23,
    "cap": 6
   },
   {
    "text": "rasa",
-   "start": 30.92,
-   "end": 31.21,
+   "start": 31.23,
+   "end": 31.53,
    "cap": 6
   },
   {
    "text": "sakitnya",
-   "start": 31.21,
-   "end": 31.79,
+   "start": 31.53,
+   "end": 32.11,
    "cap": 6
   },
   {
    "text": "berhenti.",
-   "start": 31.79,
+   "start": 32.11,
    "end": 32.76,
    "cap": 6
   },
@@ -559,138 +559,138 @@
   {
    "text": "Yang",
    "start": 37.84,
-   "end": 37.85,
+   "end": 38.1,
    "cap": 8
   },
   {
    "text": "membuat",
-   "start": 37.85,
-   "end": 38.26,
+   "start": 38.1,
+   "end": 38.56,
    "cap": 8
   },
   {
    "text": "kerugian",
-   "start": 38.37,
-   "end": 38.77,
+   "start": 38.56,
+   "end": 39.09,
    "cap": 8
   },
   {
    "text": "itu",
-   "start": 38.79,
-   "end": 38.98,
+   "start": 39.09,
+   "end": 39.29,
    "cap": 8
   },
   {
-   "text": "permanan",
-   "start": 38.98,
-   "end": 39.48,
+   "text": "permanen",
+   "start": 39.29,
+   "end": 39.82,
    "cap": 8
   },
   {
    "text": "bukan",
-   "start": 39.48,
-   "end": 39.79,
+   "start": 39.82,
+   "end": 40.14,
    "cap": 8
   },
   {
    "text": "penurunannya,",
-   "start": 39.79,
-   "end": 40.72,
-   "cap": 8
-  },
-  {
-   "text": "tapi",
-   "start": 40.81,
+   "start": 40.14,
    "end": 41.0,
    "cap": 8
   },
   {
-   "text": "keputusanmu",
+   "text": "tapi",
    "start": 41.0,
-   "end": 41.77,
+   "end": 41.26,
+   "cap": 8
+  },
+  {
+   "text": "keputusanmu",
+   "start": 41.26,
+   "end": 41.99,
    "cap": 8
   },
   {
    "text": "di",
-   "start": 41.77,
-   "end": 41.9,
+   "start": 41.99,
+   "end": 42.12,
    "cap": 8
   },
   {
-   "text": "menit",
-   "start": 41.91,
-   "end": 42.25,
-   "cap": 8
-  },
-  {
-   "text": "menit",
-   "start": 42.26,
-   "end": 42.61,
+   "text": "menit-menit",
+   "start": 42.12,
+   "end": 42.84,
    "cap": 8
   },
   {
    "text": "panik.",
-   "start": 42.61,
+   "start": 42.84,
    "end": 43.24,
    "cap": 8
   },
   {
    "text": "Jadi,",
    "start": 43.48,
-   "end": 43.67,
+   "end": 43.85,
    "cap": 9
   },
   {
    "text": "sebelum",
-   "start": 43.67,
-   "end": 44.17,
+   "start": 43.85,
+   "end": 44.37,
    "cap": 9
   },
   {
    "text": "membeli",
-   "start": 44.17,
-   "end": 44.63,
+   "start": 44.37,
+   "end": 44.89,
    "cap": 9
   },
   {
    "text": "saham",
-   "start": 44.71,
-   "end": 45.03,
+   "start": 44.89,
+   "end": 45.27,
    "cap": 9
   },
   {
-   "text": "apapun,",
-   "start": 45.03,
-   "end": 45.6,
+   "text": "apa",
+   "start": 45.27,
+   "end": 45.49,
+   "cap": 9
+  },
+  {
+   "text": "pun,",
+   "start": 45.49,
+   "end": 45.79,
    "cap": 9
   },
   {
    "text": "tulis",
-   "start": 45.6,
-   "end": 45.88,
+   "start": 45.79,
+   "end": 46.16,
    "cap": 9
   },
   {
    "text": "dulu",
-   "start": 46.25,
-   "end": 46.25,
+   "start": 46.16,
+   "end": 46.46,
    "cap": 9
   },
   {
    "text": "alasanmu",
-   "start": 46.39,
-   "end": 46.82,
+   "start": 46.46,
+   "end": 47.05,
    "cap": 9
   },
   {
    "text": "untuk",
-   "start": 46.82,
-   "end": 47.18,
+   "start": 47.05,
+   "end": 47.42,
    "cap": 9
   },
   {
    "text": "menjualnya.",
-   "start": 47.18,
+   "start": 47.42,
    "end": 48.24,
    "cap": 9
   },
@@ -773,7 +773,7 @@
    "cap": 12
   },
   {
-   "text": "worthness",
+   "text": "Wealthnest,",
    "start": 54.98,
    "end": 55.87,
    "cap": 12
