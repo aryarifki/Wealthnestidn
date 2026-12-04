@@ -11,17 +11,12 @@ import {
   useVideoConfig,
 } from "remotion";
 import { FontStyles, useFontsReady } from "./fonts";
-import {
-  VisualJatuh,
-  VisualJual,
-  VisualKalender,
-  VisualOtak,
-} from "./BrandLab2";
 
 /**
- * Template Short Wealthnest — dibangun dari BRAND.md (Brand Lab 2026-12-04).
- * Struktur: Hook A Rapi Jakarta (pilihan Adryan) -> transisi geser emas ->
- * adegan visual isi per kalimat (pemetaan dari timing caption) -> subtitle
+ * Template Short Wealthnest — dibangun dari BRAND.md (Brand Lab 2026-12-04)
+ * dan diagram alur Adryan 2026-11-30 (langkah 4: gambar scene per video).
+ * Struktur: 7 gambar scene fotorealistik sebagai tulang punggung visual
+ * (gerakan kamera Ken Burns) -> teks Hook A di atas scene 1 -> subtitle
  * Caption C Garis Tipis (pilihan Adryan) -> kartu penutup.
  * Narasi menentukan durasi total.
  */
@@ -74,8 +69,72 @@ const Header: React.FC = () => (
   </div>
 );
 
+/* ---------- Gambar scene (langkah 4 diagram Adryan): tulang punggung visual ---------- */
+const SceneImage: React.FC<{
+  src: string;
+  durFrames: number;
+  move: "in" | "out" | "pan";
+  fadeIn?: boolean;
+}> = ({ src, durFrames, move, fadeIn }) => {
+  const frame = useCurrentFrame();
+  const p = Math.min(1, frame / Math.max(1, durFrames - 1));
+  const scale =
+    move === "in" ? 1.08 + p * 0.13 : move === "out" ? 1.21 - p * 0.13 : 1.15;
+  const tx = move === "pan" ? -26 + p * 52 : 0;
+  const opacity = fadeIn ? interpolate(frame, [0, 7], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  }) : 1;
+  return (
+    <AbsoluteFill style={{ opacity, backgroundColor: "#03150f" }}>
+      <Img
+        src={staticFile(src)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          transform: `scale(${scale}) translateX(${tx}px)`,
+        }}
+      />
+      {/* rona emerald tipis + scrim atas/bawah untuk keterbacaan header & subtitle */}
+      <div
+        style={{
+          position: "absolute",
+          inset: 0,
+          backgroundColor: "rgba(4,32,23,0.16)",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          top: 0,
+          height: 300,
+          background:
+            "linear-gradient(180deg, rgba(3,21,15,0.62) 0%, rgba(3,21,15,0) 100%)",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          height: 640,
+          background:
+            "linear-gradient(0deg, rgba(3,21,15,0.78) 0%, rgba(3,21,15,0) 100%)",
+        }}
+      />
+    </AbsoluteFill>
+  );
+};
+
 /* ---------- Hook utama (Hook A, Rapi Jakarta): pilihan Adryan 2026-12-04 ---------- */
-const HookAOpening: React.FC<{ text: string }> = ({ text }) => {
+const HookAOpening: React.FC<{ text: string; overImage?: boolean }> = ({
+  text,
+  overImage,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const sp = spring({ frame, fps, config: { damping: 16, mass: 0.8 } });
@@ -84,7 +143,9 @@ const HookAOpening: React.FC<{ text: string }> = ({ text }) => {
     extrapolateRight: "clamp",
   });
   return (
-    <AbsoluteFill style={{ backgroundColor: "#07271e" }}>
+    <AbsoluteFill
+      style={overImage ? undefined : { backgroundColor: "#07271e" }}
+    >
       <div
         style={{
           position: "absolute",
@@ -109,6 +170,9 @@ const HookAOpening: React.FC<{ text: string }> = ({ text }) => {
             fontSize: 86,
             lineHeight: 1.14,
             color: CREAM,
+            textShadow: overImage
+              ? "0 6px 34px rgba(0,0,0,0.9), 0 2px 10px rgba(0,0,0,0.9)"
+              : undefined,
           }}
         >
           {text}
@@ -167,84 +231,6 @@ const SubtitleCapC: React.FC<{ captions: Caption[] }> = ({ captions }) => {
         {active.text}
       </div>
     </div>
-  );
-};
-
-/* ---------- Panel kaca (ElemenKaca) untuk kalimat kunci ---------- */
-const GlassPanel: React.FC<{ text: string; kicker: string }> = ({
-  text,
-  kicker,
-}) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const s = spring({ frame, fps, config: { damping: 14, mass: 0.7 } });
-  return (
-    <AbsoluteFill>
-      <div
-        style={{
-          position: "absolute",
-          left: 130 + Math.sin(frame / 47) * 34,
-          top: 560,
-          width: 430,
-          height: 430,
-          borderRadius: "50%",
-          backgroundColor: "rgba(46,160,110,0.5)",
-          filter: "blur(95px)",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          right: 110 + Math.cos(frame / 53) * 30,
-          top: 900,
-          width: 380,
-          height: 380,
-          borderRadius: "50%",
-          backgroundColor: "rgba(227,179,65,0.34)",
-          filter: "blur(100px)",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: 84,
-          right: 84,
-          top: 620,
-          opacity: s,
-          transform: `translateY(${(1 - s) * 46}px)`,
-          backgroundColor: "rgba(255,255,255,0.07)",
-          border: "2px solid rgba(255,255,255,0.22)",
-          borderRadius: 38,
-          padding: "54px 50px",
-          backdropFilter: "blur(16px) saturate(140%)",
-          WebkitBackdropFilter: "blur(16px) saturate(140%)",
-        }}
-      >
-        <div
-          style={{
-            fontFamily: "Jakarta",
-            fontWeight: 800,
-            fontSize: 60,
-            lineHeight: 1.28,
-            color: "#ffffff",
-          }}
-        >
-          {text}
-        </div>
-        <div
-          style={{
-            marginTop: 28,
-            fontFamily: "Jakarta",
-            fontWeight: 800,
-            fontSize: 29,
-            letterSpacing: 3,
-            color: GOLD,
-          }}
-        >
-          {kicker}
-        </div>
-      </div>
-    </AbsoluteFill>
   );
 };
 
@@ -318,10 +304,16 @@ export const Short: React.FC<ShortProps> = (props) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const caps = props.captions;
-  const wipe = interpolate(frame, [F(6.15), F(6.5), F(6.85)], [-1080, 0, 1080], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
+  // Peta 7 scene mengikuti langkah 4 diagram Adryan (batas detik dari timing caption)
+  const SCENES: { src: string; from: number; to: number; move: "in" | "out" | "pan" }[] = [
+    { src: "scenes/scene-1.jpg", from: 0, to: 6.8, move: "in" },
+    { src: "scenes/scene-2.jpg", from: 6.8, to: caps[3].end, move: "out" },
+    { src: "scenes/scene-3.jpg", from: caps[3].end, to: caps[4].end, move: "pan" },
+    { src: "scenes/scene-4.jpg", from: caps[4].end, to: caps[6].end, move: "in" },
+    { src: "scenes/scene-5.jpg", from: caps[6].end, to: caps[7].end, move: "out" },
+    { src: "scenes/scene-6.jpg", from: caps[7].end, to: caps[8].end, move: "pan" },
+    { src: "scenes/scene-7.jpg", from: caps[8].end, to: caps[11].end, move: "in" },
+  ];
 
   return (
     <AbsoluteFill
@@ -331,28 +323,31 @@ export const Short: React.FC<ShortProps> = (props) => {
     >
       <FontStyles />
       <Audio src={staticFile(props.narration)} />
-      {/* watermark W samar untuk tekstur di segmen tanpa adegan */}
-      <div
-        style={{
-          position: "absolute",
-          right: -140 + Math.sin(frame / 160) * 22,
-          top: 660,
-          fontFamily: "Archivo",
-          fontSize: 760,
-          color: "transparent",
-          WebkitTextStroke: "2px rgba(227,179,65,0.07)",
-        }}
-      >
-        W
-      </div>
+
+      {/* 7 gambar scene sebagai tulang punggung visual */}
+      {SCENES.map((s, i) => (
+        <Sequence
+          key={s.src}
+          from={F(s.from)}
+          durationInFrames={F(s.to - s.from)}
+        >
+          <SceneImage
+            src={s.src}
+            durFrames={F(s.to - s.from)}
+            move={s.move}
+            fadeIn={i > 0}
+          />
+        </Sequence>
+      ))}
+
       <Header />
 
-      {/* Hook: kalimat 1-2 (Hook A) */}
+      {/* Hook: kalimat 1-2 (teks Hook A di atas scene 1) */}
       <Sequence from={0} durationInFrames={F(6.25)}>
-        <HookAOpening text={props.hookText} />
+        <HookAOpening text={props.hookText} overImage />
       </Sequence>
 
-      {/* Judul bab: kalimat 3 */}
+      {/* Judul bab: kalimat 3, melayang di atas scene 2 */}
       <Sequence from={F(6.8)} durationInFrames={F(8.5) - F(6.8)}>
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
           <div
@@ -364,6 +359,7 @@ export const Short: React.FC<ShortProps> = (props) => {
               textAlign: "center",
               padding: "0 80px",
               lineHeight: 1.15,
+              textShadow: "0 8px 40px rgba(0,0,0,0.9)",
             }}
           >
             Begini cara <span style={{ color: GOLD }}>kerjanya.</span>
@@ -371,47 +367,9 @@ export const Short: React.FC<ShortProps> = (props) => {
         </AbsoluteFill>
       </Sequence>
 
-      {/* Adegan visual isi per kalimat */}
-      <Sequence from={F(caps[3].start)} durationInFrames={F(caps[3].end - caps[3].start)}>
-        <VisualOtak bare />
-      </Sequence>
-      <Sequence from={F(caps[4].start)} durationInFrames={F(caps[4].end - caps[4].start)}>
-        <GlassPanel
-          text="Rugi terasa dua kali lebih sakit daripada senang saat untung."
-          kicker="LOSS AVERSION — ASIMETRI RASA SAKIT"
-        />
-      </Sequence>
-      <Sequence from={F(caps[5].start)} durationInFrames={F(caps[5].end - caps[5].start)}>
-        <VisualJual bare />
-      </Sequence>
-      <Sequence from={F(caps[7].start)} durationInFrames={F(caps[7].end - caps[7].start)}>
-        <VisualJatuh bare />
-      </Sequence>
-      <Sequence from={F(caps[8].start)} durationInFrames={F(caps[8].end - caps[8].start)}>
-        <VisualKalender bare />
-      </Sequence>
-      <Sequence from={F(caps[9].start)} durationInFrames={F(caps[9].end - caps[9].start)}>
-        <GlassPanel
-          text="Tulis alasanmu untuk menjual, sebelum kamu membeli."
-          kicker="ATURAN SEBELUM MEMBELI"
-        />
-      </Sequence>
       <Sequence from={F(caps[12].start)} durationInFrames={durationInFrames - F(caps[12].start)}>
         <Closing />
       </Sequence>
-
-      {/* Transisi geser emas di atas pergantian hook ke isi */}
-      <div
-        style={{
-          position: "absolute",
-          top: 0,
-          bottom: 0,
-          width: 1080,
-          backgroundColor: GOLD,
-          transform: `translateX(${wipe}px)`,
-          zIndex: 40,
-        }}
-      />
 
       <SubtitleCapC captions={caps} />
 
