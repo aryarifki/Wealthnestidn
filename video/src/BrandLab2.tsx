@@ -17,12 +17,12 @@ import { FontStyles, useFontsReady } from "./fonts";
  * Durasi tiap sampel 8 detik (240 frame @30fps).
  */
 
-const GOLD = "#e3b341";
+const GOLD = "#d99a26";
 const CREAM = "#f5efe0";
 const EMERALD = "#0b3d2e";
 const EMERALD_DEEP = "#05231b";
-const RED = "#e05d4f";
-const GREEN = "#3fae6a";
+const RED = "#c62828";
+const GREEN = "#2e7d32";
 
 const HeaderStd: React.FC = () => (
   <div
@@ -74,8 +74,9 @@ const CaptionPlain: React.FC<{ text: string }> = ({ text }) => (
   </div>
 );
 
+// Palet pastel mode terang terminal.avenia.my.id (token Material, 2026-12-04)
 const BG: React.CSSProperties = {
-  background: `linear-gradient(165deg, ${EMERALD} 0%, ${EMERALD_DEEP} 65%, #03150f 100%)`,
+  background: "#f9ede1",
 };
 
 const useT = () => {
@@ -495,18 +496,18 @@ export const VisualOtak: React.FC<{ bare?: boolean }> = ({ bare }) => {
                 style={{
                   padding: "12px 26px",
                   borderRadius: 999,
-                  border: `2px solid ${i === activeLevel ? (i === 2 ? RED : GOLD) : "rgba(255,255,255,0.25)"}`,
+                  border: `2px solid ${i === activeLevel ? (i === 2 ? RED : GOLD) : "rgba(30,26,23,0.25)"}`,
                   backgroundColor:
                     i === activeLevel
                       ? i === 2
-                        ? "rgba(224,93,79,0.2)"
-                        : "rgba(227,179,65,0.16)"
+                        ? "rgba(198,40,40,0.16)"
+                        : "rgba(217,154,38,0.18)"
                       : "transparent",
                   fontFamily: "Jakarta",
                   fontWeight: 800,
                   fontSize: 30,
                   letterSpacing: 2,
-                  color: i === activeLevel ? "#ffffff" : "rgba(255,255,255,0.45)",
+                  color: i === activeLevel ? "#1e1a17" : "rgba(30,26,23,0.45)",
                 }}
               >
                 {label}

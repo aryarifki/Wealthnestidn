@@ -10,6 +10,8 @@ const FONT_CSS = `
 @font-face { font-family: 'Playfair'; src: url('${staticFile("fonts/playfair-700i.woff2")}') format('woff2'); font-weight: 700; font-style: italic; }
 @font-face { font-family: 'Grotesk'; src: url('${staticFile("fonts/grotesk-500.woff2")}') format('woff2'); font-weight: 500; }
 @font-face { font-family: 'Grotesk'; src: url('${staticFile("fonts/grotesk-700.woff2")}') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Baloo'; src: url('${staticFile("fonts/baloo-800.woff2")}') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Baloo'; src: url('${staticFile("fonts/baloo-800.woff2")}') format('woff2'); font-weight: 800; }
 `;
 
 export const FontStyles: React.FC = () => React.createElement("style", null, FONT_CSS);

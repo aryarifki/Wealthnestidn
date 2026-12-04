@@ -14,10 +14,11 @@ import {
  * Semua komponen digambar untuk mode produksi (tanpa audio/header sendiri).
  */
 
-const GOLD = "#e3b341";
+const GOLD = "#8c5000";
+const AMBER = "#ffc24d";
 const CREAM = "#f5efe0";
-const RED = "#e05d4f";
-const GREEN = "#3fae6a";
+const RED = "#c62828";
+const GREEN = "#2e7d32";
 const clamp = {
   extrapolateLeft: "clamp",
   extrapolateRight: "clamp",
@@ -110,23 +111,7 @@ export const VisualTimbangan: React.FC = () => {
       >
         2&times;
       </div>
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 1240,
-          textAlign: "center",
-          fontFamily: "Jakarta",
-          fontWeight: 800,
-          fontSize: 34,
-          letterSpacing: 4,
-          color: CREAM,
-          opacity: interpolate(frame, [130, 150], [0, 1], clamp),
-        }}
-      >
-        RUGI TERASA DUA KALI LIPAT
-      </div>
+      
     </AbsoluteFill>
   );
 };
@@ -215,6 +200,7 @@ export const VisualHentiSakit: React.FC = () => {
           boxShadow: "0 18px 50px rgba(0,0,0,0.6)",
         }}
       />
+      {/* jari yang menekan tombolnya */}
       <div
         style={{
           position: "absolute",
@@ -223,27 +209,10 @@ export const VisualHentiSakit: React.FC = () => {
           width: 70,
           height: 130,
           borderRadius: 35,
-          backgroundColor: GOLD,
-          boxShadow: "0 10px 30px rgba(0,0,0,0.55)",
+          backgroundColor: AMBER,
+          boxShadow: "0 10px 30px rgba(0,0,0,0.35)",
         }}
       />
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 1490,
-          textAlign: "center",
-          fontFamily: "Jakarta",
-          fontWeight: 800,
-          fontSize: 34,
-          letterSpacing: 4,
-          color: CREAM,
-          opacity: calm,
-        }}
-      >
-        YANG DICARI OTAK: SAKITNYA BERHENTI
-      </div>
     </AbsoluteFill>
   );
 };
@@ -267,8 +236,8 @@ export const VisualPulih: React.FC = () => {
           width: 190,
           height: 190,
           borderRadius: "50%",
-          backgroundColor: GOLD,
-          opacity: 0.25 + sun * 0.75,
+          backgroundColor: AMBER,
+          opacity: 0.35 + sun * 0.65,
           boxShadow: `0 0 ${60 + sun * 120}px rgba(227,179,65,0.75)`,
         }}
       />
@@ -279,7 +248,7 @@ export const VisualPulih: React.FC = () => {
           right: 90,
           top: top0 + 280 + body + 44,
           height: 3,
-          backgroundColor: "rgba(255,255,255,0.22)",
+          backgroundColor: "rgba(30,26,23,0.22)",
         }}
       />
       {drops.map((d, i) => {
@@ -317,23 +286,7 @@ export const VisualPulih: React.FC = () => {
           </div>
         );
       })}
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 1240,
-          textAlign: "center",
-          fontFamily: "Jakarta",
-          fontWeight: 800,
-          fontSize: 34,
-          letterSpacing: 4,
-          color: CREAM,
-          opacity: sun,
-        }}
-      >
-        SERING PULIH SEBELUM TUTUP
-      </div>
+      
     </AbsoluteFill>
   );
 };
@@ -395,41 +348,12 @@ export const VisualKunci: React.FC = () => {
             width: 44,
             height: 44,
             borderRadius: "50%",
-            backgroundColor: GOLD,
-            boxShadow: "0 0 0 12px rgba(227,179,65,0.18)",
+            backgroundColor: AMBER,
+            boxShadow: "0 0 0 12px rgba(255,194,77,0.25)",
           }}
         />
       </div>
-      <div
-        style={{
-          position: "absolute",
-          left: 330,
-          top: 890,
-          width: 420,
-          height: 420,
-          borderRadius: "50%",
-          border: `6px solid ${GOLD}`,
-          opacity: flash,
-          transform: `scale(${0.8 + flash * 0.5})`,
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 1280,
-          textAlign: "center",
-          fontFamily: "Jakarta",
-          fontWeight: 800,
-          fontSize: 34,
-          letterSpacing: 4,
-          color: CREAM,
-          opacity: grey,
-        }}
-      >
-        TERKUNCI. PERMANEN.
-      </div>
+      
     </AbsoluteFill>
   );
 };
@@ -454,7 +378,7 @@ export const VisualTulis: React.FC = () => {
           width: 640,
           height: 780,
           borderRadius: 30,
-          backgroundColor: CREAM,
+          backgroundColor: "#ffffff",
           transform: "rotate(-2deg)",
           boxShadow: "0 34px 80px rgba(0,0,0,0.6)",
           padding: "70px 64px",
@@ -481,7 +405,7 @@ export const VisualTulis: React.FC = () => {
               style={{
                 height: 26,
                 borderRadius: 13,
-                backgroundColor: "#274b3e",
+                backgroundColor: "#4e453f",
                 width: `${w * p * 100}%`,
                 marginBottom: 52,
                 opacity: 0.88,
@@ -498,7 +422,7 @@ export const VisualTulis: React.FC = () => {
             top: 150 + read * 470,
             height: 74,
             borderRadius: 18,
-            backgroundColor: "rgba(227,179,65,0.3)",
+            backgroundColor: "rgba(255,194,77,0.4)",
             opacity: read > 0 && read < 1 ? 1 : 0,
           }}
         />
@@ -539,8 +463,8 @@ export const VisualRencana: React.FC = () => {
           width: 470,
           height: 620,
           borderRadius: 28,
-          backgroundColor: CREAM,
-          boxShadow: "0 30px 70px rgba(0,0,0,0.6)",
+          backgroundColor: "#ffffff",
+          boxShadow: "0 30px 70px rgba(30,26,23,0.25)",
           padding: "52px 48px",
         }}
       >
@@ -594,7 +518,7 @@ export const VisualRencana: React.FC = () => {
                 style={{
                   height: 24,
                   borderRadius: 12,
-                  backgroundColor: "#274b3e",
+                  backgroundColor: "#4e453f",
                   width: [300, 250, 285][i],
                   opacity: 0.85,
                 }}
@@ -612,43 +536,14 @@ export const VisualRencana: React.FC = () => {
           width: 190,
           height: 260,
           borderRadius: "0 130px 130px 0",
-          border: `10px solid ${GOLD}`,
+          border: `10px solid ${AMBER}`,
           borderLeft: "none",
           opacity: shield,
           boxShadow: "0 0 60px rgba(227,179,65,0.5)",
         }}
       />
       {/* jari yang mendekat lalu terpental */}
-      <div
-        style={{
-          position: "absolute",
-          right: fingerX,
-          top: 800,
-          width: 96,
-          height: 150,
-          borderRadius: 48,
-          backgroundColor: GOLD,
-          boxShadow: "0 14px 36px rgba(0,0,0,0.55)",
-          transform: "rotate(90deg)",
-        }}
-      />
-      <div
-        style={{
-          position: "absolute",
-          left: 0,
-          right: 0,
-          top: 1330,
-          textAlign: "center",
-          fontFamily: "Jakarta",
-          fontWeight: 800,
-          fontSize: 34,
-          letterSpacing: 4,
-          color: CREAM,
-          opacity: interpolate(frame, [58, 74], [0, 1], clamp),
-        }}
-      >
-        RENCANA YANG MEMUTUSKAN
-      </div>
+      
     </AbsoluteFill>
   );
 };
