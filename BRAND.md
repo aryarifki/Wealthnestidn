@@ -38,6 +38,16 @@ Setiap beat narasi digambarkan oleh adegan animasi, bukan teks diam di latar kos
 - **Caption B, Pop per Kata:** varian penekanan, karaoke per kata mengikuti timing whisper; kata aktif emas dan membesar. Token sambung seperti "mu", "nya", "ku" wajib digabung ke kata sebelumnya. **Caption A, Pil Emas:** varian segmen tenang atau kutipan.
 - **Header standar:** logo 80px sudut kiri atas + "WEALTHNEST IDN" Jakarta 800 emas, selalu tampil di luar adegan hook.
 
+## Sampul / Thumbnail (dikunci 2026-12-04, pilihan Adryan: Cover A dan Cover C)
+
+Setiap video WAJIB punya sampul rancangan sebelum diunggah; sampul otomatis platform tidak dipakai. Kanvas 1080x1920, palet Pastel Terminal, kepala logo + nama kanal di atas, pil "SERI PSIKOLOGI UANG" di bawah. Komponen: `video/src/CoverLab.tsx`.
+
+- **Template A "Tanya Raksasa" (utama):** judul video sebagai teks sampul, satu kata kunci diperbesar dan diwarnai merah (#C62828), satu elemen visual isi di bawahnya (mis. grafik lilin jatuh). Dipakai untuk judul berbentuk pertanyaan atau pernyataan judul.
+- **Template C "Angka Kontras" (alternatif):** dua angka atau frasa kontras ditumpuk (Archivo Black, satu baris per frasa), kata hasil akhir dicoret merah bila konsepnya menuntut. Dipakai untuk topik berbingkai angka atau perbandingan waktu/skala. Dilarang menumpuk garis grafik di atas coretan.
+- Teks sampul maksimal ±7 kata, harus terbaca pada ukuran grid ponsel. Satu elemen visual dominan, tanpa teks penjelasan kecil.
+- Penerapan per platform: Instagram sampul diunggah sebagai cover saat publish; YouTube Shorts sampul dipilih dari bingkai video lewat aplikasi (pastikan bingkai hook kuat; untuk video panjang gunakan varian 1280x720 dari template yang sama); TikTok sampul dipilih dari bingkai video di aplikasi saat posting; Facebook mengikuti pilihan otomatis dari bingkai awal, jadi bingkai 0-1 detik video harus layak sampul.
+- Cover B "Tombol JUAL" di-drop oleh Adryan 2026-12-04; komponennya tetap di repo sebagai referensi, bukan template aktif.
+
 ## Aturan Produksi
 
 1. Tidak ada segmen panjang dengan latar kosong; setiap beat punya visual isi atau panel.
@@ -45,3 +55,4 @@ Setiap beat narasi digambarkan oleh adegan animasi, bukan teks diam di latar kos
 3. Adegan visual berjalan seirama kalimat yang sedang diucapkan (pemetaan per kalimat dari timing caption).
 4. Sebelum render final: cek still di tiap pergantian adegan. Sebelum unggah: dengarkan dan ASR-cek narasi.
 5. Konten edukasi, bukan rekomendasi. Topik sensitif (utang, judi, kehilangan) dibahas dengan empati dan mekanisme, tanpa menghakimi.
+6. Sampul rancangan (Template A atau C) dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun; tahap ini setara wajibnya dengan cek narasi.

@@ -22,6 +22,7 @@ import {
   VisualKawanan,
   VisualOtak,
 } from "./BrandLab2";
+import { CoverA, CoverB, CoverC } from "./CoverLab";
 
 const FPS = 30;
 
@@ -49,6 +50,9 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "VisualOtak", component: VisualOtak },
   { id: "VisualKawanan", component: VisualKawanan },
   { id: "VisualKalender", component: VisualKalender },
+  { id: "CoverA", component: CoverA },
+  { id: "CoverB", component: CoverB },
+  { id: "CoverC", component: CoverC },
 ];
 
 export const Root: React.FC = () => {
