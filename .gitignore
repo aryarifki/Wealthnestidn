@@ -1,0 +1,32 @@
+# Rahasia & kredensial — JANGAN PERNAH masuk repo
+.env
+.env.*
+*kaggle.json*
+
+# Audio referensi suara Adryan & hasil render suara
+ref*.wav
+*.wav
+output/
+output-*/
+
+# Perkakas eksternal (dibangun/diunduh ulang oleh tools/setup.sh)
+tools/whisper.cpp/
+tools/whisper-*.log
+tools/whisper-done.txt
+tools/bin/
+
+# Video
+video/node_modules/
+video/out/
+video/*.log
+video/.tmp-hf/
+video/hyperframes/*/renders/
+video/hyperframes/*/.hyperframes/
+video/public/narration.wav
+video/public/captions.json
+video/public/fx-*.mp4
+
+# Umum
+__pycache__/
+*.pyc
+.DS_Store
