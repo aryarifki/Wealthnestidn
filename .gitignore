@@ -1,6 +1,7 @@
 # Rahasia & kredensial — JANGAN PERNAH masuk repo
 .env
 .env.*
+!.env.example
 *kaggle.json*
 
 # Audio referensi suara Adryan & hasil render suara

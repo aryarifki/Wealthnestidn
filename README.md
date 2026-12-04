@@ -2,7 +2,51 @@
 
 Perkakas produksi kanal **Wealthnest IDN** (edukasi investasi & finansial,
 @Wealthnestidn): dari naskah sampai video Shorts siap unggah.
-Repo ini lokal dulu — belum terhubung ke GitHub.
+Repo publik: https://github.com/aryarifki/Wealthnestidn (lisensi Apache-2.0,
+lihat `LICENSE`).
+
+## Mulai Cepat (untuk pengguna lain)
+
+Siapa pun boleh clone repo ini dan memakai pipeline-nya.
+
+### Prasyarat
+
+- **Node.js 18+** — untuk Remotion & HyperFrames
+- **Python 3.10+**
+- **FFmpeg** terpasang di sistem
+- **cmake + compiler C++** — untuk build whisper.cpp
+- **Chrome/Chromium** — dipakai Remotion & HyperFrames saat render
+- **API key Gemini** — gratis dari Google AI Studio
+  (https://aistudio.google.com/apikey)
+
+### Langkah
+
+```bash
+git clone https://github.com/aryarifki/Wealthnestidn.git
+cd Wealthnestidn
+tools/setup.sh            # cek FFmpeg, build whisper.cpp, unduh model + yt-dlp
+cd video && npm install && cd ..
+export GEMINI_API_KEY="isi-key-kamu"   # kunci dibaca dari env ini
+```
+
+Render suara pertama (contoh memakai naskah bawaan repo):
+
+```bash
+python3 voice/gemini_tts.py content/naskah-video-01-panic-selling-2026-12-04.md \
+    --voice Charon --out output/narasi-gemini.wav
+```
+
+Lalu lanjutkan ke QC → caption → rakit video sesuai bagian
+"Cara pakai per tool" di bawah.
+
+Catatan untuk pengguna lain:
+
+- Kunci API dibaca dari environment variable `GEMINI_API_KEY`. Jalur
+  ekstraksi dari `~/telegram_bot.py` yang disebut di beberapa tempat adalah
+  kekhususan mesin pemilik repo — abaikan; cukup pakai env. `.env.example`
+  mencatat variabel yang dibutuhkan.
+- Jalur suara Luna (`voice/luna/`) berjalan di Kaggle GPU dan butuh akun
+  Kaggle gratis (https://www.kaggle.com) dengan `kaggle.json` milik sendiri.
 
 ## Peta pipeline
 
@@ -99,12 +143,35 @@ tools/bin/yt-dlp <url-video>   # untuk riset/referensi internal
 
 Semua pengecualian ini ditegakkan oleh `.gitignore`.
 
+## Perawatan & update
+
+- **Dependabot** (`.github/dependabot.yml`) membuka PR mingguan untuk
+  dependensi npm di `video/`; paket Remotion (`remotion`, `@remotion/*`)
+  dikelompokkan dalam satu grup. Update hanya masuk lewat PR yang ditinjau —
+  tidak ada auto-merge.
+- **`tools/check-updates.sh`** melaporkan versi terpasang vs versi terbaru
+  untuk npm, yt-dlp, whisper.cpp, dan FFmpeg. Skrip ini hanya melaporkan,
+  tidak menerapkan update apa pun.
+- Perkakas lokal (yt-dlp, whisper.cpp) dibangun/diunduh ulang oleh
+  `tools/setup.sh`; FFmpeg mengikuti update sistem operasi.
+
+## Branding & Konten
+
+Logo di `video/public/` dan seluruh isi folder `content/` (naskah, bank
+topik, bank formula hook) adalah milik kanal **Wealthnest IDN**. Keduanya ada
+di repo sebagai contoh nyata pipeline yang berjalan, bukan sebagai aset
+untuk dipakai ulang: pengguna lain **wajib menggantinya** dengan logo,
+naskah, dan konten milik sendiri.
+
 ## Struktur
 
 ```
 wealthnest-tools/
 ├─ README.md
 ├─ .gitignore
+├─ .env.example   contoh variabel lingkungan (GEMINI_API_KEY)
+├─ .github/
+│  └─ dependabot.yml   PR update npm mingguan (grup Remotion)
 ├─ content/     naskah video #1 (panic selling), bank 20 topik psikologi uang, bank formula hook
 ├─ voice/
 │  ├─ gemini_tts.py
@@ -112,6 +179,7 @@ wealthnest-tools/
 │  └─ luna/     notebook produksi + kernel-metadata.json + README alur Kaggle
 ├─ tools/
 │  ├─ setup.sh               cek/siapkan FFmpeg, whisper.cpp, yt-dlp
+│  ├─ check-updates.sh       laporan versi terpasang vs terbaru (semua komponen)
 │  ├─ caption_timestamps.py  pembungkus whisper.cpp → JSON caption
 │  ├─ bin/yt-dlp             (tidak di-commit; unduh ulang via setup.sh)
 │  └─ whisper.cpp/           (tidak di-commit; clone+build via setup.sh)

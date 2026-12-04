@@ -1,0 +1,14 @@
+# Dependabot — PR update mingguan untuk dependensi npm di video/.
+# Paket Remotion dikelompokkan jadi satu PR agar tidak berserakan.
+# Update hanya masuk lewat PR yang ditinjau; tidak ada auto-merge.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/video"
+    schedule:
+      interval: "weekly"
+    groups:
+      remotion:
+        patterns:
+          - "remotion"
+          - "@remotion/*"
