@@ -398,8 +398,8 @@ export const Short2: React.FC = () => {
       <Sfx at={63.6} src="sfx/ding.wav" volume={0.7} />
       <Sfx at={65.9} src="sfx/ding.wav" volume={0.7} />
       <Sfx at={73.3} src="sfx/whoosh.wav" />
-      <Sfx at={75.4} src="sfx/klik.wav" />
-      <Sfx at={76.2} src="sfx/lonceng.wav" volume={0.85} />
+      <Sfx at={75.7} src="sfx/klik.wav" />
+      <Sfx at={76.5} src="sfx/lonceng.wav" volume={0.85} />
 
       <Sequence from={0} durationInFrames={S(NARR_END)}>
         <LogoCorner />

@@ -1,0 +1,2552 @@
+{
+ "sentences": [
+  {
+   "text": "Satu orang menjanjikan uangmu naik lima puluh persen dalam empat puluh lima hari.",
+   "start": 0.0,
+   "end": 5.48,
+   "words": [
+    {
+     "w": "Satu",
+     "start": 0.0,
+     "end": 0.64
+    },
+    {
+     "w": "orang",
+     "start": 0.64,
+     "end": 0.9
+    },
+    {
+     "w": "menjanjikan",
+     "start": 0.9,
+     "end": 1.82
+    },
+    {
+     "w": "uangmu",
+     "start": 1.82,
+     "end": 2.1
+    },
+    {
+     "w": "naik",
+     "start": 2.1,
+     "end": 2.48
+    },
+    {
+     "w": "lima",
+     "start": 2.48,
+     "end": 3.28
+    },
+    {
+     "w": "puluh",
+     "start": 3.28,
+     "end": 3.74
+    },
+    {
+     "w": "persen",
+     "start": 3.74,
+     "end": 3.74
+    },
+    {
+     "w": "dalam",
+     "start": 3.74,
+     "end": 4.16
+    },
+    {
+     "w": "empat",
+     "start": 4.16,
+     "end": 4.86
+    },
+    {
+     "w": "puluh",
+     "start": 4.86,
+     "end": 4.86
+    },
+    {
+     "w": "lima",
+     "start": 4.86,
+     "end": 4.86
+    },
+    {
+     "w": "hari.",
+     "start": 4.86,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "text": "Dan ribuan orang percaya.",
+   "start": 5.92,
+   "end": 7.82,
+   "words": [
+    {
+     "w": "Dan",
+     "start": 5.92,
+     "end": 6.26
+    },
+    {
+     "w": "ribuan",
+     "start": 6.26,
+     "end": 6.74
+    },
+    {
+     "w": "orang",
+     "start": 6.74,
+     "end": 7.1
+    },
+    {
+     "w": "percaya.",
+     "start": 7.1,
+     "end": 7.82
+    }
+   ]
+  },
+  {
+   "text": "Namanya Charles Ponzi.",
+   "start": 8.4,
+   "end": 10.3,
+   "words": [
+    {
+     "w": "Namanya",
+     "start": 8.4,
+     "end": 9.02
+    },
+    {
+     "w": "Charles",
+     "start": 9.02,
+     "end": 9.7
+    },
+    {
+     "w": "Ponzi.",
+     "start": 9.7,
+     "end": 10.3
+    }
+   ]
+  },
+  {
+   "text": "Boston, tahun seribu sembilan ratus dua puluh.",
+   "start": 10.78,
+   "end": 14.12,
+   "words": [
+    {
+     "w": "Boston,",
+     "start": 10.78,
+     "end": 11.1
+    },
+    {
+     "w": "tahun",
+     "start": 11.1,
+     "end": 11.72
+    },
+    {
+     "w": "seribu",
+     "start": 11.72,
+     "end": 12.96
+    },
+    {
+     "w": "sembilan",
+     "start": 13.192,
+     "end": 13.424
+    },
+    {
+     "w": "ratus",
+     "start": 13.424,
+     "end": 13.656
+    },
+    {
+     "w": "dua",
+     "start": 13.656,
+     "end": 13.888
+    },
+    {
+     "w": "puluh.",
+     "start": 13.888,
+     "end": 14.12
+    }
+   ]
+  },
+  {
+   "text": "Kedoknya terdengar pintar: kupon balasan pos internasional.",
+   "start": 14.12,
+   "end": 17.88,
+   "words": [
+    {
+     "w": "Kedoknya",
+     "start": 14.12,
+     "end": 14.5
+    },
+    {
+     "w": "terdengar",
+     "start": 14.5,
+     "end": 14.94
+    },
+    {
+     "w": "pintar:",
+     "start": 14.94,
+     "end": 15.42
+    },
+    {
+     "w": "kupon",
+     "start": 16.02,
+     "end": 16.28
+    },
+    {
+     "w": "balasan",
+     "start": 16.28,
+     "end": 16.64
+    },
+    {
+     "w": "pos",
+     "start": 16.64,
+     "end": 16.96
+    },
+    {
+     "w": "internasional.",
+     "start": 16.96,
+     "end": 17.88
+    }
+   ]
+  },
+  {
+   "text": "Kupon ini dibeli murah di Eropa, lalu ditukar di Amerika dengan nilai jauh lebih tinggi.",
+   "start": 18.5,
+   "end": 23.5,
+   "words": [
+    {
+     "w": "Kupon",
+     "start": 18.5,
+     "end": 18.82
+    },
+    {
+     "w": "ini",
+     "start": 18.82,
+     "end": 19.04
+    },
+    {
+     "w": "dibeli",
+     "start": 19.04,
+     "end": 19.18
+    },
+    {
+     "w": "murah",
+     "start": 19.34,
+     "end": 19.64
+    },
+    {
+     "w": "di",
+     "start": 19.64,
+     "end": 19.76
+    },
+    {
+     "w": "Eropa,",
+     "start": 19.76,
+     "end": 20.06
+    },
+    {
+     "w": "lalu",
+     "start": 20.64,
+     "end": 20.8
+    },
+    {
+     "w": "ditukar",
+     "start": 20.8,
+     "end": 21.24
+    },
+    {
+     "w": "di",
+     "start": 21.24,
+     "end": 21.36
+    },
+    {
+     "w": "Amerika",
+     "start": 21.36,
+     "end": 21.74
+    },
+    {
+     "w": "dengan",
+     "start": 21.74,
+     "end": 22.02
+    },
+    {
+     "w": "nilai",
+     "start": 22.02,
+     "end": 22.44
+    },
+    {
+     "w": "jauh",
+     "start": 22.44,
+     "end": 22.9
+    },
+    {
+     "w": "lebih",
+     "start": 22.9,
+     "end": 23.08
+    },
+    {
+     "w": "tinggi.",
+     "start": 23.08,
+     "end": 23.5
+    }
+   ]
+  },
+  {
+   "text": "Selisih itulah, kata Ponzi, yang jadi keuntunganmu.",
+   "start": 24.12,
+   "end": 27.18,
+   "words": [
+    {
+     "w": "Selisih",
+     "start": 24.12,
+     "end": 24.4
+    },
+    {
+     "w": "itulah,",
+     "start": 24.4,
+     "end": 24.86
+    },
+    {
+     "w": "kata",
+     "start": 24.86,
+     "end": 25.14
+    },
+    {
+     "w": "Ponzi,",
+     "start": 25.14,
+     "end": 25.6
+    },
+    {
+     "w": "yang",
+     "start": 25.6,
+     "end": 26.16
+    },
+    {
+     "w": "jadi",
+     "start": 26.16,
+     "end": 26.44
+    },
+    {
+     "w": "keuntunganmu.",
+     "start": 26.44,
+     "end": 27.18
+    }
+   ]
+  },
+  {
+   "text": "Orang antre di kantornya sambil membawa uang tunai.",
+   "start": 27.18,
+   "end": 31.24,
+   "words": [
+    {
+     "w": "Orang",
+     "start": 27.18,
+     "end": 28.3
+    },
+    {
+     "w": "antre",
+     "start": 28.3,
+     "end": 28.8
+    },
+    {
+     "w": "di",
+     "start": 28.8,
+     "end": 28.94
+    },
+    {
+     "w": "kantornya",
+     "start": 28.94,
+     "end": 29.52
+    },
+    {
+     "w": "sambil",
+     "start": 29.88,
+     "end": 30.16
+    },
+    {
+     "w": "membawa",
+     "start": 30.16,
+     "end": 30.5
+    },
+    {
+     "w": "uang",
+     "start": 30.5,
+     "end": 30.88
+    },
+    {
+     "w": "tunai.",
+     "start": 30.88,
+     "end": 31.24
+    }
+   ]
+  },
+  {
+   "text": "Yang sudah dapat untung bercerita ke mana-mana.",
+   "start": 31.62,
+   "end": 33.9,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 31.62,
+     "end": 31.8
+    },
+    {
+     "w": "sudah",
+     "start": 31.8,
+     "end": 32.02
+    },
+    {
+     "w": "dapat",
+     "start": 32.02,
+     "end": 32.24
+    },
+    {
+     "w": "untung",
+     "start": 32.24,
+     "end": 32.68
+    },
+    {
+     "w": "bercerita",
+     "start": 32.68,
+     "end": 33.2
+    },
+    {
+     "w": "ke",
+     "start": 33.2,
+     "end": 33.6
+    },
+    {
+     "w": "mana-mana.",
+     "start": 33.6,
+     "end": 33.9
+    }
+   ]
+  },
+  {
+   "text": "Yang baru datang tidak mau ketinggalan.",
+   "start": 34.32,
+   "end": 35.86,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 34.32,
+     "end": 34.42
+    },
+    {
+     "w": "baru",
+     "start": 34.42,
+     "end": 34.64
+    },
+    {
+     "w": "datang",
+     "start": 34.64,
+     "end": 35.02
+    },
+    {
+     "w": "tidak",
+     "start": 35.02,
+     "end": 35.36
+    },
+    {
+     "w": "mau",
+     "start": 35.36,
+     "end": 35.72
+    },
+    {
+     "w": "ketinggalan.",
+     "start": 35.72,
+     "end": 35.86
+    }
+   ]
+  },
+  {
+   "text": "Dalam delapan bulan, sekitar lima belas juta dolar mengalir ke tangannya.",
+   "start": 36.86,
+   "end": 41.2,
+   "words": [
+    {
+     "w": "Dalam",
+     "start": 36.86,
+     "end": 37.18
+    },
+    {
+     "w": "delapan",
+     "start": 37.18,
+     "end": 37.46
+    },
+    {
+     "w": "bulan,",
+     "start": 37.46,
+     "end": 37.92
+    },
+    {
+     "w": "sekitar",
+     "start": 38.28,
+     "end": 38.54
+    },
+    {
+     "w": "lima",
+     "start": 38.54,
+     "end": 38.92
+    },
+    {
+     "w": "belas",
+     "start": 38.92,
+     "end": 38.92
+    },
+    {
+     "w": "juta",
+     "start": 38.92,
+     "end": 39.34
+    },
+    {
+     "w": "dolar",
+     "start": 39.34,
+     "end": 39.64
+    },
+    {
+     "w": "mengalir",
+     "start": 39.64,
+     "end": 40.18
+    },
+    {
+     "w": "ke",
+     "start": 40.18,
+     "end": 40.8
+    },
+    {
+     "w": "tangannya.",
+     "start": 41.0,
+     "end": 41.2
+    }
+   ]
+  },
+  {
+   "text": "Tapi ada satu masalah kecil.",
+   "start": 41.2,
+   "end": 42.86,
+   "words": [
+    {
+     "w": "Tapi",
+     "start": 41.2,
+     "end": 41.6
+    },
+    {
+     "w": "ada",
+     "start": 41.6,
+     "end": 41.84
+    },
+    {
+     "w": "satu",
+     "start": 41.84,
+     "end": 42.12
+    },
+    {
+     "w": "masalah",
+     "start": 42.12,
+     "end": 42.44
+    },
+    {
+     "w": "kecil.",
+     "start": 42.44,
+     "end": 42.86
+    }
+   ]
+  },
+  {
+   "text": "Untuk menutup janjinya, Ponzi butuh sekitar seratus enam puluh juta kupon beredar di seluruh dunia.",
+   "start": 43.38,
+   "end": 48.7,
+   "words": [
+    {
+     "w": "Untuk",
+     "start": 43.38,
+     "end": 43.74
+    },
+    {
+     "w": "menutup",
+     "start": 43.74,
+     "end": 44.04
+    },
+    {
+     "w": "janjinya,",
+     "start": 44.04,
+     "end": 44.6
+    },
+    {
+     "w": "Ponzi",
+     "start": 44.98,
+     "end": 45.22
+    },
+    {
+     "w": "butuh",
+     "start": 45.22,
+     "end": 45.46
+    },
+    {
+     "w": "sekitar",
+     "start": 45.46,
+     "end": 45.84
+    },
+    {
+     "w": "seratus",
+     "start": 45.84,
+     "end": 46.86
+    },
+    {
+     "w": "enam",
+     "start": 46.86,
+     "end": 46.86
+    },
+    {
+     "w": "puluh",
+     "start": 46.86,
+     "end": 46.86
+    },
+    {
+     "w": "juta",
+     "start": 46.86,
+     "end": 46.86
+    },
+    {
+     "w": "kupon",
+     "start": 46.86,
+     "end": 47.28
+    },
+    {
+     "w": "beredar",
+     "start": 47.28,
+     "end": 47.72
+    },
+    {
+     "w": "di",
+     "start": 47.72,
+     "end": 47.88
+    },
+    {
+     "w": "seluruh",
+     "start": 47.88,
+     "end": 48.34
+    },
+    {
+     "w": "dunia.",
+     "start": 48.34,
+     "end": 48.7
+    }
+   ]
+  },
+  {
+   "text": "Kenyataannya, kupon yang ada cuma sekitar dua puluh tujuh ribu.",
+   "start": 49.14,
+   "end": 52.9,
+   "words": [
+    {
+     "w": "Kenyataannya,",
+     "start": 49.14,
+     "end": 49.82
+    },
+    {
+     "w": "kupon",
+     "start": 50.16,
+     "end": 50.4
+    },
+    {
+     "w": "yang",
+     "start": 50.4,
+     "end": 50.54
+    },
+    {
+     "w": "ada",
+     "start": 50.54,
+     "end": 50.8
+    },
+    {
+     "w": "cuma",
+     "start": 50.8,
+     "end": 51.04
+    },
+    {
+     "w": "sekitar",
+     "start": 51.04,
+     "end": 51.48
+    },
+    {
+     "w": "dua",
+     "start": 51.48,
+     "end": 52.04
+    },
+    {
+     "w": "puluh",
+     "start": 52.04,
+     "end": 52.44
+    },
+    {
+     "w": "tujuh",
+     "start": 52.44,
+     "end": 52.9
+    },
+    {
+     "w": "ribu.",
+     "start": 52.9,
+     "end": 52.9
+    }
+   ]
+  },
+  {
+   "text": "Jadi dari mana uang pembayar untung itu datang?",
+   "start": 52.9,
+   "end": 55.96,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 52.9,
+     "end": 53.72
+    },
+    {
+     "w": "dari",
+     "start": 54.1,
+     "end": 54.22
+    },
+    {
+     "w": "mana",
+     "start": 54.22,
+     "end": 54.56
+    },
+    {
+     "w": "uang",
+     "start": 54.56,
+     "end": 54.78
+    },
+    {
+     "w": "pembayar",
+     "start": 54.78,
+     "end": 55.14
+    },
+    {
+     "w": "untung",
+     "start": 55.14,
+     "end": 55.36
+    },
+    {
+     "w": "itu",
+     "start": 55.36,
+     "end": 55.58
+    },
+    {
+     "w": "datang?",
+     "start": 55.58,
+     "end": 55.96
+    }
+   ]
+  },
+  {
+   "text": "Dari kantong orang yang datang setelahmu.",
+   "start": 56.4,
+   "end": 58.7,
+   "words": [
+    {
+     "w": "Dari",
+     "start": 56.4,
+     "end": 56.72
+    },
+    {
+     "w": "kantong",
+     "start": 56.72,
+     "end": 57.14
+    },
+    {
+     "w": "orang",
+     "start": 57.14,
+     "end": 57.4
+    },
+    {
+     "w": "yang",
+     "start": 57.4,
+     "end": 57.66
+    },
+    {
+     "w": "datang",
+     "start": 57.66,
+     "end": 58.1
+    },
+    {
+     "w": "setelahmu.",
+     "start": 58.1,
+     "end": 58.7
+    }
+   ]
+  },
+  {
+   "text": "Uang pendatang baru dipakai membayar orang lama.",
+   "start": 59.24,
+   "end": 61.48,
+   "words": [
+    {
+     "w": "Uang",
+     "start": 59.24,
+     "end": 59.5
+    },
+    {
+     "w": "pendatang",
+     "start": 59.5,
+     "end": 59.88
+    },
+    {
+     "w": "baru",
+     "start": 59.88,
+     "end": 60.1
+    },
+    {
+     "w": "dipakai",
+     "start": 60.1,
+     "end": 60.42
+    },
+    {
+     "w": "membayar",
+     "start": 60.42,
+     "end": 61.0
+    },
+    {
+     "w": "orang",
+     "start": 61.0,
+     "end": 61.2
+    },
+    {
+     "w": "lama.",
+     "start": 61.2,
+     "end": 61.48
+    }
+   ]
+  },
+  {
+   "text": "Selama yang datang lebih banyak dari yang keluar, mesin ini terlihat seperti keajaiban.",
+   "start": 61.9,
+   "end": 66.04,
+   "words": [
+    {
+     "w": "Selama",
+     "start": 61.9,
+     "end": 62.22
+    },
+    {
+     "w": "yang",
+     "start": 62.22,
+     "end": 62.38
+    },
+    {
+     "w": "datang",
+     "start": 62.38,
+     "end": 62.74
+    },
+    {
+     "w": "lebih",
+     "start": 62.74,
+     "end": 62.9
+    },
+    {
+     "w": "banyak",
+     "start": 62.9,
+     "end": 63.18
+    },
+    {
+     "w": "dari",
+     "start": 63.18,
+     "end": 63.4
+    },
+    {
+     "w": "yang",
+     "start": 63.4,
+     "end": 63.62
+    },
+    {
+     "w": "keluar,",
+     "start": 63.62,
+     "end": 63.9
+    },
+    {
+     "w": "mesin",
+     "start": 64.36,
+     "end": 64.54
+    },
+    {
+     "w": "ini",
+     "start": 64.54,
+     "end": 64.74
+    },
+    {
+     "w": "terlihat",
+     "start": 64.74,
+     "end": 65.08
+    },
+    {
+     "w": "seperti",
+     "start": 65.08,
+     "end": 65.46
+    },
+    {
+     "w": "keajaiban.",
+     "start": 65.46,
+     "end": 66.04
+    }
+   ]
+  },
+  {
+   "text": "Sampai satu koran, Boston Post, mulai bertanya dan membongkar masa lalunya.",
+   "start": 66.58,
+   "end": 71.0,
+   "words": [
+    {
+     "w": "Sampai",
+     "start": 66.58,
+     "end": 67.02
+    },
+    {
+     "w": "satu",
+     "start": 67.02,
+     "end": 67.32
+    },
+    {
+     "w": "koran,",
+     "start": 67.32,
+     "end": 67.68
+    },
+    {
+     "w": "Boston",
+     "start": 68.1,
+     "end": 68.36
+    },
+    {
+     "w": "Post,",
+     "start": 68.36,
+     "end": 68.64
+    },
+    {
+     "w": "mulai",
+     "start": 68.64,
+     "end": 69.28
+    },
+    {
+     "w": "bertanya",
+     "start": 69.28,
+     "end": 69.62
+    },
+    {
+     "w": "dan",
+     "start": 69.62,
+     "end": 69.82
+    },
+    {
+     "w": "membongkar",
+     "start": 69.82,
+     "end": 70.72
+    },
+    {
+     "w": "masa",
+     "start": 70.72,
+     "end": 70.72
+    },
+    {
+     "w": "lalunya.",
+     "start": 70.72,
+     "end": 71.0
+    }
+   ]
+  },
+  {
+   "text": "Antrean berubah jadi kepanikan, dan dalam hitungan hari semuanya runtuh.",
+   "start": 71.52,
+   "end": 75.38,
+   "words": [
+    {
+     "w": "Antrean",
+     "start": 71.52,
+     "end": 71.98
+    },
+    {
+     "w": "berubah",
+     "start": 71.98,
+     "end": 72.28
+    },
+    {
+     "w": "jadi",
+     "start": 72.28,
+     "end": 72.56
+    },
+    {
+     "w": "kepanikan,",
+     "start": 72.56,
+     "end": 73.1
+    },
+    {
+     "w": "dan",
+     "start": 73.1,
+     "end": 73.54
+    },
+    {
+     "w": "dalam",
+     "start": 73.54,
+     "end": 73.78
+    },
+    {
+     "w": "hitungan",
+     "start": 73.78,
+     "end": 74.24
+    },
+    {
+     "w": "hari",
+     "start": 74.24,
+     "end": 74.46
+    },
+    {
+     "w": "semuanya",
+     "start": 74.46,
+     "end": 74.98
+    },
+    {
+     "w": "runtuh.",
+     "start": 74.98,
+     "end": 75.38
+    }
+   ]
+  },
+  {
+   "text": "Ponzi dipenjara, lalu dideportasi, dan meninggal tanpa uang di Brasil tahun seribu sembilan ratus empat puluh sembilan.",
+   "start": 75.82,
+   "end": 82.08,
+   "words": [
+    {
+     "w": "Ponzi",
+     "start": 75.82,
+     "end": 76.16
+    },
+    {
+     "w": "dipenjara,",
+     "start": 76.16,
+     "end": 76.26
+    },
+    {
+     "w": "lalu",
+     "start": 77.04,
+     "end": 77.22
+    },
+    {
+     "w": "dideportasi,",
+     "start": 77.22,
+     "end": 77.34
+    },
+    {
+     "w": "dan",
+     "start": 77.88,
+     "end": 78.14
+    },
+    {
+     "w": "meninggal",
+     "start": 78.14,
+     "end": 78.58
+    },
+    {
+     "w": "tanpa",
+     "start": 78.58,
+     "end": 78.9
+    },
+    {
+     "w": "uang",
+     "start": 78.9,
+     "end": 79.12
+    },
+    {
+     "w": "di",
+     "start": 79.12,
+     "end": 79.24
+    },
+    {
+     "w": "Brasil",
+     "start": 79.24,
+     "end": 79.6
+    },
+    {
+     "w": "tahun",
+     "start": 79.6,
+     "end": 80.0
+    },
+    {
+     "w": "seribu",
+     "start": 80.0,
+     "end": 81.14
+    },
+    {
+     "w": "sembilan",
+     "start": 81.297,
+     "end": 81.453
+    },
+    {
+     "w": "ratus",
+     "start": 81.453,
+     "end": 81.61
+    },
+    {
+     "w": "empat",
+     "start": 81.61,
+     "end": 81.767
+    },
+    {
+     "w": "puluh",
+     "start": 81.767,
+     "end": 81.923
+    },
+    {
+     "w": "sembilan.",
+     "start": 81.923,
+     "end": 82.08
+    }
+   ]
+  },
+  {
+   "text": "Namanya abadi, tapi bukan sebagai jenius investasi, melainkan sebagai nama resmi penipuan ini: skema Ponzi.",
+   "start": 82.08,
+   "end": 88.88,
+   "words": [
+    {
+     "w": "Namanya",
+     "start": 82.08,
+     "end": 82.64
+    },
+    {
+     "w": "abadi,",
+     "start": 82.64,
+     "end": 83.12
+    },
+    {
+     "w": "tapi",
+     "start": 83.5,
+     "end": 83.66
+    },
+    {
+     "w": "bukan",
+     "start": 83.66,
+     "end": 83.94
+    },
+    {
+     "w": "sebagai",
+     "start": 83.94,
+     "end": 84.26
+    },
+    {
+     "w": "jenius",
+     "start": 84.26,
+     "end": 84.7
+    },
+    {
+     "w": "investasi,",
+     "start": 84.7,
+     "end": 85.34
+    },
+    {
+     "w": "melainkan",
+     "start": 85.72,
+     "end": 86.12
+    },
+    {
+     "w": "sebagai",
+     "start": 86.12,
+     "end": 86.4
+    },
+    {
+     "w": "nama",
+     "start": 86.4,
+     "end": 86.8
+    },
+    {
+     "w": "resmi",
+     "start": 86.8,
+     "end": 87.06
+    },
+    {
+     "w": "penipuan",
+     "start": 87.06,
+     "end": 87.44
+    },
+    {
+     "w": "ini:",
+     "start": 87.44,
+     "end": 87.74
+    },
+    {
+     "w": "skema",
+     "start": 87.74,
+     "end": 88.28
+    },
+    {
+     "w": "Ponzi.",
+     "start": 88.28,
+     "end": 88.88
+    }
+   ]
+  },
+  {
+   "text": "Jadi kalau ada yang menjanjikan untung besar, cepat, dan tanpa risiko, ingat satu hal.",
+   "start": 89.24,
+   "end": 93.8,
+   "words": [
+    {
+     "w": "Jadi",
+     "start": 89.24,
+     "end": 89.44
+    },
+    {
+     "w": "kalau",
+     "start": 89.56,
+     "end": 89.72
+    },
+    {
+     "w": "ada",
+     "start": 89.72,
+     "end": 89.9
+    },
+    {
+     "w": "yang",
+     "start": 89.9,
+     "end": 90.02
+    },
+    {
+     "w": "menjanjikan",
+     "start": 90.02,
+     "end": 90.52
+    },
+    {
+     "w": "untung",
+     "start": 90.52,
+     "end": 90.94
+    },
+    {
+     "w": "besar,",
+     "start": 90.94,
+     "end": 91.22
+    },
+    {
+     "w": "cepat,",
+     "start": 91.58,
+     "end": 91.84
+    },
+    {
+     "w": "dan",
+     "start": 91.84,
+     "end": 92.04
+    },
+    {
+     "w": "tanpa",
+     "start": 92.04,
+     "end": 92.38
+    },
+    {
+     "w": "risiko,",
+     "start": 92.38,
+     "end": 92.74
+    },
+    {
+     "w": "ingat",
+     "start": 93.14,
+     "end": 93.36
+    },
+    {
+     "w": "satu",
+     "start": 93.36,
+     "end": 93.58
+    },
+    {
+     "w": "hal.",
+     "start": 93.58,
+     "end": 93.8
+    }
+   ]
+  },
+  {
+   "text": "Kalau kamu tidak tahu uangnya datang dari mana, kemungkinan besar uangnya datang dari orang seperti kamu.",
+   "start": 94.3,
+   "end": 98.76,
+   "words": [
+    {
+     "w": "Kalau",
+     "start": 94.3,
+     "end": 94.46
+    },
+    {
+     "w": "kamu",
+     "start": 94.46,
+     "end": 94.72
+    },
+    {
+     "w": "tidak",
+     "start": 94.72,
+     "end": 94.92
+    },
+    {
+     "w": "tahu",
+     "start": 94.92,
+     "end": 95.14
+    },
+    {
+     "w": "uangnya",
+     "start": 95.14,
+     "end": 95.46
+    },
+    {
+     "w": "datang",
+     "start": 95.46,
+     "end": 95.7
+    },
+    {
+     "w": "dari",
+     "start": 95.7,
+     "end": 95.88
+    },
+    {
+     "w": "mana,",
+     "start": 95.88,
+     "end": 96.1
+    },
+    {
+     "w": "kemungkinan",
+     "start": 96.48,
+     "end": 96.8
+    },
+    {
+     "w": "besar",
+     "start": 96.8,
+     "end": 97.0
+    },
+    {
+     "w": "uangnya",
+     "start": 97.0,
+     "end": 97.42
+    },
+    {
+     "w": "datang",
+     "start": 97.42,
+     "end": 97.72
+    },
+    {
+     "w": "dari",
+     "start": 97.72,
+     "end": 97.94
+    },
+    {
+     "w": "orang",
+     "start": 97.94,
+     "end": 98.12
+    },
+    {
+     "w": "seperti",
+     "start": 98.12,
+     "end": 98.42
+    },
+    {
+     "w": "kamu.",
+     "start": 98.42,
+     "end": 98.76
+    }
+   ]
+  },
+  {
+   "text": "Pernah ditawari untung besar tanpa risiko? Tulis di komen.",
+   "start": 99.24,
+   "end": 101.78,
+   "words": [
+    {
+     "w": "Pernah",
+     "start": 99.24,
+     "end": 99.44
+    },
+    {
+     "w": "ditawari",
+     "start": 99.44,
+     "end": 99.56
+    },
+    {
+     "w": "untung",
+     "start": 99.8,
+     "end": 100.06
+    },
+    {
+     "w": "besar",
+     "start": 100.06,
+     "end": 100.26
+    },
+    {
+     "w": "tanpa",
+     "start": 100.26,
+     "end": 100.58
+    },
+    {
+     "w": "risiko?",
+     "start": 100.58,
+     "end": 100.94
+    },
+    {
+     "w": "Tulis",
+     "start": 101.28,
+     "end": 101.52
+    },
+    {
+     "w": "di",
+     "start": 101.52,
+     "end": 101.64
+    },
+    {
+     "w": "komen.",
+     "start": 101.64,
+     "end": 101.78
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Satu",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "w": "orang",
+   "start": 0.64,
+   "end": 0.9
+  },
+  {
+   "w": "menjanjikan",
+   "start": 0.9,
+   "end": 1.82
+  },
+  {
+   "w": "uang",
+   "start": 1.82,
+   "end": 2.1
+  },
+  {
+   "w": "-unaik",
+   "start": 2.1,
+   "end": 2.48
+  },
+  {
+   "w": "50",
+   "start": 2.48,
+   "end": 3.28
+  },
+  {
+   "w": "%",
+   "start": 3.28,
+   "end": 3.74
+  },
+  {
+   "w": "dalam",
+   "start": 3.74,
+   "end": 4.16
+  },
+  {
+   "w": "45",
+   "start": 4.16,
+   "end": 4.86
+  },
+  {
+   "w": "hari,",
+   "start": 4.86,
+   "end": 5.48
+  },
+  {
+   "w": "dan",
+   "start": 5.92,
+   "end": 6.26
+  },
+  {
+   "w": "ribuan",
+   "start": 6.26,
+   "end": 6.74
+  },
+  {
+   "w": "orang",
+   "start": 6.74,
+   "end": 7.1
+  },
+  {
+   "w": "percaya,",
+   "start": 7.1,
+   "end": 7.82
+  },
+  {
+   "w": "namanya",
+   "start": 8.4,
+   "end": 9.02
+  },
+  {
+   "w": "Charles",
+   "start": 9.02,
+   "end": 9.7
+  },
+  {
+   "w": "Ponsi,",
+   "start": 9.7,
+   "end": 10.3
+  },
+  {
+   "w": "Boston",
+   "start": 10.78,
+   "end": 11.1
+  },
+  {
+   "w": "tahun",
+   "start": 11.1,
+   "end": 11.72
+  },
+  {
+   "w": "1920.",
+   "start": 11.72,
+   "end": 12.96
+  },
+  {
+   "w": "Kedoknya",
+   "start": 14.12,
+   "end": 14.5
+  },
+  {
+   "w": "terdengal",
+   "start": 14.5,
+   "end": 14.94
+  },
+  {
+   "w": "pintar,",
+   "start": 14.94,
+   "end": 15.42
+  },
+  {
+   "w": "kupon",
+   "start": 16.02,
+   "end": 16.28
+  },
+  {
+   "w": "balasan",
+   "start": 16.28,
+   "end": 16.64
+  },
+  {
+   "w": "post",
+   "start": 16.64,
+   "end": 16.96
+  },
+  {
+   "w": "-internasional,",
+   "start": 16.96,
+   "end": 17.88
+  },
+  {
+   "w": "kupon",
+   "start": 18.5,
+   "end": 18.82
+  },
+  {
+   "w": "ini",
+   "start": 18.82,
+   "end": 19.04
+  },
+  {
+   "w": "di",
+   "start": 19.04,
+   "end": 19.18
+  },
+  {
+   "w": "beli",
+   "start": 19.18,
+   "end": 19.34
+  },
+  {
+   "w": "murah",
+   "start": 19.34,
+   "end": 19.64
+  },
+  {
+   "w": "di",
+   "start": 19.64,
+   "end": 19.76
+  },
+  {
+   "w": "Europa,",
+   "start": 19.76,
+   "end": 20.06
+  },
+  {
+   "w": "lalu",
+   "start": 20.64,
+   "end": 20.8
+  },
+  {
+   "w": "ditukar",
+   "start": 20.8,
+   "end": 21.24
+  },
+  {
+   "w": "di",
+   "start": 21.24,
+   "end": 21.36
+  },
+  {
+   "w": "Amerika",
+   "start": 21.36,
+   "end": 21.74
+  },
+  {
+   "w": "dengan",
+   "start": 21.74,
+   "end": 22.02
+  },
+  {
+   "w": "nilai",
+   "start": 22.02,
+   "end": 22.44
+  },
+  {
+   "w": "jauh",
+   "start": 22.44,
+   "end": 22.9
+  },
+  {
+   "w": "lebih",
+   "start": 22.9,
+   "end": 23.08
+  },
+  {
+   "w": "tinggi,",
+   "start": 23.08,
+   "end": 23.5
+  },
+  {
+   "w": "selesih",
+   "start": 24.12,
+   "end": 24.4
+  },
+  {
+   "w": "itulah",
+   "start": 24.4,
+   "end": 24.86
+  },
+  {
+   "w": "kata",
+   "start": 24.86,
+   "end": 25.14
+  },
+  {
+   "w": "Ponsi",
+   "start": 25.14,
+   "end": 25.6
+  },
+  {
+   "w": "yang",
+   "start": 25.6,
+   "end": 26.16
+  },
+  {
+   "w": "jadi",
+   "start": 26.16,
+   "end": 26.44
+  },
+  {
+   "w": "keuntunganmu.",
+   "start": 26.44,
+   "end": 27.18
+  },
+  {
+   "w": "Orang",
+   "start": 27.18,
+   "end": 28.3
+  },
+  {
+   "w": "antre",
+   "start": 28.3,
+   "end": 28.8
+  },
+  {
+   "w": "di",
+   "start": 28.8,
+   "end": 28.94
+  },
+  {
+   "w": "kantornya,",
+   "start": 28.94,
+   "end": 29.52
+  },
+  {
+   "w": "sambil",
+   "start": 29.88,
+   "end": 30.16
+  },
+  {
+   "w": "membawa",
+   "start": 30.16,
+   "end": 30.5
+  },
+  {
+   "w": "uang",
+   "start": 30.5,
+   "end": 30.88
+  },
+  {
+   "w": "-tunai,",
+   "start": 30.88,
+   "end": 31.24
+  },
+  {
+   "w": "yang",
+   "start": 31.62,
+   "end": 31.8
+  },
+  {
+   "w": "sudah",
+   "start": 31.8,
+   "end": 32.02
+  },
+  {
+   "w": "dapat",
+   "start": 32.02,
+   "end": 32.24
+  },
+  {
+   "w": "untung",
+   "start": 32.24,
+   "end": 32.68
+  },
+  {
+   "w": "bercerita",
+   "start": 32.68,
+   "end": 33.2
+  },
+  {
+   "w": "kemana",
+   "start": 33.2,
+   "end": 33.6
+  },
+  {
+   "w": "-mana,",
+   "start": 33.6,
+   "end": 33.9
+  },
+  {
+   "w": "yang",
+   "start": 34.32,
+   "end": 34.42
+  },
+  {
+   "w": "baru",
+   "start": 34.42,
+   "end": 34.64
+  },
+  {
+   "w": "datang",
+   "start": 34.64,
+   "end": 35.02
+  },
+  {
+   "w": "tidak",
+   "start": 35.02,
+   "end": 35.36
+  },
+  {
+   "w": "mau",
+   "start": 35.36,
+   "end": 35.72
+  },
+  {
+   "w": "ke",
+   "start": 35.72,
+   "end": 35.86
+  },
+  {
+   "w": "tinggalan.",
+   "start": 35.86,
+   "end": 36.38
+  },
+  {
+   "w": "Dalam",
+   "start": 36.86,
+   "end": 37.18
+  },
+  {
+   "w": "dilapan",
+   "start": 37.18,
+   "end": 37.46
+  },
+  {
+   "w": "bulan,",
+   "start": 37.46,
+   "end": 37.92
+  },
+  {
+   "w": "sekitar",
+   "start": 38.28,
+   "end": 38.54
+  },
+  {
+   "w": "15",
+   "start": 38.54,
+   "end": 38.92
+  },
+  {
+   "w": "juta",
+   "start": 38.92,
+   "end": 39.34
+  },
+  {
+   "w": "dolar",
+   "start": 39.34,
+   "end": 39.64
+  },
+  {
+   "w": "mengalir",
+   "start": 39.64,
+   "end": 40.18
+  },
+  {
+   "w": "ketangannya,",
+   "start": 40.18,
+   "end": 40.8
+  },
+  {
+   "w": "tapi",
+   "start": 41.2,
+   "end": 41.6
+  },
+  {
+   "w": "ada",
+   "start": 41.6,
+   "end": 41.84
+  },
+  {
+   "w": "satu",
+   "start": 41.84,
+   "end": 42.12
+  },
+  {
+   "w": "masalah",
+   "start": 42.12,
+   "end": 42.44
+  },
+  {
+   "w": "kecil.",
+   "start": 42.44,
+   "end": 42.86
+  },
+  {
+   "w": "Untuk",
+   "start": 43.38,
+   "end": 43.74
+  },
+  {
+   "w": "menutup",
+   "start": 43.74,
+   "end": 44.04
+  },
+  {
+   "w": "jenjinya,",
+   "start": 44.04,
+   "end": 44.6
+  },
+  {
+   "w": "Ponsi",
+   "start": 44.98,
+   "end": 45.22
+  },
+  {
+   "w": "butuh",
+   "start": 45.22,
+   "end": 45.46
+  },
+  {
+   "w": "sekitar",
+   "start": 45.46,
+   "end": 45.84
+  },
+  {
+   "w": "167",
+   "start": 45.84,
+   "end": 46.86
+  },
+  {
+   "w": "kupon",
+   "start": 46.86,
+   "end": 47.28
+  },
+  {
+   "w": "beredar",
+   "start": 47.28,
+   "end": 47.72
+  },
+  {
+   "w": "di",
+   "start": 47.72,
+   "end": 47.88
+  },
+  {
+   "w": "seluruh",
+   "start": 47.88,
+   "end": 48.34
+  },
+  {
+   "w": "dunia,",
+   "start": 48.34,
+   "end": 48.7
+  },
+  {
+   "w": "kenyataannya,",
+   "start": 49.14,
+   "end": 49.82
+  },
+  {
+   "w": "kupon",
+   "start": 50.16,
+   "end": 50.4
+  },
+  {
+   "w": "yang",
+   "start": 50.4,
+   "end": 50.54
+  },
+  {
+   "w": "ada",
+   "start": 50.54,
+   "end": 50.8
+  },
+  {
+   "w": "cuma",
+   "start": 50.8,
+   "end": 51.04
+  },
+  {
+   "w": "sekitar",
+   "start": 51.04,
+   "end": 51.48
+  },
+  {
+   "w": "27",
+   "start": 51.48,
+   "end": 52.04
+  },
+  {
+   "w": ",000",
+   "start": 52.04,
+   "end": 52.44
+  },
+  {
+   "w": "kupon.",
+   "start": 52.44,
+   "end": 52.9
+  },
+  {
+   "w": "Jadi,",
+   "start": 52.9,
+   "end": 53.72
+  },
+  {
+   "w": "dari",
+   "start": 54.1,
+   "end": 54.22
+  },
+  {
+   "w": "mana",
+   "start": 54.22,
+   "end": 54.56
+  },
+  {
+   "w": "uang",
+   "start": 54.56,
+   "end": 54.78
+  },
+  {
+   "w": "-pembayar",
+   "start": 54.78,
+   "end": 55.14
+  },
+  {
+   "w": "untuk",
+   "start": 55.14,
+   "end": 55.36
+  },
+  {
+   "w": "itu",
+   "start": 55.36,
+   "end": 55.58
+  },
+  {
+   "w": "datang?",
+   "start": 55.58,
+   "end": 55.96
+  },
+  {
+   "w": "Dari",
+   "start": 56.4,
+   "end": 56.72
+  },
+  {
+   "w": "kantong",
+   "start": 56.72,
+   "end": 57.14
+  },
+  {
+   "w": "orang",
+   "start": 57.14,
+   "end": 57.4
+  },
+  {
+   "w": "yang",
+   "start": 57.4,
+   "end": 57.66
+  },
+  {
+   "w": "datang",
+   "start": 57.66,
+   "end": 58.1
+  },
+  {
+   "w": "setelahmu,",
+   "start": 58.1,
+   "end": 58.7
+  },
+  {
+   "w": "uang",
+   "start": 59.24,
+   "end": 59.5
+  },
+  {
+   "w": "-pedatang",
+   "start": 59.5,
+   "end": 59.88
+  },
+  {
+   "w": "baru",
+   "start": 59.88,
+   "end": 60.1
+  },
+  {
+   "w": "dipake",
+   "start": 60.1,
+   "end": 60.42
+  },
+  {
+   "w": "membayar",
+   "start": 60.42,
+   "end": 61.0
+  },
+  {
+   "w": "orang",
+   "start": 61.0,
+   "end": 61.2
+  },
+  {
+   "w": "lama.",
+   "start": 61.2,
+   "end": 61.48
+  },
+  {
+   "w": "Selama",
+   "start": 61.9,
+   "end": 62.22
+  },
+  {
+   "w": "yang",
+   "start": 62.22,
+   "end": 62.38
+  },
+  {
+   "w": "datang",
+   "start": 62.38,
+   "end": 62.74
+  },
+  {
+   "w": "lebih",
+   "start": 62.74,
+   "end": 62.9
+  },
+  {
+   "w": "banyak",
+   "start": 62.9,
+   "end": 63.18
+  },
+  {
+   "w": "dari",
+   "start": 63.18,
+   "end": 63.4
+  },
+  {
+   "w": "yang",
+   "start": 63.4,
+   "end": 63.62
+  },
+  {
+   "w": "keluar,",
+   "start": 63.62,
+   "end": 63.9
+  },
+  {
+   "w": "mesin",
+   "start": 64.36,
+   "end": 64.54
+  },
+  {
+   "w": "ini",
+   "start": 64.54,
+   "end": 64.74
+  },
+  {
+   "w": "terlihat",
+   "start": 64.74,
+   "end": 65.08
+  },
+  {
+   "w": "seperti",
+   "start": 65.08,
+   "end": 65.46
+  },
+  {
+   "w": "keajaban.",
+   "start": 65.46,
+   "end": 66.04
+  },
+  {
+   "w": "Sampai",
+   "start": 66.58,
+   "end": 67.02
+  },
+  {
+   "w": "satu",
+   "start": 67.02,
+   "end": 67.32
+  },
+  {
+   "w": "koran,",
+   "start": 67.32,
+   "end": 67.68
+  },
+  {
+   "w": "Boston",
+   "start": 68.1,
+   "end": 68.36
+  },
+  {
+   "w": "Post",
+   "start": 68.36,
+   "end": 68.64
+  },
+  {
+   "w": "mulai",
+   "start": 68.64,
+   "end": 69.28
+  },
+  {
+   "w": "bertanya",
+   "start": 69.28,
+   "end": 69.62
+  },
+  {
+   "w": "dan",
+   "start": 69.62,
+   "end": 69.82
+  },
+  {
+   "w": "membongkarmasalah",
+   "start": 69.82,
+   "end": 70.72
+  },
+  {
+   "w": "lalunya.",
+   "start": 70.72,
+   "end": 71.0
+  },
+  {
+   "w": "Antrean",
+   "start": 71.52,
+   "end": 71.98
+  },
+  {
+   "w": "berubah",
+   "start": 71.98,
+   "end": 72.28
+  },
+  {
+   "w": "jadi",
+   "start": 72.28,
+   "end": 72.56
+  },
+  {
+   "w": "kepanikan",
+   "start": 72.56,
+   "end": 73.1
+  },
+  {
+   "w": "dan",
+   "start": 73.1,
+   "end": 73.54
+  },
+  {
+   "w": "dalam",
+   "start": 73.54,
+   "end": 73.78
+  },
+  {
+   "w": "hitungan",
+   "start": 73.78,
+   "end": 74.24
+  },
+  {
+   "w": "hari",
+   "start": 74.24,
+   "end": 74.46
+  },
+  {
+   "w": "semuanya",
+   "start": 74.46,
+   "end": 74.98
+  },
+  {
+   "w": "runtuh.",
+   "start": 74.98,
+   "end": 75.38
+  },
+  {
+   "w": "Ponsi",
+   "start": 75.82,
+   "end": 76.16
+  },
+  {
+   "w": "di",
+   "start": 76.16,
+   "end": 76.26
+  },
+  {
+   "w": "penjara,",
+   "start": 76.26,
+   "end": 76.66
+  },
+  {
+   "w": "lalu",
+   "start": 77.04,
+   "end": 77.22
+  },
+  {
+   "w": "di",
+   "start": 77.22,
+   "end": 77.34
+  },
+  {
+   "w": "deportasi",
+   "start": 77.34,
+   "end": 77.88
+  },
+  {
+   "w": "dan",
+   "start": 77.88,
+   "end": 78.14
+  },
+  {
+   "w": "meninggal",
+   "start": 78.14,
+   "end": 78.58
+  },
+  {
+   "w": "tampah",
+   "start": 78.58,
+   "end": 78.9
+  },
+  {
+   "w": "uang",
+   "start": 78.9,
+   "end": 79.12
+  },
+  {
+   "w": "di",
+   "start": 79.12,
+   "end": 79.24
+  },
+  {
+   "w": "Brazil",
+   "start": 79.24,
+   "end": 79.6
+  },
+  {
+   "w": "tahun",
+   "start": 79.6,
+   "end": 80.0
+  },
+  {
+   "w": "1949.",
+   "start": 80.0,
+   "end": 81.14
+  },
+  {
+   "w": "Namanya",
+   "start": 82.08,
+   "end": 82.64
+  },
+  {
+   "w": "abadi,",
+   "start": 82.64,
+   "end": 83.12
+  },
+  {
+   "w": "tapi",
+   "start": 83.5,
+   "end": 83.66
+  },
+  {
+   "w": "bukan",
+   "start": 83.66,
+   "end": 83.94
+  },
+  {
+   "w": "sebagai",
+   "start": 83.94,
+   "end": 84.26
+  },
+  {
+   "w": "jenius",
+   "start": 84.26,
+   "end": 84.7
+  },
+  {
+   "w": "investasi,",
+   "start": 84.7,
+   "end": 85.34
+  },
+  {
+   "w": "melainkan",
+   "start": 85.72,
+   "end": 86.12
+  },
+  {
+   "w": "sebagai",
+   "start": 86.12,
+   "end": 86.4
+  },
+  {
+   "w": "nama",
+   "start": 86.4,
+   "end": 86.8
+  },
+  {
+   "w": "resmi",
+   "start": 86.8,
+   "end": 87.06
+  },
+  {
+   "w": "penipuan",
+   "start": 87.06,
+   "end": 87.44
+  },
+  {
+   "w": "ini",
+   "start": 87.44,
+   "end": 87.74
+  },
+  {
+   "w": "skema",
+   "start": 87.74,
+   "end": 88.28
+  },
+  {
+   "w": "Ponsi.",
+   "start": 88.28,
+   "end": 88.88
+  },
+  {
+   "w": "Jadi,",
+   "start": 89.24,
+   "end": 89.44
+  },
+  {
+   "w": "kalau",
+   "start": 89.56,
+   "end": 89.72
+  },
+  {
+   "w": "ada",
+   "start": 89.72,
+   "end": 89.9
+  },
+  {
+   "w": "yang",
+   "start": 89.9,
+   "end": 90.02
+  },
+  {
+   "w": "menjanjikan",
+   "start": 90.02,
+   "end": 90.52
+  },
+  {
+   "w": "untung",
+   "start": 90.52,
+   "end": 90.94
+  },
+  {
+   "w": "besar,",
+   "start": 90.94,
+   "end": 91.22
+  },
+  {
+   "w": "cepat",
+   "start": 91.58,
+   "end": 91.84
+  },
+  {
+   "w": "dan",
+   "start": 91.84,
+   "end": 92.04
+  },
+  {
+   "w": "tanpa",
+   "start": 92.04,
+   "end": 92.38
+  },
+  {
+   "w": "risiko,",
+   "start": 92.38,
+   "end": 92.74
+  },
+  {
+   "w": "ingat",
+   "start": 93.14,
+   "end": 93.36
+  },
+  {
+   "w": "satu",
+   "start": 93.36,
+   "end": 93.58
+  },
+  {
+   "w": "hal.",
+   "start": 93.58,
+   "end": 93.8
+  },
+  {
+   "w": "Kalau",
+   "start": 94.3,
+   "end": 94.46
+  },
+  {
+   "w": "kamu",
+   "start": 94.46,
+   "end": 94.72
+  },
+  {
+   "w": "tidak",
+   "start": 94.72,
+   "end": 94.92
+  },
+  {
+   "w": "tahu",
+   "start": 94.92,
+   "end": 95.14
+  },
+  {
+   "w": "uangnya",
+   "start": 95.14,
+   "end": 95.46
+  },
+  {
+   "w": "datang",
+   "start": 95.46,
+   "end": 95.7
+  },
+  {
+   "w": "dari",
+   "start": 95.7,
+   "end": 95.88
+  },
+  {
+   "w": "mana,",
+   "start": 95.88,
+   "end": 96.1
+  },
+  {
+   "w": "kemungkinan",
+   "start": 96.48,
+   "end": 96.8
+  },
+  {
+   "w": "besar",
+   "start": 96.8,
+   "end": 97.0
+  },
+  {
+   "w": "uangnya",
+   "start": 97.0,
+   "end": 97.42
+  },
+  {
+   "w": "datang",
+   "start": 97.42,
+   "end": 97.72
+  },
+  {
+   "w": "dari",
+   "start": 97.72,
+   "end": 97.94
+  },
+  {
+   "w": "orang",
+   "start": 97.94,
+   "end": 98.12
+  },
+  {
+   "w": "seperti",
+   "start": 98.12,
+   "end": 98.42
+  },
+  {
+   "w": "kamu.",
+   "start": 98.42,
+   "end": 98.76
+  },
+  {
+   "w": "Pernah",
+   "start": 99.24,
+   "end": 99.44
+  },
+  {
+   "w": "di",
+   "start": 99.44,
+   "end": 99.56
+  },
+  {
+   "w": "tawari",
+   "start": 99.56,
+   "end": 99.8
+  },
+  {
+   "w": "untung",
+   "start": 99.8,
+   "end": 100.06
+  },
+  {
+   "w": "besar",
+   "start": 100.06,
+   "end": 100.26
+  },
+  {
+   "w": "tanpa",
+   "start": 100.26,
+   "end": 100.58
+  },
+  {
+   "w": "risiko,",
+   "start": 100.58,
+   "end": 100.94
+  },
+  {
+   "w": "tulis",
+   "start": 101.28,
+   "end": 101.52
+  },
+  {
+   "w": "di",
+   "start": 101.52,
+   "end": 101.64
+  },
+  {
+   "w": "komen.",
+   "start": 101.64,
+   "end": 101.78
+  }
+ ],
+ "duration": 101.971
+}

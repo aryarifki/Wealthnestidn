@@ -10,7 +10,16 @@ Disahkan Adryan pada 2026-12-04 malam lewat rangkaian keputusan gaya baru (refer
 - **Foto profil kanal:** W hitam di atas pastel sage `#DCE8DC` (`logo-wealthnest-profil-hitam-sage.png`), dipakai seragam di Instagram, Facebook, TikTok, dan YouTube.
 - **Warna:** Tinta hijau gelap `#173F35`, Amber `#F5A623`, Hijau data `#1FA84A`, Merah data `#E5484D`, latar Sage `#DCE8DC`, latar Kertas `#F7F5EF`, krem wajah `#F7EBD7`.
 - **Font:** Baloo (banner, judul, angka besar, caption), Plus Jakarta Sans (teks isi dan label).
-- **Suara:** Gemini TTS preset **Charon** (model `gemini-2.5-flash-preview-tts` bila memakai style prompt; buka hasil render selalu dicek ASR sebelum dipakai). Angka dalam naskah selalu dieja.
+- **Suara (VO UTAMA, diganti Adryan 2026-12-05):** Gemini TTS preset **Orus** dengan style prompt ekspresif dokumenter (model `gemini-2.5-flash-preview-tts`), dipilih dari 5 sampel uji karena paling tegas dan ringkas. Style prompt: narator dokumenter yang energik dan ekspresif, tempo hidup, intonasi naik turun jelas, penekanan kuat pada kata kunci, jeda dramatis singkat sebelum kata penting, antusias dan meyakinkan, bukan datar. Orus menggantikan Charon sebagai VO utama untuk SEMUA format mulai video #5 (Charon adalah arsip era video #1–#4). Buka hasil render selalu dicek ASR sebelum dipakai. Angka dalam naskah selalu dieja.
+
+## Dua Format Resmi (ditetapkan Adryan 2026-12-05)
+
+Wealthnest punya DUA format video resmi sebagai variasi kanal:
+
+- **Format 1, Maskot (gaya BREN):** sistem BRAND v2 yang berlaku di seluruh dokumen ini: panel ilustrasi Flow sebagai panggung (Veo hanya bila lolos aturan gerak dinamis), maskot profesor 2D selektif, lapisan motion graphics Remotion, segmen Jejak Tape mode gelap, caption potongan kata, penutup CTA.
+- **Format 2, Kinetik (gaya tipografi dokumenter):** tipografi kinetik sebagai panggung utama, TANPA maskot dan TANPA panel Flow/Veo (nol kredit). Acuan gaya: `content/referensi-gaya-kinetik-unio.md` (bedah reel @unio.hq: animasi kata per kata, sapuan sorotan, angka menghitung, diagram menggambar diri, foto B&W domain publik dengan kredit kecil di frame, grain + vignette). **Palet Wealthnest sendiri (diganti Adryan 2026-12-05, menggantikan sistem lime):** mode terang kertas `#F7F5EF`, tinta `#173F35`, aksen amber `#F5A623`, sekunder sage `#DCE8DC`; mode gelap zamrud `#05231B`, panel `#0B3D2E`, aksen emas `#E3B341`, teks krem `#F7EBD7`. Font Anton untuk kata besar, Playfair Display Italic untuk kata sambung kecil. **Tata letak (koreksi Adryan 2026-12-05):** blok teks utama di PITA TENGAH layar (tepi atas blok ±26–32%, pusat blok ±42–48% tinggi frame); **nomor/penanda bab DILARANG**; branding di TENGAH ATAS: logo mark (hitam di latar terang, putih di latar gelap) dengan strip ikon Instagram/TikTok/YouTube + `@wealthnestidn` di bawahnya pada opacity 0,4 sebagai watermark — logo kanan atas TIDAK dipakai di format ini. Komposisi acuan: `ContohKinetik` (uji gaya) dan `VideoPonzi2` (produksi). **Aturan kepadatan & gerak (dikunci Adryan 2026-12-05 dari audit Ponzi v2, berlaku semua produksi Format 2):** (a) **Aturan isi bingkai:** elemen visual WAJIB menjangkau pita referensi, isi mencapai ±80% tinggi bingkai; pita bawah tidak boleh mati (kosong tanpa elemen bermakna) lebih dari ±1,5 detik — perluas diagram ke bawah, tambah properti pendukung yang setia pada narasi (tumpukan koin, dokumen, motif cap, siluet antrean, garis waktu), atau besarkan komposisi. (b) **Aturan variasi keluar:** elemen di dalam bab WAJIB keluar dengan perlakuan yang bervariasi (geser kiri/kanan/atas/bawah, sapuan diagonal, mengecil, blur, terangkat seperti cap) dan TIDAK boleh ada dua beat berurutan dalam satu bab yang memakai perlakuan keluar yang sama; elemen tidak boleh hanya bertahan diam sampai blur transisi bab. (c) **Aturan penghitung:** angka penghitung (uang, kupon, statistik) mulai menghitung BERSAMAAN dengan frasa angka yang diucapkan narasi (antisipasi ≤0,3 detik) dan mendarat tepat pada nilai narasinya di akhir frasa; penghitung TIDAK pernah tampil diam di angka 0 menunggu, dan selalu disertai efek suara tik koin menghitung (`tik-koin.wav`) yang ditutup bunyi ding pada nilai akhir. **Backsound (keputusan Adryan 2026-12-05):** Format 2 memakai bed yang SAMA dengan Format 1, `musik-latar.wav` pada ±0,15 di bawah narasi — satu identitas musik untuk seluruh kanal; beat lo-fi BUKAN standar format ini. **Aturan tahan baca & bangun kumulatif (dikunci Adryan 2026-12-05 dari audit tangkapan layar Ponzi v3, berlaku semua produksi Format 2):** (d) **Aturan tahan baca:** blok teks yang sudah selesai terbangun WAJIB tetap terbaca penuh sampai kalimat narasinya selesai diucapkan, ditambah jeda tenang singkat; elemen TIDAK boleh keluar di tengah kalimat. Bila kalimatnya pendek, tahan tampilnya diperpanjang (elemen lain boleh terus bergerak di sekitarnya, teks yang selesai tetap tinggal); keluar hanya terjadi pada transisi bab/adegan. (e) **Aturan bangun kumulatif:** di dalam satu adegan/bingkai, tipografi yang sudah muncul TIDAK hilang saat tipografi berikutnya masuk — bangun bersifat kumulatif dan semua elemen bertahan sampai transisi adegan itu sendiri; tidak ada elemen yang lenyap di tengah bingkai kecuali pada pergantian bab/adegan yang disengaja, dan tidak ada elemen visual yang boleh menumpuk/menutupi teks.
+
+- **Aturan memilih format (wajib):** sebelum produksi video apa pun dimulai, GRIM WAJIB bertanya kepada Adryan format mana yang dipakai DAN wajib menyertakan saran format pilihannya beserta alasannya (kesesuaian topik, kekuatan data, variasi terhadap video terakhir, biaya produksi). Keputusan akhir tetap di tangan Adryan.
 
 ## Maskot: Profesor Burung Hantu
 
@@ -59,6 +68,16 @@ Kanal ini kanal data: grafik, statistik, dan diagram **dibentuk dari nilai data 
 - Setiap adegan data mencantumkan sumbernya kecil di layar, mengikuti etika kanal referensi.
 - Angka contoh untuk contoh gaya tidak boleh tampil di video terbit; video terbit hanya memakai data yang sumbernya bisa ditunjuk.
 
+## Zona Aman Platform (SEMUA format, dikunci Adryan 2026-12-05)
+
+Tombol dan kolom antarmuka platform (rel like/komen/share di kanan bawah, nama akun, caption, dan progres di bawah) menimpa tepi bingkai video vertikal, jadi semua video Wealthnest (1080×1920, skala proporsional untuk ukuran lain) WAJIB mematuhi batas ini:
+
+- **Margin horizontal:** SEMUA tipografi dan elemen esensial berjarak ≥90 px dari tepi kiri dan kanan — kotak isi x = 90..990 px. Tidak ada teks atau elemen penting yang menyentuh tepi; label terakhir pada garis waktu pun harus duduk utuh di dalam kotak.
+- **Batas bawah:** tidak ada tipografi esensial atau elemen kunci di bawah y = 1530 px (±80% tinggi bingkai); zona di bawahnya dicadangkan untuk antarmuka platform (caption, nama akun, progres). Latar dekoratif boleh memenuhi seluruh bingkai, teks tidak.
+- **Rel kanan:** kolom aksi kanan bawah (kira kira x > 930 px, y > 1150 px) bebas dari teks esensial.
+- **Atas:** area di bawah strip branding tengah atas aman dipakai seperti biasa.
+- Aturan isi bingkai Format 2 (elemen mencapai ±80% tinggi bingkai) berlaku DI DALAM zona aman ini: isi membentang sampai batas y = 1530 px, bukan melampauinya.
+
 ## Tata Letak Bingkai (semua format)
 
 - Logo transparan ikon saja, pojok kanan atas.
@@ -85,13 +104,14 @@ Video tidak boleh terasa datar: setiap video memakai musik latar dan efek suara 
 | Pop | `pop.wav` | banner dan teks yang muncul |
 | Ding | `ding.wav` | sorotan angka dan poin penting |
 | Koin | `koin.wav` | momen uang, dividen, cuan |
+| Tik Koin Menghitung | `tik-koin.wav` | di bawah angka yang sedang menghitung (rentetan tik metalik makin cepat + desis uang kertas, ±1,2 dtk), ditutup ding pada nilai akhir |
 | Naik | `naik.wav` | data baik, grafik naik |
 | Turun | `turun.wav` | data buruk, grafik jatuh |
 | Klik | `klik.wav` | tombol dan elemen antarmuka |
 | Lonceng | `lonceng.wav` | penutup CTA (follow) |
 | Musik Latar | `musik-latar.wav` | bed musik tenang 16 detik, di-loop, volume rendah di bawah narasi (±0,15) |
 
-Aturan: storyboard tertulis wajib mencantumkan isyarat efek suara per beat (gerak tanpa suara adalah cacat produksi); efek tidak boleh menutupi narasi; musik latar selalu hadir kecuali beat hening yang disengaja untuk penekanan.
+Aturan: storyboard tertulis wajib mencantumkan isyarat efek suara per beat (gerak tanpa suara adalah cacat produksi); efek tidak boleh menutupi narasi; musik latar selalu hadir kecuali beat hening yang disengaja untuk penekanan. **Khusus Format 2 (dikunci Adryan 2026-12-05):** SETIAP gerak dan animasi wajib membawa isyarat efek suara — setiap elemen masuk, keluar, diagram yang menggambar, cap yang menghantam, pop, sapuan, transisi, dan penghitung angka (dengan `tik-koin.wav`); tidak ada gerak yang senyap. Backsound kedua format sama: `musik-latar.wav` (±0,15).
 
 ## Transisi Khas (aset brand)
 

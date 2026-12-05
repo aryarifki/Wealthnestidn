@@ -130,4 +130,29 @@ fade = int(SR * 0.4)
 music[:fade] *= np.linspace(0, 1, fade)
 music[-fade:] *= np.linspace(1, 0, fade)
 save("musik-latar.wav", music, peak=0.5)
+
+# 12. Tik koin menghitung: rentetan tik metalik makin cepat + desis uang kertas
+#    lembut di bawahnya, untuk penghitung angka (Format 2: $15 JUTA, 160 JUTA).
+#    Durasi ±1,2 dtk; dipasang membentang selama angka menghitung, diakhiri ding.
+def koin_tik(dur=0.05):
+    tt = t(dur)
+    x = (np.sin(2 * np.pi * 2350 * tt) + 0.6 * np.sin(2 * np.pi * 3550 * tt)) * np.exp(-tt / 0.011)
+    return x
+
+
+tik = np.zeros(int(SR * 1.2))
+waktu_tik = 0.02
+jarak = 0.115
+while waktu_tik < 1.08:
+    s0 = int(waktu_tik * SR)
+    seg = koin_tik()
+    tik[s0:s0 + len(seg)] += seg * (0.55 + 0.45 * (waktu_tik / 1.08))
+    waktu_tik += jarak
+    jarak = max(0.038, jarak * 0.90)
+s0 = int(1.10 * SR)
+seg = koin_tik(0.09)
+tik[s0:s0 + len(seg)] += seg * 1.15
+desis = sweep_noise(1.2, 3200, 1700, swell=0.4) * 0.16
+tik = tik * 0.8 + desis[:len(tik)]
+save("tik-koin.wav", tik, peak=0.8)
 print("selesai")

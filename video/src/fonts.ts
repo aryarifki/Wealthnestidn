@@ -5,6 +5,7 @@ const FONT_CSS = `
 @font-face { font-family: 'Jakarta'; src: url('${staticFile("fonts/jakarta-700.woff2")}') format('woff2'); font-weight: 700; }
 @font-face { font-family: 'Jakarta'; src: url('${staticFile("fonts/jakarta-800.woff2")}') format('woff2'); font-weight: 800; }
 @font-face { font-family: 'Archivo Black'; src: url('${staticFile("fonts/archivo-black.woff2")}') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Anton'; src: url('${staticFile("fonts/anton.woff2")}') format('woff2'); font-weight: 400; }
 @font-face { font-family: 'Playfair'; src: url('${staticFile("fonts/playfair-700.woff2")}') format('woff2'); font-weight: 700; font-style: normal; }
 @font-face { font-family: 'Playfair'; src: url('${staticFile("fonts/playfair-800.woff2")}') format('woff2'); font-weight: 800; font-style: normal; }
 @font-face { font-family: 'Playfair'; src: url('${staticFile("fonts/playfair-700i.woff2")}') format('woff2'); font-weight: 700; font-style: italic; }

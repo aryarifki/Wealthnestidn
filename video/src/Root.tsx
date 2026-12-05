@@ -27,10 +27,17 @@ import { GayaKantor916, GayaPapan916, GayaData916, GayaData169, PenutupCTA916, P
 import { ContohData916 } from "./DataViz";
 import { TransisiSapuanAmber, TransisiUsapanBulu, TransisiGeserPapan, TransisiDorongMaskot } from "./Transisi";
 import { CoverProfA916, CoverVideo2, CoverVideo3, CoverVideo4 } from "./CoverV2";
+import { CoverPonzi } from "./CoverPonzi";
 import { Short2, SHORT2_FRAMES } from "./Short2";
 import { Short3, SHORT3_FRAMES } from "./Short3";
 import { Short4, SHORT4_FRAMES } from "./Short4";
 import { SampleBren, SampleBrenVeo, SampleBrenCaption, SAMPLE_FRAMES } from "./SampleBren";
+import { ContohKinetik, KINETIK_FRAMES } from "./ContohKinetik";
+import { PembukaPonzi } from "./PembukaPonzi";
+import { VideoPonzi, PONZI_FRAMES } from "./VideoPonzi";
+import { VideoPonzi2, PONZI2_FRAMES } from "./VideoPonzi2";
+import { VideoPonzi3, PONZI3_FRAMES } from "./VideoPonzi3";
+import { VideoPonzi4, PONZI4_FRAMES } from "./VideoPonzi4";
 
 const FPS = 30;
 
@@ -74,6 +81,7 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverVideo2", component: CoverVideo2 },
   { id: "CoverVideo3", component: CoverVideo3 },
   { id: "CoverVideo4", component: CoverVideo4 },
+  { id: "CoverPonzi", component: CoverPonzi },
 ];
 
 const labWide: { id: string; component: React.FC }[] = [
@@ -141,6 +149,54 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={SAMPLE_FRAMES}
+      />
+      <Composition
+        id="ContohKinetik"
+        component={ContohKinetik}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={KINETIK_FRAMES}
+      />
+      <Composition
+        id="VideoPonzi"
+        component={VideoPonzi}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PONZI_FRAMES}
+      />
+      <Composition
+        id="VideoPonzi2"
+        component={VideoPonzi2}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PONZI2_FRAMES}
+      />
+      <Composition
+        id="VideoPonzi3"
+        component={VideoPonzi3}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PONZI3_FRAMES}
+      />
+      <Composition
+        id="VideoPonzi4"
+        component={VideoPonzi4}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PONZI4_FRAMES}
+      />
+      <Composition
+        id="PembukaPonzi"
+        component={PembukaPonzi}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={FPS * 3}
       />
       <Composition
         id="SampleBrenCaption"
