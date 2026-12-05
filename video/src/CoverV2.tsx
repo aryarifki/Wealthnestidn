@@ -89,6 +89,55 @@ export const CoverVideo3: React.FC = () => {
   );
 };
 
+// Variasi papan bukti Jejak Tape (video #4 BREN): panel detektif gelap
+// MODE GELAP sebagai pahlawan visual, chip map folder emas, judul Archivo
+// Black ber-outline tebal, angka +32,7% amber sebagai elemen tertajam.
+const GOLD = '#E3B341';
+const EMERALD_DEEP = '#05231B';
+
+export const CoverVideo4: React.FC = () => {
+  useFontsReady(["'Archivo Black' 168px", "'Archivo Black' 216px", "800 56px 'Baloo'", "800 42px 'Baloo'", "700 38px 'Baloo'"]);
+  const titleStyle: React.CSSProperties = {
+    fontFamily: "'Archivo Black', sans-serif",
+    WebkitTextStroke: '9px #0D241D',
+    textShadow: OUTLINE_SHADOW,
+    paintOrder: 'stroke fill',
+  } as React.CSSProperties;
+  return (
+    <AbsoluteFill style={{ backgroundColor: EMERALD_DEEP, fontFamily: "'Plus Jakarta Sans', sans-serif", overflow: 'hidden' }}>
+      <FontStyles />
+      <Img src={staticFile('panels4/bren-sdet.jpg')} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+      {/* peredup keseluruhan + scrim atas/bawah untuk kontras teks */}
+      <div style={{ position: 'absolute', inset: 0, backgroundColor: 'rgba(5,26,19,0.34)' }} />
+      <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 1080, background: 'linear-gradient(to bottom, rgba(4,22,16,0.66) 0%, rgba(4,22,16,0.38) 55%, rgba(4,22,16,0) 100%)' }} />
+      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: 520, background: 'linear-gradient(to top, rgba(4,22,16,0.55) 0%, rgba(4,22,16,0) 100%)' }} />
+      {/* chip map folder emas JEJAK TAPE kiri atas */}
+      <div style={{ position: 'absolute', top: 64, left: 56 }}>
+        <div style={{ width: 118, height: 26, backgroundColor: GOLD, borderRadius: '10px 16px 0 0', marginLeft: 12 }} />
+        <div style={{ backgroundColor: GOLD, borderRadius: '4px 14px 14px 14px', padding: '12px 30px 14px', boxShadow: '0 12px 26px rgba(0,0,0,0.45)' }}>
+          <span style={{ fontFamily: 'Baloo, sans-serif', fontWeight: 800, fontSize: 42, letterSpacing: 2, color: '#0D241D' }}>JEJAK TAPE</span>
+        </div>
+      </div>
+      {/* logo putih kanan atas (latar gelap) */}
+      <Img src={staticFile('logo-mark-white.png')} style={{ position: 'absolute', top: 48, right: 52, width: 104 }} />
+      {/* blok judul: ticker putih, angka amber tertajam, satu baris bukti */}
+      <div style={{ position: 'absolute', top: 300, left: 56, right: 40 }}>
+        <div style={{ fontSize: 168, lineHeight: 1.02, color: '#FFFFFF', whiteSpace: 'nowrap', ...titleStyle }}>BREN</div>
+        <div style={{ fontSize: 216, lineHeight: 1.08, color: AMBER, whiteSpace: 'nowrap', ...titleStyle }}>+32,7%</div>
+        <div style={{ marginTop: 28, fontFamily: 'Baloo, sans-serif', fontWeight: 800, fontSize: 56, color: '#FFFFFF', whiteSpace: 'nowrap', textShadow: '0 4px 0 #0D241D, 0 10px 24px rgba(0,0,0,0.65)' }}>
+          DIBORONG 1 PEMBELI · Rp53,5 M
+        </div>
+      </div>
+      {/* maskot tunjuk besar kanan bawah, miring dinamis */}
+      <Img src={staticFile('maskot-tunjuk.png')} style={{ position: 'absolute', width: 560, right: -14, bottom: 196, transform: 'rotate(-4deg)', filter: 'drop-shadow(0 18px 24px rgba(0,0,0,0.5))' }} />
+      {/* pil gelap DATA BEI kiri bawah */}
+      <div style={{ position: 'absolute', bottom: 84, left: 56, backgroundColor: '#0B3D2E', border: '2px solid rgba(227,179,65,0.65)', padding: '14px 32px', borderRadius: 999, boxShadow: '0 10px 24px rgba(0,0,0,0.45)' }}>
+        <span style={{ fontFamily: 'Baloo, sans-serif', fontWeight: 700, fontSize: 38, color: PAPER }}>DATA BEI · 4 DES 2026</span>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const CoverProfA916: React.FC = () => {
   useFontsReady(["126px 'Archivo Black'", "800 44px 'Baloo'", "700 40px 'Baloo'"]);
   return (

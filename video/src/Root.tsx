@@ -26,9 +26,11 @@ import { CoverA, CoverB, CoverC } from "./CoverLab";
 import { GayaKantor916, GayaPapan916, GayaData916, GayaData169, PenutupCTA916, PenutupCTA169 } from "./StyleLab";
 import { ContohData916 } from "./DataViz";
 import { TransisiSapuanAmber, TransisiUsapanBulu, TransisiGeserPapan, TransisiDorongMaskot } from "./Transisi";
-import { CoverProfA916, CoverVideo2, CoverVideo3 } from "./CoverV2";
+import { CoverProfA916, CoverVideo2, CoverVideo3, CoverVideo4 } from "./CoverV2";
 import { Short2, SHORT2_FRAMES } from "./Short2";
 import { Short3, SHORT3_FRAMES } from "./Short3";
+import { Short4, SHORT4_FRAMES } from "./Short4";
+import { SampleBren, SampleBrenVeo, SampleBrenCaption, SAMPLE_FRAMES } from "./SampleBren";
 
 const FPS = 30;
 
@@ -71,6 +73,7 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverProfA916", component: CoverProfA916 },
   { id: "CoverVideo2", component: CoverVideo2 },
   { id: "CoverVideo3", component: CoverVideo3 },
+  { id: "CoverVideo4", component: CoverVideo4 },
 ];
 
 const labWide: { id: string; component: React.FC }[] = [
@@ -114,6 +117,38 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={SHORT3_FRAMES}
+      />
+      <Composition
+        id="Short4"
+        component={Short4}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SHORT4_FRAMES}
+      />
+      <Composition
+        id="SampleBren"
+        component={SampleBren}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SAMPLE_FRAMES}
+      />
+      <Composition
+        id="SampleBrenVeo"
+        component={SampleBrenVeo}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SAMPLE_FRAMES}
+      />
+      <Composition
+        id="SampleBrenCaption"
+        component={SampleBrenCaption}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SAMPLE_FRAMES}
       />
       {labComps.map(({ id, component }) => (
         <Composition

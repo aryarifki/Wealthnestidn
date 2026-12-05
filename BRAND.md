@@ -6,15 +6,16 @@ Disahkan Adryan pada 2026-12-04 malam lewat rangkaian keputusan gaya baru (refer
 ## Identitas
 
 - **Logo master:** huruf W jangka-penggaris emas dengan infinity di tengah, di atas hitam (`video/public/logo.webp`), untuk avatar dan profil.
-- **Logo overlay:** versi transparan bergoresan ditebalkan (`video/public/logo-mark.png`), satu satunya bentuk logo di dalam video, selalu di pojok kanan atas, ikon saja tanpa teks nama kanal.
+- **Logo overlay:** HANYA hitam dan putih (ditetapkan Adryan 2026-12-05). Dua aset transparan: `video/public/logo-mark-black.png` (W hitam) dan `video/public/logo-mark-white.png` (W putih). Aturan otomatis di dalam video: latar terang memakai logo HITAM, latar gelap memakai logo PUTIH — segmen Jejak Tape mode gelap selalu logo putih, isi mode terang selalu logo hitam. Selalu di pojok kanan atas, ikon saja tanpa teks nama kanal. Logo emas lama (`logo-mark.png`, `logo.webp`) tidak lagi dipakai di dalam video.
+- **Foto profil kanal:** W hitam di atas pastel sage `#DCE8DC` (`logo-wealthnest-profil-hitam-sage.png`), dipakai seragam di Instagram, Facebook, TikTok, dan YouTube.
 - **Warna:** Tinta hijau gelap `#173F35`, Amber `#F5A623`, Hijau data `#1FA84A`, Merah data `#E5484D`, latar Sage `#DCE8DC`, latar Kertas `#F7F5EF`, krem wajah `#F7EBD7`.
 - **Font:** Baloo (banner, judul, angka besar, caption), Plus Jakarta Sans (teks isi dan label).
 - **Suara:** Gemini TTS preset **Charon** (model `gemini-2.5-flash-preview-tts` bila memakai style prompt; buka hasil render selalu dicek ASR sebelum dipakai). Angka dalam naskah selalu dieja.
 
 ## Maskot: Profesor Burung Hantu
 
-- Karakter orisinal Wealthnest dari referensi yang dipilih Adryan: burung hantu 3D berbulu cokelat krem berbintik, kacamata bundar hitam besar, mata emas, paruh oranye, dasi kupu kupu merah, rompi tweed cokelat, topi toga hitam. **Maskot tidak memegang buku.**
-- Aset pose transparan di `video/public/`: `maskot-jelaskan.png` (satu sayap menunjuk ke atas, satu terbuka), `maskot-pikir.png` (sayap di dagu), `maskot-senang.png` (dua sayap terangkat), `maskot-tunjuk.png` (menunjuk ke samping, untuk adegan data). Pose baru dibuat dari referensi yang sama di latar hijau polos lalu dibuang latarnya; jangan mengganti rupa karakter.
+- Karakter orisinal Wealthnest dari referensi yang dipilih Adryan: burung hantu berbulu cokelat krem berbintik, kacamata bundar hitam besar, mata emas, paruh oranye, dasi kupu kupu merah, rompi tweed cokelat, topi toga hitam. **Maskot tidak memegang buku.**
+- **GAYA RESMI 2D (ditetapkan Adryan 2026-12-05):** maskot resmi kini digambar sebagai **ilustrasi vektor datar 2D** (outline gelap tebal bersih, warna solid datar, cel shading minimal, tanpa render 3D), menyatu dengan bahasa visual flat BRAND v2. Set pose transparan resmi di `video/public/`: `maskot2d-sambut.png` (pose dasar, satu sayap terangkat menyambut), `maskot2d-jelaskan.png`, `maskot2d-bingung.png`, `maskot2d-ide.png`, `maskot2d-tunjuk.png`, `maskot2d-pikir.png`, `maskot2d-senang.png`, `maskot2d-lompat.png`, `maskot2d-kaget.png`, `maskot2d-kecewa.png`, `maskot2d-detektif.png` (memegang kaca pembesar, untuk Jejak Tape). Pose baru dibuat dari referensi karakter 2D yang sama di latar hijau polos lalu dibuang latarnya (mentahnya di `video/public/raw2d/`); jangan mengganti rupa karakter. Set pose 3D lama (`maskot-jelaskan.png`, `maskot-pikir.png`, `maskot-senang.png`, `maskot-tunjuk.png`, `maskot-lompat.png`) adalah ARSIP era video #1–#4 dan tidak dipakai lagi untuk produksi baru mulai video #5.
 - **Animasi tingkat 1 (standar semua adegan):** gerakan berbasis pose di Remotion: meluncur masuk/keluar, melayang lembut, pop membesar, miring ringan, dan potongan ganti pose mengikuti ketukan narasi.
 - **Animasi tingkat 2 (khusus pembuka dan penutup):** klip gerak cair dari pose diam lewat Google Flow (akun amadryanrifky@gmail.com), dipakai hemat karena memakan kredit dan rupa bisa bergeser antar klip.
 - **Kehadiran selektif (ditetapkan Adryan 2026-12-04):** maskot TIDAK wajib muncul di setiap adegan. Ia tampil hanya pada beat yang membutuhkan presenter, penjelas, atau reaksi (pembuka, transisi bab, penekanan, penutup CTA). Adegan data dan visual isi boleh berdiri sendiri tanpa maskot.
@@ -25,9 +26,22 @@ Alur resmi setiap produksi mulai video kedua, tanpa pengecualian:
 
 1. **Storyboard tertulis oleh GRIM:** naskah dipecah per kalimat; setiap beat diputuskan isi visualnya, perlu maskot atau tidak, data apa yang tampil, dan teks bannernya. Dokumen storyboard disimpan di repo sebelum produksi mulai.
 2. **Seluruh panel storyboard dikerjakan Google Flow:** SETIAP adegan dalam storyboard dibuatkan panel ilustrasinya oleh Flow (akun Pro amadryanrifky@gmail.com, mode gambar). Tidak ada adegan yang hanya mengandalkan gambar program buatan GRIM; panel Flow adalah dasar visual semua adegan agar hasilnya maksimal. Prompt tiap panel diturunkan dari storyboard tertulis.
-3. **Eksekusi oleh GRIM:** panel Flow dirakit menjadi video bergerak di Remotion: maskot selektif di beat yang perlu, banner dan teks, lapisan data, caption karaoke kecil, transisi khas, dan penutup CTA. Lapisan angka dan grafik data TETAP dibentuk program dari data sungguhan di atas panel Flow, karena Flow tidak bisa menggambar angka akurat (aturan Visual Data tidak berubah).
+3. **Eksekusi oleh GRIM:** panel Flow dirakit menjadi video bergerak di Remotion: maskot selektif di beat yang perlu, banner dan teks, lapisan data, caption potongan kata sistem baru, transisi khas, dan penutup CTA. Lapisan angka dan grafik data TETAP dibentuk program dari data sungguhan di atas panel Flow, karena Flow tidak bisa menggambar angka akurat (aturan Visual Data tidak berubah).
 4. **Klip gerak Flow** untuk pembuka dan penutup (animasi maskot tingkat 2) dibuat pada tahap yang sama.
 5. **Cek mutu:** still tiap adegan dibandingkan dengan panel storyboardnya sebelum render final.
+
+## Panggung Animasi Veo (aturan hibrida + aturan gerak dinamis, dikunci Adryan 2026-12-05)
+
+Panel storyboard BOLEH dianimasikan dengan Veo image-to-video (Flow) menjadi PANGGUNG BERGERAK, tetapi hanya bila lolos aturan gerak dinamis di bawah. Teks, data, caption, maskot, transisi, dan CTA selalu lapisan Remotion di atas panggung; klip Veo tidak pernah memuat teks, angka, data, atau wajah maskot (rawan garbling dan drift); semua informasi digambar program oleh Remotion mengikuti timing kata ASR. Klip berdurasi ±8 detik dan di-loop untuk adegan yang lebih panjang; tidak ada gerak kamera program di atas panggung animasi.
+
+**Aturan gerak dinamis (Adryan 2026-12-05, setelah menonton BREN v1):** animasi panggung WAJIB berupa GERAK SUBJEK yang dinamis, bukan zoom. Klip lembah geotermal (uap bergerak) dan turbin angin (baling baling berputar) pada BREN diterima; klip klip berikutnya yang isinya hanya zoom in/out berulang DITOLAK karena sangat mengganggu pandang. Maka:
+
+- Animasi Veo hanya dipakai bila subjek panel punya gerak alami: uap atau asap mengepul, turbin berputar, air mengalir, permainan cahaya, kerumunan, dan sejenisnya.
+- Prompt generasi wajib meminta gerak subjek dengan kamera diam atau stabil (steady camera); gerak kamera bukan isi klip.
+- Zoom in/out sebagai satu satunya gerak DILARANG untuk panggung.
+- Adegan yang subjeknya tidak punya gerak alami TIDAK dipaksakan dianimasikan di Flow: panelnya tetap gambar diam TANPA gerak kamera program, dan seluruh gerak adegan dibawa lapisan motion graphics Remotion (elemen penjelas per beat, maskot, lapisan data, transisi). Prinsipnya efisiensi pembangunan tanpa mengorbankan estetika: kredit dan waktu hanya dibelanjakan pada animasi yang benar benar menghidupkan adegan.
+
+Berlaku mulai video #4 (BREN): panggung s1 (lembah geotermal) dan s2 (turbin) memakai klip Veo; panggung s3 (ruang kendali), sdet (papan detektif Jejak Tape), s4 (papan tulis), dan s6 (penutup) menempuh jalur panel diam dengan gerak dari lapisan Remotion.
 
 ## Bahasa Visual Adegan
 
@@ -48,7 +62,7 @@ Kanal ini kanal data: grafik, statistik, dan diagram **dibentuk dari nilai data 
 ## Tata Letak Bingkai (semua format)
 
 - Logo transparan ikon saja, pojok kanan atas.
-- **Caption karaoke kata per kata versi kecil:** satu kata bergantian tersinkron suara, pil tinta hijau gelap seukuran kata, Baloo krem, kata kunci amber. Timing dari props.words (teks naskah + timing whisper).
+- **Caption potongan kata (SISTEM BARU, dikunci Adryan 2026-12-05, menggantikan karaoke satu kata):** caption tampil sebagai potongan 2–3 kata berurutan dari kalimat yang sedang diucapkan (batas potongan mengikuti timing kata ASR render final); SEMUA kata dalam potongan terlihat bersamaan; kata yang SEDANG diucapkan tampil sebagai teks tinta `#173F35` di atas pil amber `#F5A623` solid yang rapat memeluk kata itu saja; kata lain dalam potongan tampil putih dengan outline tinta gelap; Baloo extra-bold ±47px; rata tengah horizontal; pusat vertikal potongan di 72% tinggi bingkai; perpindahan potongan dan sorotan memakai potongan keras (hard cut) tanpa fade, geser, atau efek mengetik; teks caption selalu dari naskah, timing selalu dari ASR render final.
 - **Blok sosial media mungil di BAWAH caption:** ikon Instagram, TikTok, YouTube + `@wealthnestidn` dalam pil putih kecil.
 - Batang progres amber di tepi bawah.
 - Berlaku untuk 9:16 (Shorts) dan 16:9 (video panjang); komposisi menyesuaikan rasio, urutan lapisan tidak berubah.
@@ -91,7 +105,7 @@ Setiap video wajib punya sampul rancangan sebelum diunggah; sampul otomatis plat
 
 Panel Flow adalah PANGGUNG, bukan video itu sendiri. Video yang hanya memajang panel diam dengan zoom lambat adalah cacat produksi (slideshow), bukan gaya channel ini. Yang membuat video hidup adalah lapisan gerak penjelas di atas panel, meniru bahasa dua referensi yang ditetapkan Adryan (Saham dari Nol di YouTube dan @galihry.id di TikTok):
 
-1. **Kamera berarah** di setiap panel: dorongan masuk atau geser menuju titik fokus adegan dengan easing, bukan zoom datar satu arah.
+1. **Kamera berarah** pada panel yang memang dianimasikan kamera: dorongan masuk atau geser menuju titik fokus adegan dengan easing, bukan zoom datar satu arah. Panel diam menurut aturan gerak dinamis (lihat Panggung Animasi Veo) dikecualikan: tanpa gerak kamera sama sekali, panggungnya statis dan seluruh gerak dibawa elemen penjelas per beat.
 2. **Elemen penjelas beranimasi per beat narasi**: panah yang menggambar dirinya, koin atau confetti yang jatuh, lencana angka yang muncul di kalimatnya, daftar centang bergaya papan tulis yang terbangun baris demi baris, garis data yang terbentuk, titik ujung yang berdenyut. Setiap kalimat punya gerak penjelasnya sendiri.
 3. **Maskot hidup**: meluncur masuk dengan spring, lalu melayang dan miring halus selama tampil. Maskot diam sebagai gambar tempel tidak diterima.
 4. **Transisi penutup potong**: perpindahan adegan besar memakai bahasa perpustakaan transisi (Usapan Bulu, Sapuan Amber, Geser Papan, Dorong Maskot) dalam bentuk penutup yang meluncur menutupi layar; potongan adegan terjadi tepat saat layar tertutup penuh, lalu penutup meluncur keluar. Strip tipis yang melesat tanpa menutup potongan tidak diterima. Lapisan transisi harus dirender DI ATAS kedua adegan yang disambungnya.
@@ -106,6 +120,17 @@ Panel Flow adalah PANGGUNG, bukan video itu sendiri. Video yang hanya memajang p
 5. Konten edukasi, bukan rekomendasi. Topik sensitif dibahas dengan empati dan mekanisme, tanpa menghakimi.
 6. Sampul rancangan dibuat dan diperiksa still-nya sebelum unggah ke platform mana pun.
 7. Adegan data hanya dari data bersumber (aturan Visual Data); bila data belum tersedia, adegan ditunda, bukan diisi angka karangan.
+
+## Dua Mode Visual (dihidupkan lagi oleh Adryan 2026-12-05)
+
+Produksi memakai DUA mode yang dibedakan per segmen:
+
+- **Mode terang (isi utama):** palet versi 2 seperti biasa, latar Sage `#DCE8DC` dan Kertas `#F7F5EF`, tinta `#173F35`, amber `#F5A623`.
+- **Mode gelap (khusus segmen Jejak Tape):** Emerald Klasik era video pertama dihidupkan lagi sebagai ruang detektif: latar emerald sangat gelap `#05231B` / `#0B3D2E`, aksen emas antik `#E3B341` dan krem `#F5EFE0`, papan bukti gelap dengan pin dan benang emas. Kontras gelap ini adalah penanda visual bahwa penonton sedang masuk ruang pemeriksaan data.
+
+Perpindahan mode terjadi lewat transisi penutup perpustakaan (Sapuan Amber atau Usapan Bulu) dan diumumkan banner kecil "JEJAK TAPE" bergaya map detektif saat masuk mode gelap, lalu kembali ke mode terang untuk pelajaran dan penutup.
+
+**Posisi caption (ATURAN BARU Adryan 2026-12-05, menggantikan catatan pita tengah 55–62%):** caption sistem potongan kata duduk dengan pusat vertikal di 72% tinggi bingkai. Blok sosial media tetap di bawah caption sebagaimana tata letak; elemen data dan lencana diatur agar tidak menabrak pita caption di 72% (geser elemen datanya, bukan captionnya).
 
 ## Segmen Pembeda: Jejak Tape (ditetapkan Adryan 2026-12-05)
 
