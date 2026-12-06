@@ -1,5 +1,5 @@
 import React from 'react';
-import { Img, interpolate, staticFile, useCurrentFrame } from 'remotion';
+import { interpolate, useCurrentFrame } from 'remotion';
 import { FPS, Mode, S, palet } from './theme';
 import { Glyph } from './primitives';
 
@@ -10,10 +10,11 @@ export const modePada = (t: number, rentangGelap?: Rentang): Mode =>
 
 /**
  * Branding TENGAH ATAS (seragam semua format, BRAND.md Tata Letak Bingkai):
- * logo mark (hitam di latar terang, putih di latar gelap) + strip ikon
- * Instagram/TikTok/YouTube + @wealthnestidn tepat di bawahnya pada opacity
- * 0,4. Mode mengikuti `rentangGelap` (mis. segmen Jejak Tape) bila diberikan,
- * atau tetap pada prop `mode`.
+ * HANYA strip ikon Instagram/TikTok/YouTube + @wealthnestidn pada opacity
+ * 0,4 — TANPA logo mark W di dalam video (ditetapkan Adryan 2026-12-06;
+ * logo mark W hanya untuk sampul dan avatar/profil). Mode mengikuti
+ * `rentangGelap` (mis. segmen Jejak Tape) bila diberikan, atau tetap pada
+ * prop `mode` (dipakai untuk warna strip mengikuti latar).
  */
 export const BrandingAtas: React.FC<{ mode?: Mode; rentangGelap?: Rentang }> = ({ mode, rentangGelap }) => {
   const frame = useCurrentFrame();
@@ -22,8 +23,7 @@ export const BrandingAtas: React.FC<{ mode?: Mode; rentangGelap?: Rentang }> = (
   const p = palet(m);
   return (
     <div style={{ position: 'absolute', top: 42, left: 0, right: 0, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-      <Img src={staticFile(m === 'gelap' ? 'logo-mark-white.png' : 'logo-mark-black.png')} style={{ width: 92, height: 92 }} />
-      <div style={{ marginTop: 8, display: 'flex', alignItems: 'center', gap: 11, opacity: 0.4 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 11, opacity: 0.4 }}>
         <Glyph kind="ig" color={p.teks} />
         <Glyph kind="tt" color={p.teks} />
         <Glyph kind="yt" color={p.teks} />

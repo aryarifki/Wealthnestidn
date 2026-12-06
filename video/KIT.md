@@ -35,7 +35,7 @@ Impor semua dari satu titik: `import { ... } from './kit';`
 ## 2. Bingkai merek (konstan, jangan diubah per video)
 
 ### `kit/branding.tsx`
-- `BrandingAtas` — logo B/W atas-tengah + strip sosial (IG/TikTok/YouTube + @wealthnestidn) opasitas 0,4. Parameter: `mode` tetap, atau `rentangGelap {dari, sampai}` agar mode mengikuti waktu (pola segmen Jejak Tape).
+- `BrandingAtas` — HANYA strip sosial (IG/TikTok/YouTube + @wealthnestidn) atas-tengah opasitas 0,4, TANPA logo mark W (revisi Adryan 2026-12-06: logo W tidak lagi tampil di dalam video format apa pun; ia hanya untuk sampul dan avatar/profil). Parameter: `mode` tetap, atau `rentangGelap {dari, sampai}` agar mode mengikuti waktu (pola segmen Jejak Tape).
 - `BatangProgres` — batang progres aksen di tepi bawah; `selesaiPada` = awal CTA; mode mengikuti rentang gelap yang sama.
 
 ### `kit/captions.tsx`
@@ -89,6 +89,64 @@ Keluarga ilustrasi vektor BERLAPIS yang menggambar/membangun dirinya bertahap me
 - `PonselRetak {gambar, retak, nyala, redup, lebar}` — ponsel berlayar retak yang membangun dirinya: bingkai menggambar (draw-on), tombol fisik samping + kamera depan + speaker, UI aplikasi cuan terperinci di layar (bar status dengan jam/ikon sinyal/baterai, kepala aplikasi, kartu saldo palsu, tombol DEPOSIT/TARIK, grafik hijau palsu terlalu curam, baris riwayat transaksi, kilau diagonal), retakan menyebar bertahap dari titik benturan (10 jalur + serpihan + cincin benturan), partikel cahaya melayang saat layar menyala, lalu layar MEREDUP total saat `redup` naik (pola pivot empati). Semua progres 0..1 dihitung pemanggil dari timing kata.
 - `NotifikasiCuan {kartu: [{pada, judul, label, x, y, rotasi}], pudarMulai}` — kartu notifikasi cuan palsu (ikon aplikasi "Rp" + label + cap waktu "baru saja" + titik merah + angka Baloo besar + sparkline curam) yang pop masuk per ketukan, melayang naik perlahan, dan bertahan kumulatif. `pudarMulai` memudarkan semua kartu sambil TURUN perlahan (perlakuan keluar khas segmen empati).
 - `TigaPilar {pilar: [{label, motif: 'tangga'|'koin'|'waktu', pada}], lintelPada, lintelTeks, t0}` — tiga pilar terbangun satu per satu dari dasar (plinth berundak dua tingkat → blok poros bertumpuk bergaris fluting → lempeng kapital berornamen → motif kapitel: anak tangga naik / tumpukan koin / garis waktu memanjang → label Anton), ditutup balok lintel yang mendarat di atas ketiganya, dengan garis dasar + arsir detail tanah. `lintelTeks` KOSONG = balok murni dekoratif (garis + belah ketupat, tanpa teks): pakai bentuk ini bila frasa lintel sama dengan judul adegan, agar tidak ada frasa tampil dua kali dalam satu bingkai (Gerbang Anti-Cacat Visual butir 3).
+
+## 6c. Kinetik Format 2 (`kit/kinetik.tsx`) — serah-terima batas (carry-over menyusut-mengabu) + tangga tipe terukur
+
+Mesin adegan **Format 2 Kinetik**, dibangun dari bedah terukur reel referensi Unio (`content/spesifikasi-gerak-format2-unio.md`). Tangga tipe dan kosakata gerak dibuktikan komposisi `src/VideoOpiniPilot2.tsx` (pilot v2); model serah-terima dibuktikan komposisi `src/VideoOpiniPilot3.tsx` (pilot v3, koreksi Adryan 2026-12-06 atas model kohabitasi v2; render `video-07-pilot-kinetik-v3.mp4`, still QC di `~/workspace/user/files/qc-pilot-kinetik-v3/`); MODEL LENGKAP (tipografi + ilustrasi kaya + zoom sinematik + audio penuh, sekaligus) dibuktikan komposisi `src/VideoOpiniPilot4.tsx` (pilot v4, koreksi kelengkapan Adryan 2026-12-07; render `video-07-pilot-kinetik-v4.mp4`, still QC di `~/workspace/user/files/qc-pilot-kinetik-v4/`). Aturan yang mengikat ada di BRAND.md bagian Format 2, "Standar kinetik terukur" butir (f)–(k); bagian ini adalah manual mesinnya. Bagian Format 2 dirakit dari komponen ini, bukan ditulis bebas per video.
+
+### Tangga tipe (`TANGGA_TIPE`, font px @1080×1920, Anton)
+
+| Kelas | Font | Tinta terukur | Pemakaian |
+|---|---|---|---|
+| `pahlawan` | 380–430 | 15,1–15,5%H | SATU baris per beat; kata pendek mencapai kelas penuh |
+| `besar` | 250–330 | 9–12%H | baris penekanan kedua, kata pahlawan yang tidak muat kelas penuh |
+| `standar` | 135–210 | 5–7,8%H | baris isi Anton biasa |
+| `sambung` | 64–130 | 2,2–5%H | kata sambung Playfair Display Italic |
+| `label` | 24–76 | 0,9–2,9%H | kredit, label kecil |
+
+Rasio PAHLAWAN:STANDAR 2,2–2,7×. **Aturan muat lebar aman:** ukuran baris ditentukan dari still uji, bukan dari perkiraan — lebar tinta Anton ≈ 0,46× font per glif (ditambah letterSpacing 1 px/glif), dan baris flex akan MEMBUNGKUS diam-diam bila total lebar melebihi `lebar` blok (888 px), menggeser semua baris di bawahnya. Baris yang wajib satu baris diukur pada still render dan diturunkan ukurannya sampai muat (pilot v2: baris tiga kata 17 glif muat satu baris pada font 104; pada 114–138 ia membungkus). Kata pahlawan panjang diskalakan ke kelas terbesar yang muat dan tetap menjadi baris terbesar di beat-nya (pilot v2: "MISKIN" font 320 → tinta 230 px = 12,0%H; "TIDAK"/"PEDULI" font 240 → tinta ±206 px = 10,7%H; "SEDERHANA." font 200 → tinta ±173 px = 9,0%H; bandingkan pilot v1: pahlawan 88–235 px font, tinta maks ±200 px).
+
+### `Kata {at, size, font, italic, color, mode, blok}` — satu kata, masuk pada awal kata ASR-nya
+
+Kosakata masuk baku (durasi terukur): `pop` = spring overshoot ×1,12–1,24 untuk kata penekanan; `riseBlur`/`dropBlur` = naik/turun + deblur 0,3 dtk untuk kata standar dan sambung; `slideL`/`slideR` = geser horizontal + blur ringan 0,34 dtk; `wipe` = sapuan blok aksen 0,22 dtk mendahului kata (maks. 1 kata kunci per beat; blok `aksen` untuk kata di atas blok gelap, `aksenWadah` untuk sorotan terang); `pudar` = fade 0,4 dtk untuk kata penghubung kecil. `Baris {gap}` = flex wrap rata kiri; `gap` WAJIB diisi sadar dalam px.
+
+### `BlokKinetik {topAktif, kiri=96, lebar=888, serahPada, durSerah=0.85, arahSerah='atas', skalaSerah=0.51, zIndex}` — blok satu kalimat + SERAH-TERIMA batas
+
+Mekanisme baku sejak koreksi Adryan 2026-12-06 (dibuktikan `VideoOpiniPilot3`): **satu bagian narasi = satu frame**; carry-over menyusut-mengabu adalah SERAH-TERIMA pada batas antar bagian, bukan retensi. Resepnya:
+
+- Blok dirender sebagai satu div absolut (`left: kiri`, `top: topAktif`, `width: lebar`, `transformOrigin: '0 0'`). Selama bagiannya aktif: skala 1, warna penuh — aturan tahan baca berlaku penuh, dan blok bagian berikutnya BELUM ada di frame.
+- Pada `serahPada` (WAJIB di jeda antar kalimat: akhir kalimat blok ini + jeda tenang ±0,15–0,25 dtk), selama `durSerah` (baku 0,8–0,9 dtk, easing out cubic via `ramp`): `scale` 1 → `skalaSerah` (0,51), translate naik −360 px (ditambah geser ∓150 px untuk `arahSerah` 'atasKiri'/'atasKanan' — rotasikan arah antar batas), filter berjalan ke `saturate(0) brightness(1.35) contrast(0.78) blur(2,5px)`, opacity 1 → 0. Setelah jendela rampung komponen mengembalikan `null`: blok lama DIJAMIN tidak ada pada frame tenang berikutnya.
+- Jendela tumpang tindih hanya jeda antar kalimat + masuknya blok baru. QC still WAJIB triplet per batas: frame tenang sebelum, titik tengah serah-terima (blok lama menyusut-mengabu sedang keluar), frame tenang sesudah (TEPAT satu blok) — ditambah frame terpadat tiap bagian untuk membuktikan tidak ada penumpukan (selaras Gerbang Anti-Cacat butir 2).
+- Lapisan pendukung bagian yang sama (koin, kartu tangga, motif, pita diagonal) keluar lewat `KeluarSerah {pada, dur=0.85, naik=130}` pada jendela yang sama dengan `serahPada` bloknya: memudar + naik ringan + menyusut ke 0,94× + blur ringan, lalu `null`. Pendukung TIDAK menyusut ke 0,51× dan TIDAK menetap sebagai konteks.
+- Penempatan antar bagian bebas: karena blok lama hilang, blok berikutnya memakai posisi panggung penuhnya sendiri di pita tengah (bukan di bawah kaki blok yang dibawa); dasar teks esensial tetap ≤ y 1530 dan tinta tetap di x 90..990.
+
+**MODE WARISAN — DIBATALKAN sebagai standar (koreksi Adryan 2026-12-06):** prop `dibawaPada`/`topDibawa`/`skalaDibawa`/`durDibawa` mereproduksi model KOHABITASI pilot v2: blok lama menyusut ke zona konteks atas (`topDibawa` ±246–262) dan MENETAP di frame bersama blok aktif (filter `saturate(0) brightness(1.45) contrast(0.72)`, opacity 0,9), blok berikutnya ditempatkan di bawah kakinya. Model itu ditolak karena frame terlihat ditumpuk paksa dan lapisan ilustrasi pendukung tersisih. Prop dipertahankan hanya agar `VideoOpiniPilot2` tetap dapat dirender apa adanya sebagai artefak pembanding; JANGAN dipakai untuk produksi baru.
+
+### `KeluarAdegan {mulai, dur=0.45, varian: 'atas'|'kiri'|'susut'}` — keluar level adegan
+
+Blur-wipe yang membungkus SELURUH adegan (semua blok + pendukung). Dipakai HANYA pada pergantian adegan yang sungguhan dalam produksi panjang; pergantian kalimat/bagian selalu serah-terima `BlokKinetik` (prop `serahPada`), tidak pernah pembungkus ini per kalimat. Varian dirotasikan antar adegan mengikuti aturan variasi keluar BRAND.
+
+### Zoom sinematik per bagian (pola `ZoomBagian`, dibuktikan pilot v4)
+
+Pembungkus skala level komposisi per bagian (di pilot v4 berupa komponen lokal `ZoomBagian` di `src/VideoOpiniPilot4.tsx`; jadikan komponen kit bila produksi berikutnya membutuhkannya). Resepnya:
+
+- Bungkus SELURUH isi bagian (blok tipografi + ilustrasi + label pendukungnya) dalam satu div absolut `inset: 0` dengan `transform: scale(s)`, `transformOrigin: '540px 820px'`. Latar, `BrandingAtas`, dan `BatangProgres` TIDAK dibungkus (tetap tetap).
+- **Push-in:** selama kalimat terbangun (awal bagian → akhir kalimat), skala berjalan 1,000 → target dengan easing smoothstep. Target = `min(1 + 0,011 × durasi kalimat, 1,030)` (total +1–3% per bagian, laju ±0,9–1,3%/dtk pada bagian pendek; angka terukur di dokumen spesifikasi, bagian "Zoom sinematik").
+- **Tahan:** skala bertahan di target pada jeda tenang akhir kalimat.
+- **Pull-out:** pada jendela `serahPada` bloknya, skala kembali lembut ke 1,000 (easing out) bersama keluarnya blok — pelepasan, bukan gerak sendiri. Bagian terakhir boleh melepas sebagian saja (pilot v4: ke 1,012) agar frame akhir tidak terasa mundur penuh.
+- Karena blok dan ilustrasinya diskala BERSAMA, geometri relatif di dalam bagian tidak berubah; periksa tetap zona larangan teks pada still frame tenang (skala maksimum) — elemen dasar ilustrasi boleh bergeser beberapa piksel, teks esensial tidak boleh keluar zona aman.
+- DILARANG: zoom bolak-balik/loop, zoom pada panel statis sebagai satu-satunya gerak, zoom menggantikan gerak subjek (BRAND Format 2 butir (j)).
+
+### Pola perakitan bagian Format 2
+
+1. Satu kalimat narasi = satu bagian = satu frame. JANGAN kelompokkan kalimat menjadi adegan yang berbagi frame (kesalahan pilot v2); pengelompokan busur hanya hidup di storyboard, bukan sebagai retensi visual.
+2. **Tipografi:** setiap bagian berdiri sendiri: satu `BlokKinetik` pada posisi panggungnya sendiri. Setiap blok selain yang terakhir memakai `serahPada` di jeda antar kalimat (`durSerah` 0,8–0,9 dtk, `arahSerah` dirotasikan antar batas). Bagian terakhir boleh bertahan sampai akhir segmen.
+3. **Ilustrasi kaya (WAJIB, bukan motif):** setiap bagian membawa satu ilustrasi terprogram kelas IlustrasiProgram (multi-elemen, menggambar/merakit diri BERTAHAP mengikuti ketukan narasi kalimatnya, menempati wilayah frame yang nyata, dan memikul klaim inti kalimatnya — uji paham-bisu BRAND #11: tipografi + ilustrasi tanpa suara harus menyampaikan kalimatnya). Pakai ulang komponen `kit/ilustrasi.tsx` bila sungguh cocok; bangun ilustrasi lokal adegan bila tidak, dan promosikan ke kit hanya bila jelas dapat dipakai ulang. Ilustrasi keluar lewat `KeluarSerah` pada jendela yang sama dengan `serahPada` bloknya. Bila blok tipografi yang tinggi menyisakan pita ilustrasi yang sempit, geser posisi blok ke atas (ukuran kata/tangga tipe TIDAK berubah) agar ilustrasi mendapat wilayah yang layak — penyesuaian posisi seperti ini dicatat di komentar komposisi (pilot v4: K1 420→385, K4 566→490).
+4. **Zoom sinematik:** bungkus isi bagian dengan pola `ZoomBagian` (push-in selama pembangunan, pull-out pada jendela serah) per sub-bagian di atas.
+5. `KeluarAdegan` hanya membungkus pergantian adegan sungguhan dalam produksi panjang (mulai di jeda batas, selaras jeda antaradegan BRAND #8), bukan pergantian bagian biasa.
+6. **Audio penuh (WAJIB):** narasi + bed `musik-latar.wav` pada ±0,15 (jalur `sfx/musik-latar.wav`, `loop`, envelope memudar masuk/keluar) + daftar isyarat SFX per gerak: pop/klik per kata kunci dan langkah bangun ilustrasi, naik per koin/tumpukan, tik-koin + ding pada penghitung, geser-kertas pelan pada momen serah-terima, whoosh hanya pada transisi adegan sungguhan (aturan suara: tidak ada gerak yang senyap; zoom kontinu tidak diberi isyarat). Verifikasi campuran dengan pengukuran loudness/puncak dan level bed terukur pada jeda antar kalimat (pilot v4: bed pada jeda murni rata-rata −34,2 dB vs narasi aktif −21,5 dB — bed ±13–16 dB di bawah narasi, narasi selalu jelas di atas).
+7. QC stills: triplet per batas bagian (frame tenang sebelum, titik tengah serah-terima, frame tenang sesudah dengan tepat satu blok), frame terpadat tiap bagian, still tahap bangun ilustrasi (awal/tengah/lengkap per bagian), rangkaian lulus-bisu (still bagian lengkap saja, dinilai per kalimat), frame terakhir, dan ukur tinta pahlawan + batas zona aman (x ≤ 990, dasar teks esensial ≤ 1530) dari still, bukan dari perkiraan ukuran font.
+8. **Kelengkapan lapisan (BRAND Format 2 butir (k)):** pola ini berlaku utuh untuk produksi DAN pilot/uji. Merakit sebagian lapisan saja (mis. tipografi tanpa ilustrasi kaya, atau visual tanpa audio) BUKAN uji yang sah dan dilarang.
 
 ## 7. Alur perakitan baku
 

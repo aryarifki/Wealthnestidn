@@ -11,3 +11,4 @@ export * from './jejaktape';
 export * from './checklist';
 export * from './cta';
 export * from './ilustrasi';
+export * from './kinetik';

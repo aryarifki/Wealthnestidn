@@ -45,6 +45,10 @@ import { VideoPonzi2, PONZI2_FRAMES } from "./VideoPonzi2";
 import { VideoPonzi3, PONZI3_FRAMES } from "./VideoPonzi3";
 import { VideoPonzi4, PONZI4_FRAMES } from "./VideoPonzi4";
 import { VideoOpini, OPINI_FRAMES } from "./VideoOpini";
+import { VideoOpiniPilot, PILOT_FRAMES } from "./VideoOpiniPilot";
+import { VideoOpiniPilot2, PILOT2_FRAMES } from "./VideoOpiniPilot2";
+import { VideoOpiniPilot3, PILOT3_FRAMES } from "./VideoOpiniPilot3";
+import { VideoOpiniPilot4, PILOT4_FRAMES } from "./VideoOpiniPilot4";
 
 const FPS = 30;
 
@@ -238,6 +242,38 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={OPINI_FRAMES}
+      />
+      <Composition
+        id="VideoOpiniPilot"
+        component={VideoOpiniPilot}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PILOT_FRAMES}
+      />
+      <Composition
+        id="VideoOpiniPilot2"
+        component={VideoOpiniPilot2}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PILOT2_FRAMES}
+      />
+      <Composition
+        id="VideoOpiniPilot3"
+        component={VideoOpiniPilot3}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PILOT3_FRAMES}
+      />
+      <Composition
+        id="VideoOpiniPilot4"
+        component={VideoOpiniPilot4}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PILOT4_FRAMES}
       />
       <Composition
         id="PembukaPonzi"
