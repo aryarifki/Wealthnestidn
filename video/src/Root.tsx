@@ -28,9 +28,15 @@ import { ContohData916 } from "./DataViz";
 import { TransisiSapuanAmber, TransisiUsapanBulu, TransisiGeserPapan, TransisiDorongMaskot } from "./Transisi";
 import { CoverProfA916, CoverVideo2, CoverVideo3, CoverVideo4 } from "./CoverV2";
 import { CoverPonzi } from "./CoverPonzi";
+import { CoverFutr } from "./CoverFutr";
+import { CoverOpini } from "./CoverOpini";
 import { Short2, SHORT2_FRAMES } from "./Short2";
 import { Short3, SHORT3_FRAMES } from "./Short3";
 import { Short4, SHORT4_FRAMES } from "./Short4";
+import { Short6, SHORT6_FRAMES } from "./Short6";
+import { ShortUjiF1, UJI_FRAMES } from "./ShortUjiF1";
+import { KitBuktiFutr, KIT_UJI_FRAMES } from "./KitBuktiFutr";
+import { KitBuktiVarian, KIT_VARIAN_FRAMES } from "./KitBuktiVarian";
 import { SampleBren, SampleBrenVeo, SampleBrenCaption, SAMPLE_FRAMES } from "./SampleBren";
 import { ContohKinetik, KINETIK_FRAMES } from "./ContohKinetik";
 import { PembukaPonzi } from "./PembukaPonzi";
@@ -38,6 +44,7 @@ import { VideoPonzi, PONZI_FRAMES } from "./VideoPonzi";
 import { VideoPonzi2, PONZI2_FRAMES } from "./VideoPonzi2";
 import { VideoPonzi3, PONZI3_FRAMES } from "./VideoPonzi3";
 import { VideoPonzi4, PONZI4_FRAMES } from "./VideoPonzi4";
+import { VideoOpini, OPINI_FRAMES } from "./VideoOpini";
 
 const FPS = 30;
 
@@ -82,6 +89,8 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverVideo3", component: CoverVideo3 },
   { id: "CoverVideo4", component: CoverVideo4 },
   { id: "CoverPonzi", component: CoverPonzi },
+  { id: "CoverFutr", component: CoverFutr },
+  { id: "CoverOpini", component: CoverOpini },
 ];
 
 const labWide: { id: string; component: React.FC }[] = [
@@ -133,6 +142,38 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={SHORT4_FRAMES}
+      />
+      <Composition
+        id="Short6"
+        component={Short6}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={SHORT6_FRAMES}
+      />
+      <Composition
+        id="ShortUjiF1"
+        component={ShortUjiF1}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={UJI_FRAMES}
+      />
+      <Composition
+        id="KitBuktiFutr"
+        component={KitBuktiFutr}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={KIT_UJI_FRAMES}
+      />
+      <Composition
+        id="KitBuktiVarian"
+        component={KitBuktiVarian}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={KIT_VARIAN_FRAMES}
       />
       <Composition
         id="SampleBren"
@@ -189,6 +230,14 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={PONZI4_FRAMES}
+      />
+      <Composition
+        id="VideoOpini"
+        component={VideoOpini}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={OPINI_FRAMES}
       />
       <Composition
         id="PembukaPonzi"

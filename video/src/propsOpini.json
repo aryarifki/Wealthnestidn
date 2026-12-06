@@ -1,0 +1,2974 @@
+{
+ "duration": 106.431,
+ "sentences": [
+  {
+   "text": "Investasi tidak dirancang untuk mengubah orang miskin menjadi kaya.",
+   "start": 0,
+   "end": 3.68,
+   "words": [
+    {
+     "text": "Investasi",
+     "start": 0,
+     "end": 0.88
+    },
+    {
+     "text": "tidak",
+     "start": 0.88,
+     "end": 1.08
+    },
+    {
+     "text": "dirancang",
+     "start": 1.08,
+     "end": 1.24
+    },
+    {
+     "text": "untuk",
+     "start": 1.6,
+     "end": 2.02
+    },
+    {
+     "text": "mengubah",
+     "start": 2.02,
+     "end": 2.42
+    },
+    {
+     "text": "orang",
+     "start": 2.42,
+     "end": 2.66
+    },
+    {
+     "text": "miskin",
+     "start": 2.66,
+     "end": 3.06
+    },
+    {
+     "text": "menjadi",
+     "start": 3.06,
+     "end": 3.34
+    },
+    {
+     "text": "kaya.",
+     "start": 3.34,
+     "end": 3.68
+    }
+   ]
+  },
+  {
+   "text": "Investasi dirancang untuk membuat orang yang sudah punya modal, tetap kaya, dan makin kaya.",
+   "start": 4.16,
+   "end": 9.38,
+   "words": [
+    {
+     "text": "Investasi",
+     "start": 4.16,
+     "end": 4.84
+    },
+    {
+     "text": "dirancang",
+     "start": 4.84,
+     "end": 5
+    },
+    {
+     "text": "untuk",
+     "start": 5.38,
+     "end": 5.64
+    },
+    {
+     "text": "membuat",
+     "start": 5.64,
+     "end": 6
+    },
+    {
+     "text": "orang",
+     "start": 6,
+     "end": 6.3
+    },
+    {
+     "text": "yang",
+     "start": 6.3,
+     "end": 6.5
+    },
+    {
+     "text": "sudah",
+     "start": 6.5,
+     "end": 6.68
+    },
+    {
+     "text": "punya",
+     "start": 6.68,
+     "end": 6.96
+    },
+    {
+     "text": "modal,",
+     "start": 6.96,
+     "end": 7.28
+    },
+    {
+     "text": "tetap",
+     "start": 7.28,
+     "end": 7.8
+    },
+    {
+     "text": "kaya,",
+     "start": 7.8,
+     "end": 8.18
+    },
+    {
+     "text": "dan",
+     "start": 8.18,
+     "end": 8.56
+    },
+    {
+     "text": "makin",
+     "start": 8.56,
+     "end": 9.08
+    },
+    {
+     "text": "kaya.",
+     "start": 9.08,
+     "end": 9.38
+    }
+   ]
+  },
+  {
+   "text": "Kedengarannya kejam, tapi matematikanya sederhana.",
+   "start": 10.52,
+   "end": 13.02,
+   "words": [
+    {
+     "text": "Kedengarannya",
+     "start": 10.52,
+     "end": 11.1
+    },
+    {
+     "text": "kejam,",
+     "start": 11.1,
+     "end": 11.38
+    },
+    {
+     "text": "tapi",
+     "start": 11.68,
+     "end": 11.94
+    },
+    {
+     "text": "matematikanya",
+     "start": 11.94,
+     "end": 12.58
+    },
+    {
+     "text": "sederhana.",
+     "start": 12.58,
+     "end": 13.02
+    }
+   ]
+  },
+  {
+   "text": "Imbal hasil dihitung dalam persen, dan persen tidak peduli pada besarnya modalmu.",
+   "start": 13.52,
+   "end": 17.48,
+   "words": [
+    {
+     "text": "Imbal",
+     "start": 13.52,
+     "end": 13.76
+    },
+    {
+     "text": "hasil",
+     "start": 13.76,
+     "end": 14.12
+    },
+    {
+     "text": "dihitung",
+     "start": 14.12,
+     "end": 14.26
+    },
+    {
+     "text": "dalam",
+     "start": 14.5,
+     "end": 14.7
+    },
+    {
+     "text": "persen,",
+     "start": 14.7,
+     "end": 15.06
+    },
+    {
+     "text": "dan",
+     "start": 15.36,
+     "end": 15.46
+    },
+    {
+     "text": "persen",
+     "start": 15.46,
+     "end": 15.86
+    },
+    {
+     "text": "tidak",
+     "start": 15.86,
+     "end": 16.12
+    },
+    {
+     "text": "peduli",
+     "start": 16.12,
+     "end": 16.44
+    },
+    {
+     "text": "pada",
+     "start": 16.44,
+     "end": 16.66
+    },
+    {
+     "text": "besarnya",
+     "start": 16.66,
+     "end": 16.96
+    },
+    {
+     "text": "modalmu.",
+     "start": 16.96,
+     "end": 17.48
+    }
+   ]
+  },
+  {
+   "text": "Sepuluh persen dari dua ratus ribu rupiah, hanya dua puluh ribu rupiah setahun.",
+   "start": 18.38,
+   "end": 22.22,
+   "words": [
+    {
+     "text": "Sepuluh",
+     "start": 18.38,
+     "end": 18.62
+    },
+    {
+     "text": "persen",
+     "start": 18.62,
+     "end": 19
+    },
+    {
+     "text": "dari",
+     "start": 19,
+     "end": 19.24
+    },
+    {
+     "text": "dua",
+     "start": 19.24,
+     "end": 19.54
+    },
+    {
+     "text": "ratus",
+     "start": 19.54,
+     "end": 19.59
+    },
+    {
+     "text": "ribu",
+     "start": 19.54,
+     "end": 19.59
+    },
+    {
+     "text": "rupiah,",
+     "start": 19.54,
+     "end": 20.3
+    },
+    {
+     "text": "hanya",
+     "start": 20.6,
+     "end": 20.84
+    },
+    {
+     "text": "dua",
+     "start": 20.84,
+     "end": 21.28
+    },
+    {
+     "text": "puluh",
+     "start": 21.28,
+     "end": 21.33
+    },
+    {
+     "text": "ribu",
+     "start": 21.28,
+     "end": 21.33
+    },
+    {
+     "text": "rupiah",
+     "start": 21.28,
+     "end": 21.78
+    },
+    {
+     "text": "setahun.",
+     "start": 21.78,
+     "end": 22.22
+    }
+   ]
+  },
+  {
+   "text": "Sepuluh persen dari dua miliar rupiah, adalah dua ratus juta rupiah setahun.",
+   "start": 22.64,
+   "end": 26.94,
+   "words": [
+    {
+     "text": "Sepuluh",
+     "start": 22.64,
+     "end": 23.06
+    },
+    {
+     "text": "persen",
+     "start": 23.06,
+     "end": 23.4
+    },
+    {
+     "text": "dari",
+     "start": 23.4,
+     "end": 23.66
+    },
+    {
+     "text": "dua",
+     "start": 23.66,
+     "end": 24
+    },
+    {
+     "text": "miliar",
+     "start": 24,
+     "end": 24.28
+    },
+    {
+     "text": "rupiah,",
+     "start": 24.28,
+     "end": 24.62
+    },
+    {
+     "text": "adalah",
+     "start": 24.62,
+     "end": 25.16
+    },
+    {
+     "text": "dua",
+     "start": 25.16,
+     "end": 25.8
+    },
+    {
+     "text": "ratus",
+     "start": 25.8,
+     "end": 25.85
+    },
+    {
+     "text": "juta",
+     "start": 25.8,
+     "end": 26.22
+    },
+    {
+     "text": "rupiah",
+     "start": 26.22,
+     "end": 26.52
+    },
+    {
+     "text": "setahun.",
+     "start": 26.52,
+     "end": 26.94
+    }
+   ]
+  },
+  {
+   "text": "Persentasenya sama, risikonya sama, ilmunya sama, tapi hasilnya terpaut sepuluh ribu kali lipat, karena titik awalnya berbeda.",
+   "start": 26.94,
+   "end": 34.98,
+   "words": [
+    {
+     "text": "Persentasenya",
+     "start": 26.94,
+     "end": 28.08
+    },
+    {
+     "text": "sama,",
+     "start": 28.08,
+     "end": 28.36
+    },
+    {
+     "text": "risikonya",
+     "start": 28.9,
+     "end": 29.28
+    },
+    {
+     "text": "sama,",
+     "start": 29.28,
+     "end": 29.54
+    },
+    {
+     "text": "ilmunya",
+     "start": 30,
+     "end": 30.44
+    },
+    {
+     "text": "sama,",
+     "start": 30.44,
+     "end": 30.7
+    },
+    {
+     "text": "tapi",
+     "start": 31.04,
+     "end": 31.3
+    },
+    {
+     "text": "hasilnya",
+     "start": 31.3,
+     "end": 31.82
+    },
+    {
+     "text": "terpaut",
+     "start": 31.82,
+     "end": 32.2
+    },
+    {
+     "text": "sepuluh",
+     "start": 32.2,
+     "end": 32.6
+    },
+    {
+     "text": "ribu",
+     "start": 32.6,
+     "end": 32.9
+    },
+    {
+     "text": "kali",
+     "start": 32.9,
+     "end": 33.02
+    },
+    {
+     "text": "lipat,",
+     "start": 33.02,
+     "end": 33.34
+    },
+    {
+     "text": "karena",
+     "start": 33.66,
+     "end": 33.86
+    },
+    {
+     "text": "titik",
+     "start": 33.86,
+     "end": 34.24
+    },
+    {
+     "text": "awalnya",
+     "start": 34.24,
+     "end": 34.56
+    },
+    {
+     "text": "berbeda.",
+     "start": 34.56,
+     "end": 34.98
+    }
+   ]
+  },
+  {
+   "text": "Bunga majemuk memang bekerja, hanya saja ia bekerja dengan sabar, dan lambat.",
+   "start": 36.02,
+   "end": 40.7,
+   "words": [
+    {
+     "text": "Bunga",
+     "start": 36.02,
+     "end": 36.42
+    },
+    {
+     "text": "majemuk",
+     "start": 36.42,
+     "end": 36.66
+    },
+    {
+     "text": "memang",
+     "start": 36.82,
+     "end": 36.96
+    },
+    {
+     "text": "bekerja,",
+     "start": 36.96,
+     "end": 37.44
+    },
+    {
+     "text": "hanya",
+     "start": 37.78,
+     "end": 38.02
+    },
+    {
+     "text": "saja",
+     "start": 38.02,
+     "end": 38.46
+    },
+    {
+     "text": "ia",
+     "start": 38.46,
+     "end": 39.04
+    },
+    {
+     "text": "bekerja",
+     "start": 39.04,
+     "end": 39.42
+    },
+    {
+     "text": "dengan",
+     "start": 39.42,
+     "end": 39.64
+    },
+    {
+     "text": "sabar,",
+     "start": 39.64,
+     "end": 40.1
+    },
+    {
+     "text": "dan",
+     "start": 40.1,
+     "end": 40.3
+    },
+    {
+     "text": "lambat.",
+     "start": 40.3,
+     "end": 40.7
+    }
+   ]
+  },
+  {
+   "text": "Bagi modal kecil, investasi yang jujur menawarkan pertumbuhan, bukan pelarian.",
+   "start": 41.12,
+   "end": 45.44,
+   "words": [
+    {
+     "text": "Bagi",
+     "start": 41.12,
+     "end": 41.36
+    },
+    {
+     "text": "modal",
+     "start": 41.36,
+     "end": 41.56
+    },
+    {
+     "text": "kecil,",
+     "start": 41.56,
+     "end": 41.92
+    },
+    {
+     "text": "investasi",
+     "start": 42.26,
+     "end": 42.84
+    },
+    {
+     "text": "yang",
+     "start": 42.84,
+     "end": 43.02
+    },
+    {
+     "text": "jujur",
+     "start": 43.02,
+     "end": 43.32
+    },
+    {
+     "text": "menawarkan",
+     "start": 43.32,
+     "end": 43.7
+    },
+    {
+     "text": "pertumbuhan,",
+     "start": 43.7,
+     "end": 44.4
+    },
+    {
+     "text": "bukan",
+     "start": 44.74,
+     "end": 44.94
+    },
+    {
+     "text": "pelarian.",
+     "start": 44.94,
+     "end": 45.44
+    }
+   ]
+  },
+  {
+   "text": "Di celah kekecewaan itulah penjual mimpi masuk.",
+   "start": 46.48,
+   "end": 49.4,
+   "words": [
+    {
+     "text": "Di",
+     "start": 46.48,
+     "end": 47
+    },
+    {
+     "text": "celah",
+     "start": 47,
+     "end": 47.05
+    },
+    {
+     "text": "kekecewaan",
+     "start": 47,
+     "end": 47.62
+    },
+    {
+     "text": "itulah",
+     "start": 47.62,
+     "end": 48.14
+    },
+    {
+     "text": "penjual",
+     "start": 48.14,
+     "end": 48.74
+    },
+    {
+     "text": "mimpi",
+     "start": 48.74,
+     "end": 49.14
+    },
+    {
+     "text": "masuk.",
+     "start": 49.14,
+     "end": 49.4
+    }
+   ]
+  },
+  {
+   "text": "Judi online, skema ponzi, dan MLM berkedok syariah, menjual satu barang yang sama: kecepatan.",
+   "start": 50.12,
+   "end": 56.38,
+   "words": [
+    {
+     "text": "Judi",
+     "start": 50.12,
+     "end": 50.46
+    },
+    {
+     "text": "online,",
+     "start": 50.46,
+     "end": 50.78
+    },
+    {
+     "text": "skema",
+     "start": 51.18,
+     "end": 51.34
+    },
+    {
+     "text": "ponzi,",
+     "start": 51.34,
+     "end": 51.78
+    },
+    {
+     "text": "dan",
+     "start": 52.16,
+     "end": 52.2
+    },
+    {
+     "text": "MLM",
+     "start": 52.2,
+     "end": 52.88
+    },
+    {
+     "text": "berkedok",
+     "start": 52.88,
+     "end": 53.16
+    },
+    {
+     "text": "syariah,",
+     "start": 53.16,
+     "end": 53.66
+    },
+    {
+     "text": "menjual",
+     "start": 53.66,
+     "end": 54.22
+    },
+    {
+     "text": "satu",
+     "start": 54.22,
+     "end": 54.5
+    },
+    {
+     "text": "barang",
+     "start": 54.5,
+     "end": 54.76
+    },
+    {
+     "text": "yang",
+     "start": 54.76,
+     "end": 54.84
+    },
+    {
+     "text": "sama:",
+     "start": 54.84,
+     "end": 55.16
+    },
+    {
+     "text": "kecepatan.",
+     "start": 55.64,
+     "end": 56.38
+    }
+   ]
+  },
+  {
+   "text": "Mereka tidak menjual imbal hasil, mereka menjual harapan berubah nasib dalam semalam.",
+   "start": 56.38,
+   "end": 60.78,
+   "words": [
+    {
+     "text": "Mereka",
+     "start": 56.38,
+     "end": 57.16
+    },
+    {
+     "text": "tidak",
+     "start": 57.16,
+     "end": 57.36
+    },
+    {
+     "text": "menjual",
+     "start": 57.36,
+     "end": 57.66
+    },
+    {
+     "text": "imbal",
+     "start": 57.66,
+     "end": 57.9
+    },
+    {
+     "text": "hasil,",
+     "start": 57.9,
+     "end": 58.26
+    },
+    {
+     "text": "mereka",
+     "start": 58.58,
+     "end": 58.76
+    },
+    {
+     "text": "menjual",
+     "start": 58.76,
+     "end": 59.16
+    },
+    {
+     "text": "harapan",
+     "start": 59.16,
+     "end": 59.48
+    },
+    {
+     "text": "berubah",
+     "start": 59.48,
+     "end": 59.82
+    },
+    {
+     "text": "nasib",
+     "start": 59.82,
+     "end": 60.14
+    },
+    {
+     "text": "dalam",
+     "start": 60.14,
+     "end": 60.36
+    },
+    {
+     "text": "semalam.",
+     "start": 60.36,
+     "end": 60.78
+    }
+   ]
+  },
+  {
+   "text": "Dan harapan itu paling laku di tempat yang paling jarang tersentuh literasi keuangan.",
+   "start": 61.06,
+   "end": 65,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 61.06,
+     "end": 61.32
+    },
+    {
+     "text": "harapan",
+     "start": 61.32,
+     "end": 61.64
+    },
+    {
+     "text": "itu",
+     "start": 61.64,
+     "end": 61.92
+    },
+    {
+     "text": "paling",
+     "start": 61.92,
+     "end": 62.14
+    },
+    {
+     "text": "laku",
+     "start": 62.14,
+     "end": 62.46
+    },
+    {
+     "text": "di",
+     "start": 62.46,
+     "end": 62.58
+    },
+    {
+     "text": "tempat",
+     "start": 62.58,
+     "end": 62.86
+    },
+    {
+     "text": "yang",
+     "start": 62.86,
+     "end": 63.06
+    },
+    {
+     "text": "paling",
+     "start": 63.06,
+     "end": 63.4
+    },
+    {
+     "text": "jarang",
+     "start": 63.4,
+     "end": 63.78
+    },
+    {
+     "text": "tersentuh",
+     "start": 63.78,
+     "end": 64.16
+    },
+    {
+     "text": "literasi",
+     "start": 64.16,
+     "end": 64.58
+    },
+    {
+     "text": "keuangan.",
+     "start": 64.58,
+     "end": 65
+    }
+   ]
+  },
+  {
+   "text": "Bukan karena orangnya bodoh, tapi karena tidak ada yang pernah menjelaskan matematika tadi kepada mereka.",
+   "start": 65.66,
+   "end": 70.22,
+   "words": [
+    {
+     "text": "Bukan",
+     "start": 65.66,
+     "end": 65.96
+    },
+    {
+     "text": "karena",
+     "start": 65.96,
+     "end": 66.18
+    },
+    {
+     "text": "orangnya",
+     "start": 66.18,
+     "end": 66.56
+    },
+    {
+     "text": "bodoh,",
+     "start": 66.56,
+     "end": 66.84
+    },
+    {
+     "text": "tapi",
+     "start": 67.16,
+     "end": 67.38
+    },
+    {
+     "text": "karena",
+     "start": 67.38,
+     "end": 67.66
+    },
+    {
+     "text": "tidak",
+     "start": 67.66,
+     "end": 67.84
+    },
+    {
+     "text": "ada",
+     "start": 67.84,
+     "end": 68.04
+    },
+    {
+     "text": "yang",
+     "start": 68.04,
+     "end": 68.18
+    },
+    {
+     "text": "pernah",
+     "start": 68.18,
+     "end": 68.28
+    },
+    {
+     "text": "menjelaskan",
+     "start": 68.28,
+     "end": 68.9
+    },
+    {
+     "text": "matematika",
+     "start": 68.9,
+     "end": 69.36
+    },
+    {
+     "text": "tadi",
+     "start": 69.36,
+     "end": 69.66
+    },
+    {
+     "text": "kepada",
+     "start": 69.66,
+     "end": 69.88
+    },
+    {
+     "text": "mereka.",
+     "start": 69.88,
+     "end": 70.22
+    }
+   ]
+  },
+  {
+   "text": "Selama kebenaran terasa terlalu lambat, kebohongan yang cepat akan selalu punya pembeli.",
+   "start": 70.72,
+   "end": 74.94,
+   "words": [
+    {
+     "text": "Selama",
+     "start": 70.72,
+     "end": 71.14
+    },
+    {
+     "text": "kebenaran",
+     "start": 71.14,
+     "end": 71.52
+    },
+    {
+     "text": "terasa",
+     "start": 71.52,
+     "end": 71.84
+    },
+    {
+     "text": "terlalu",
+     "start": 71.84,
+     "end": 72.16
+    },
+    {
+     "text": "lambat,",
+     "start": 72.16,
+     "end": 72.5
+    },
+    {
+     "text": "kebohongan",
+     "start": 72.78,
+     "end": 73.22
+    },
+    {
+     "text": "yang",
+     "start": 73.22,
+     "end": 73.36
+    },
+    {
+     "text": "cepat",
+     "start": 73.36,
+     "end": 73.68
+    },
+    {
+     "text": "akan",
+     "start": 73.68,
+     "end": 73.96
+    },
+    {
+     "text": "selalu",
+     "start": 73.96,
+     "end": 74.36
+    },
+    {
+     "text": "punya",
+     "start": 74.36,
+     "end": 74.6
+    },
+    {
+     "text": "pembeli.",
+     "start": 74.6,
+     "end": 74.94
+    }
+   ]
+  },
+  {
+   "text": "Lalu, apakah orang bermodal kecil tidak usah berinvestasi? Justru tetap harus.",
+   "start": 75.88,
+   "end": 80.06,
+   "words": [
+    {
+     "text": "Lalu,",
+     "start": 75.88,
+     "end": 76.24
+    },
+    {
+     "text": "apakah",
+     "start": 76.56,
+     "end": 76.84
+    },
+    {
+     "text": "orang",
+     "start": 76.84,
+     "end": 77.06
+    },
+    {
+     "text": "bermodal",
+     "start": 77.06,
+     "end": 77.48
+    },
+    {
+     "text": "kecil",
+     "start": 77.48,
+     "end": 77.74
+    },
+    {
+     "text": "tidak",
+     "start": 77.74,
+     "end": 77.94
+    },
+    {
+     "text": "usah",
+     "start": 77.94,
+     "end": 78.12
+    },
+    {
+     "text": "berinvestasi?",
+     "start": 78.12,
+     "end": 78.72
+    },
+    {
+     "text": "Justru",
+     "start": 79.2,
+     "end": 79.58
+    },
+    {
+     "text": "tetap",
+     "start": 79.58,
+     "end": 79.82
+    },
+    {
+     "text": "harus.",
+     "start": 79.82,
+     "end": 80.06
+    }
+   ]
+  },
+  {
+   "text": "Tapi sadari peran aslinya: investasi adalah penjaga dan penumbuh, bukan lotere.",
+   "start": 80.44,
+   "end": 84.88,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 80.44,
+     "end": 80.66
+    },
+    {
+     "text": "sadari",
+     "start": 80.66,
+     "end": 81.02
+    },
+    {
+     "text": "peran",
+     "start": 81.02,
+     "end": 81.26
+    },
+    {
+     "text": "aslinya:",
+     "start": 81.26,
+     "end": 81.74
+    },
+    {
+     "text": "investasi",
+     "start": 82.04,
+     "end": 82.66
+    },
+    {
+     "text": "adalah",
+     "start": 82.66,
+     "end": 82.84
+    },
+    {
+     "text": "penjaga",
+     "start": 82.84,
+     "end": 83.3
+    },
+    {
+     "text": "dan",
+     "start": 83.3,
+     "end": 83.6
+    },
+    {
+     "text": "penumbuh,",
+     "start": 83.6,
+     "end": 84.08
+    },
+    {
+     "text": "bukan",
+     "start": 84.24,
+     "end": 84.52
+    },
+    {
+     "text": "lotere.",
+     "start": 84.52,
+     "end": 84.88
+    }
+   ]
+  },
+  {
+   "text": "Mesin pengubah nasib yang sebenarnya adalah penghasilan yang naik, setoran yang konsisten, dan waktu yang panjang.",
+   "start": 85.44,
+   "end": 90.82,
+   "words": [
+    {
+     "text": "Mesin",
+     "start": 85.44,
+     "end": 85.78
+    },
+    {
+     "text": "pengubah",
+     "start": 85.78,
+     "end": 86.12
+    },
+    {
+     "text": "nasib",
+     "start": 86.12,
+     "end": 86.38
+    },
+    {
+     "text": "yang",
+     "start": 86.38,
+     "end": 86.52
+    },
+    {
+     "text": "sebenarnya",
+     "start": 86.52,
+     "end": 87
+    },
+    {
+     "text": "adalah",
+     "start": 87,
+     "end": 87.22
+    },
+    {
+     "text": "penghasilan",
+     "start": 87.22,
+     "end": 87.7
+    },
+    {
+     "text": "yang",
+     "start": 87.7,
+     "end": 87.9
+    },
+    {
+     "text": "naik,",
+     "start": 87.9,
+     "end": 88.22
+    },
+    {
+     "text": "setoran",
+     "start": 88.54,
+     "end": 88.86
+    },
+    {
+     "text": "yang",
+     "start": 88.86,
+     "end": 88.96
+    },
+    {
+     "text": "konsisten,",
+     "start": 88.96,
+     "end": 89.36
+    },
+    {
+     "text": "dan",
+     "start": 89.8,
+     "end": 89.94
+    },
+    {
+     "text": "waktu",
+     "start": 89.94,
+     "end": 90.26
+    },
+    {
+     "text": "yang",
+     "start": 90.26,
+     "end": 90.48
+    },
+    {
+     "text": "panjang.",
+     "start": 90.48,
+     "end": 90.82
+    }
+   ]
+  },
+  {
+   "text": "Siapa pun yang menjanjikanmu kaya mendadak dari modal kecil, sedang menjual sesuatu, dan sesuatu itu biasanya adalah dirimu.",
+   "start": 91.82,
+   "end": 97.28,
+   "words": [
+    {
+     "text": "Siapa",
+     "start": 91.82,
+     "end": 92.3
+    },
+    {
+     "text": "pun",
+     "start": 92.3,
+     "end": 92.35
+    },
+    {
+     "text": "yang",
+     "start": 92.3,
+     "end": 92.42
+    },
+    {
+     "text": "menjanjikanmu",
+     "start": 92.42,
+     "end": 92.84
+    },
+    {
+     "text": "kaya",
+     "start": 92.84,
+     "end": 93.08
+    },
+    {
+     "text": "mendadak",
+     "start": 93.26,
+     "end": 93.56
+    },
+    {
+     "text": "dari",
+     "start": 93.56,
+     "end": 93.72
+    },
+    {
+     "text": "modal",
+     "start": 93.72,
+     "end": 93.9
+    },
+    {
+     "text": "kecil,",
+     "start": 93.9,
+     "end": 94.22
+    },
+    {
+     "text": "sedang",
+     "start": 94.22,
+     "end": 94.5
+    },
+    {
+     "text": "menjual",
+     "start": 94.5,
+     "end": 94.78
+    },
+    {
+     "text": "sesuatu,",
+     "start": 94.78,
+     "end": 95.22
+    },
+    {
+     "text": "dan",
+     "start": 95.5,
+     "end": 95.64
+    },
+    {
+     "text": "sesuatu",
+     "start": 95.64,
+     "end": 96.02
+    },
+    {
+     "text": "itu",
+     "start": 96.02,
+     "end": 96.24
+    },
+    {
+     "text": "biasanya",
+     "start": 96.24,
+     "end": 96.64
+    },
+    {
+     "text": "adalah",
+     "start": 96.64,
+     "end": 96.84
+    },
+    {
+     "text": "dirimu.",
+     "start": 96.84,
+     "end": 97.28
+    }
+   ]
+  },
+  {
+   "text": "Simpan kalimat ini sebelum menyentuh aplikasi apa pun yang menjanjikan cuan instan, dan ikuti Wealthnest IDN untuk psikologi uang yang jujur, tanpa janji manis.",
+   "start": 98.18,
+   "end": 106.18,
+   "words": [
+    {
+     "text": "Simpan",
+     "start": 98.18,
+     "end": 98.48
+    },
+    {
+     "text": "kalimat",
+     "start": 98.48,
+     "end": 98.76
+    },
+    {
+     "text": "ini",
+     "start": 98.76,
+     "end": 99.02
+    },
+    {
+     "text": "sebelum",
+     "start": 99.02,
+     "end": 99.32
+    },
+    {
+     "text": "menyentuh",
+     "start": 99.32,
+     "end": 99.62
+    },
+    {
+     "text": "aplikasi",
+     "start": 99.62,
+     "end": 100.06
+    },
+    {
+     "text": "apa",
+     "start": 100.06,
+     "end": 100.46
+    },
+    {
+     "text": "pun",
+     "start": 100.46,
+     "end": 100.51
+    },
+    {
+     "text": "yang",
+     "start": 100.46,
+     "end": 100.58
+    },
+    {
+     "text": "menjanjikan",
+     "start": 100.58,
+     "end": 101.1
+    },
+    {
+     "text": "cuan",
+     "start": 101.1,
+     "end": 101.34
+    },
+    {
+     "text": "instan,",
+     "start": 101.34,
+     "end": 101.8
+    },
+    {
+     "text": "dan",
+     "start": 102.12,
+     "end": 102.18
+    },
+    {
+     "text": "ikuti",
+     "start": 102.18,
+     "end": 102.5
+    },
+    {
+     "text": "Wealthnest",
+     "start": 102.5,
+     "end": 102.92
+    },
+    {
+     "text": "IDN",
+     "start": 102.92,
+     "end": 103.4
+    },
+    {
+     "text": "untuk",
+     "start": 103.4,
+     "end": 103.76
+    },
+    {
+     "text": "psikologi",
+     "start": 103.76,
+     "end": 104.3
+    },
+    {
+     "text": "uang",
+     "start": 104.3,
+     "end": 104.46
+    },
+    {
+     "text": "yang",
+     "start": 104.46,
+     "end": 104.6
+    },
+    {
+     "text": "jujur,",
+     "start": 104.6,
+     "end": 105.02
+    },
+    {
+     "text": "tanpa",
+     "start": 105.26,
+     "end": 105.58
+    },
+    {
+     "text": "janji",
+     "start": 105.58,
+     "end": 105.84
+    },
+    {
+     "text": "manis.",
+     "start": 105.84,
+     "end": 106.18
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "text": "Investasi",
+   "start": 0,
+   "end": 0.88,
+   "cap": 0
+  },
+  {
+   "text": "tidak",
+   "start": 0.88,
+   "end": 1.08,
+   "cap": 0
+  },
+  {
+   "text": "dirancang",
+   "start": 1.08,
+   "end": 1.24,
+   "cap": 0
+  },
+  {
+   "text": "untuk",
+   "start": 1.6,
+   "end": 2.02,
+   "cap": 0
+  },
+  {
+   "text": "mengubah",
+   "start": 2.02,
+   "end": 2.42,
+   "cap": 0
+  },
+  {
+   "text": "orang",
+   "start": 2.42,
+   "end": 2.66,
+   "cap": 0
+  },
+  {
+   "text": "miskin",
+   "start": 2.66,
+   "end": 3.06,
+   "cap": 0
+  },
+  {
+   "text": "menjadi",
+   "start": 3.06,
+   "end": 3.34,
+   "cap": 0
+  },
+  {
+   "text": "kaya.",
+   "start": 3.34,
+   "end": 3.68,
+   "cap": 0
+  },
+  {
+   "text": "Investasi",
+   "start": 4.16,
+   "end": 4.84,
+   "cap": 1
+  },
+  {
+   "text": "dirancang",
+   "start": 4.84,
+   "end": 5,
+   "cap": 1
+  },
+  {
+   "text": "untuk",
+   "start": 5.38,
+   "end": 5.64,
+   "cap": 1
+  },
+  {
+   "text": "membuat",
+   "start": 5.64,
+   "end": 6,
+   "cap": 1
+  },
+  {
+   "text": "orang",
+   "start": 6,
+   "end": 6.3,
+   "cap": 1
+  },
+  {
+   "text": "yang",
+   "start": 6.3,
+   "end": 6.5,
+   "cap": 1
+  },
+  {
+   "text": "sudah",
+   "start": 6.5,
+   "end": 6.68,
+   "cap": 1
+  },
+  {
+   "text": "punya",
+   "start": 6.68,
+   "end": 6.96,
+   "cap": 1
+  },
+  {
+   "text": "modal,",
+   "start": 6.96,
+   "end": 7.28,
+   "cap": 1
+  },
+  {
+   "text": "tetap",
+   "start": 7.28,
+   "end": 7.8,
+   "cap": 1
+  },
+  {
+   "text": "kaya,",
+   "start": 7.8,
+   "end": 8.18,
+   "cap": 1
+  },
+  {
+   "text": "dan",
+   "start": 8.18,
+   "end": 8.56,
+   "cap": 1
+  },
+  {
+   "text": "makin",
+   "start": 8.56,
+   "end": 9.08,
+   "cap": 1
+  },
+  {
+   "text": "kaya.",
+   "start": 9.08,
+   "end": 9.38,
+   "cap": 1
+  },
+  {
+   "text": "Kedengarannya",
+   "start": 10.52,
+   "end": 11.1,
+   "cap": 2
+  },
+  {
+   "text": "kejam,",
+   "start": 11.1,
+   "end": 11.38,
+   "cap": 2
+  },
+  {
+   "text": "tapi",
+   "start": 11.68,
+   "end": 11.94,
+   "cap": 2
+  },
+  {
+   "text": "matematikanya",
+   "start": 11.94,
+   "end": 12.58,
+   "cap": 2
+  },
+  {
+   "text": "sederhana.",
+   "start": 12.58,
+   "end": 13.02,
+   "cap": 2
+  },
+  {
+   "text": "Imbal",
+   "start": 13.52,
+   "end": 13.76,
+   "cap": 3
+  },
+  {
+   "text": "hasil",
+   "start": 13.76,
+   "end": 14.12,
+   "cap": 3
+  },
+  {
+   "text": "dihitung",
+   "start": 14.12,
+   "end": 14.26,
+   "cap": 3
+  },
+  {
+   "text": "dalam",
+   "start": 14.5,
+   "end": 14.7,
+   "cap": 3
+  },
+  {
+   "text": "persen,",
+   "start": 14.7,
+   "end": 15.06,
+   "cap": 3
+  },
+  {
+   "text": "dan",
+   "start": 15.36,
+   "end": 15.46,
+   "cap": 3
+  },
+  {
+   "text": "persen",
+   "start": 15.46,
+   "end": 15.86,
+   "cap": 3
+  },
+  {
+   "text": "tidak",
+   "start": 15.86,
+   "end": 16.12,
+   "cap": 3
+  },
+  {
+   "text": "peduli",
+   "start": 16.12,
+   "end": 16.44,
+   "cap": 3
+  },
+  {
+   "text": "pada",
+   "start": 16.44,
+   "end": 16.66,
+   "cap": 3
+  },
+  {
+   "text": "besarnya",
+   "start": 16.66,
+   "end": 16.96,
+   "cap": 3
+  },
+  {
+   "text": "modalmu.",
+   "start": 16.96,
+   "end": 17.48,
+   "cap": 3
+  },
+  {
+   "text": "Sepuluh",
+   "start": 18.38,
+   "end": 18.62,
+   "cap": 4
+  },
+  {
+   "text": "persen",
+   "start": 18.62,
+   "end": 19,
+   "cap": 4
+  },
+  {
+   "text": "dari",
+   "start": 19,
+   "end": 19.24,
+   "cap": 4
+  },
+  {
+   "text": "dua",
+   "start": 19.24,
+   "end": 19.54,
+   "cap": 4
+  },
+  {
+   "text": "ratus",
+   "start": 19.54,
+   "end": 19.59,
+   "cap": 4
+  },
+  {
+   "text": "ribu",
+   "start": 19.54,
+   "end": 19.59,
+   "cap": 4
+  },
+  {
+   "text": "rupiah,",
+   "start": 19.54,
+   "end": 20.3,
+   "cap": 4
+  },
+  {
+   "text": "hanya",
+   "start": 20.6,
+   "end": 20.84,
+   "cap": 4
+  },
+  {
+   "text": "dua",
+   "start": 20.84,
+   "end": 21.28,
+   "cap": 4
+  },
+  {
+   "text": "puluh",
+   "start": 21.28,
+   "end": 21.33,
+   "cap": 4
+  },
+  {
+   "text": "ribu",
+   "start": 21.28,
+   "end": 21.33,
+   "cap": 4
+  },
+  {
+   "text": "rupiah",
+   "start": 21.28,
+   "end": 21.78,
+   "cap": 4
+  },
+  {
+   "text": "setahun.",
+   "start": 21.78,
+   "end": 22.22,
+   "cap": 4
+  },
+  {
+   "text": "Sepuluh",
+   "start": 22.64,
+   "end": 23.06,
+   "cap": 5
+  },
+  {
+   "text": "persen",
+   "start": 23.06,
+   "end": 23.4,
+   "cap": 5
+  },
+  {
+   "text": "dari",
+   "start": 23.4,
+   "end": 23.66,
+   "cap": 5
+  },
+  {
+   "text": "dua",
+   "start": 23.66,
+   "end": 24,
+   "cap": 5
+  },
+  {
+   "text": "miliar",
+   "start": 24,
+   "end": 24.28,
+   "cap": 5
+  },
+  {
+   "text": "rupiah,",
+   "start": 24.28,
+   "end": 24.62,
+   "cap": 5
+  },
+  {
+   "text": "adalah",
+   "start": 24.62,
+   "end": 25.16,
+   "cap": 5
+  },
+  {
+   "text": "dua",
+   "start": 25.16,
+   "end": 25.8,
+   "cap": 5
+  },
+  {
+   "text": "ratus",
+   "start": 25.8,
+   "end": 25.85,
+   "cap": 5
+  },
+  {
+   "text": "juta",
+   "start": 25.8,
+   "end": 26.22,
+   "cap": 5
+  },
+  {
+   "text": "rupiah",
+   "start": 26.22,
+   "end": 26.52,
+   "cap": 5
+  },
+  {
+   "text": "setahun.",
+   "start": 26.52,
+   "end": 26.94,
+   "cap": 5
+  },
+  {
+   "text": "Persentasenya",
+   "start": 26.94,
+   "end": 28.08,
+   "cap": 6
+  },
+  {
+   "text": "sama,",
+   "start": 28.08,
+   "end": 28.36,
+   "cap": 6
+  },
+  {
+   "text": "risikonya",
+   "start": 28.9,
+   "end": 29.28,
+   "cap": 6
+  },
+  {
+   "text": "sama,",
+   "start": 29.28,
+   "end": 29.54,
+   "cap": 6
+  },
+  {
+   "text": "ilmunya",
+   "start": 30,
+   "end": 30.44,
+   "cap": 6
+  },
+  {
+   "text": "sama,",
+   "start": 30.44,
+   "end": 30.7,
+   "cap": 6
+  },
+  {
+   "text": "tapi",
+   "start": 31.04,
+   "end": 31.3,
+   "cap": 6
+  },
+  {
+   "text": "hasilnya",
+   "start": 31.3,
+   "end": 31.82,
+   "cap": 6
+  },
+  {
+   "text": "terpaut",
+   "start": 31.82,
+   "end": 32.2,
+   "cap": 6
+  },
+  {
+   "text": "sepuluh",
+   "start": 32.2,
+   "end": 32.6,
+   "cap": 6
+  },
+  {
+   "text": "ribu",
+   "start": 32.6,
+   "end": 32.9,
+   "cap": 6
+  },
+  {
+   "text": "kali",
+   "start": 32.9,
+   "end": 33.02,
+   "cap": 6
+  },
+  {
+   "text": "lipat,",
+   "start": 33.02,
+   "end": 33.34,
+   "cap": 6
+  },
+  {
+   "text": "karena",
+   "start": 33.66,
+   "end": 33.86,
+   "cap": 6
+  },
+  {
+   "text": "titik",
+   "start": 33.86,
+   "end": 34.24,
+   "cap": 6
+  },
+  {
+   "text": "awalnya",
+   "start": 34.24,
+   "end": 34.56,
+   "cap": 6
+  },
+  {
+   "text": "berbeda.",
+   "start": 34.56,
+   "end": 34.98,
+   "cap": 6
+  },
+  {
+   "text": "Bunga",
+   "start": 36.02,
+   "end": 36.42,
+   "cap": 7
+  },
+  {
+   "text": "majemuk",
+   "start": 36.42,
+   "end": 36.66,
+   "cap": 7
+  },
+  {
+   "text": "memang",
+   "start": 36.82,
+   "end": 36.96,
+   "cap": 7
+  },
+  {
+   "text": "bekerja,",
+   "start": 36.96,
+   "end": 37.44,
+   "cap": 7
+  },
+  {
+   "text": "hanya",
+   "start": 37.78,
+   "end": 38.02,
+   "cap": 7
+  },
+  {
+   "text": "saja",
+   "start": 38.02,
+   "end": 38.46,
+   "cap": 7
+  },
+  {
+   "text": "ia",
+   "start": 38.46,
+   "end": 39.04,
+   "cap": 7
+  },
+  {
+   "text": "bekerja",
+   "start": 39.04,
+   "end": 39.42,
+   "cap": 7
+  },
+  {
+   "text": "dengan",
+   "start": 39.42,
+   "end": 39.64,
+   "cap": 7
+  },
+  {
+   "text": "sabar,",
+   "start": 39.64,
+   "end": 40.1,
+   "cap": 7
+  },
+  {
+   "text": "dan",
+   "start": 40.1,
+   "end": 40.3,
+   "cap": 7
+  },
+  {
+   "text": "lambat.",
+   "start": 40.3,
+   "end": 40.7,
+   "cap": 7
+  },
+  {
+   "text": "Bagi",
+   "start": 41.12,
+   "end": 41.36,
+   "cap": 8
+  },
+  {
+   "text": "modal",
+   "start": 41.36,
+   "end": 41.56,
+   "cap": 8
+  },
+  {
+   "text": "kecil,",
+   "start": 41.56,
+   "end": 41.92,
+   "cap": 8
+  },
+  {
+   "text": "investasi",
+   "start": 42.26,
+   "end": 42.84,
+   "cap": 8
+  },
+  {
+   "text": "yang",
+   "start": 42.84,
+   "end": 43.02,
+   "cap": 8
+  },
+  {
+   "text": "jujur",
+   "start": 43.02,
+   "end": 43.32,
+   "cap": 8
+  },
+  {
+   "text": "menawarkan",
+   "start": 43.32,
+   "end": 43.7,
+   "cap": 8
+  },
+  {
+   "text": "pertumbuhan,",
+   "start": 43.7,
+   "end": 44.4,
+   "cap": 8
+  },
+  {
+   "text": "bukan",
+   "start": 44.74,
+   "end": 44.94,
+   "cap": 8
+  },
+  {
+   "text": "pelarian.",
+   "start": 44.94,
+   "end": 45.44,
+   "cap": 8
+  },
+  {
+   "text": "Di",
+   "start": 46.48,
+   "end": 47,
+   "cap": 9
+  },
+  {
+   "text": "celah",
+   "start": 47,
+   "end": 47.05,
+   "cap": 9
+  },
+  {
+   "text": "kekecewaan",
+   "start": 47,
+   "end": 47.62,
+   "cap": 9
+  },
+  {
+   "text": "itulah",
+   "start": 47.62,
+   "end": 48.14,
+   "cap": 9
+  },
+  {
+   "text": "penjual",
+   "start": 48.14,
+   "end": 48.74,
+   "cap": 9
+  },
+  {
+   "text": "mimpi",
+   "start": 48.74,
+   "end": 49.14,
+   "cap": 9
+  },
+  {
+   "text": "masuk.",
+   "start": 49.14,
+   "end": 49.4,
+   "cap": 9
+  },
+  {
+   "text": "Judi",
+   "start": 50.12,
+   "end": 50.46,
+   "cap": 10
+  },
+  {
+   "text": "online,",
+   "start": 50.46,
+   "end": 50.78,
+   "cap": 10
+  },
+  {
+   "text": "skema",
+   "start": 51.18,
+   "end": 51.34,
+   "cap": 10
+  },
+  {
+   "text": "ponzi,",
+   "start": 51.34,
+   "end": 51.78,
+   "cap": 10
+  },
+  {
+   "text": "dan",
+   "start": 52.16,
+   "end": 52.2,
+   "cap": 10
+  },
+  {
+   "text": "MLM",
+   "start": 52.2,
+   "end": 52.88,
+   "cap": 10
+  },
+  {
+   "text": "berkedok",
+   "start": 52.88,
+   "end": 53.16,
+   "cap": 10
+  },
+  {
+   "text": "syariah,",
+   "start": 53.16,
+   "end": 53.66,
+   "cap": 10
+  },
+  {
+   "text": "menjual",
+   "start": 53.66,
+   "end": 54.22,
+   "cap": 10
+  },
+  {
+   "text": "satu",
+   "start": 54.22,
+   "end": 54.5,
+   "cap": 10
+  },
+  {
+   "text": "barang",
+   "start": 54.5,
+   "end": 54.76,
+   "cap": 10
+  },
+  {
+   "text": "yang",
+   "start": 54.76,
+   "end": 54.84,
+   "cap": 10
+  },
+  {
+   "text": "sama:",
+   "start": 54.84,
+   "end": 55.16,
+   "cap": 10
+  },
+  {
+   "text": "kecepatan.",
+   "start": 55.64,
+   "end": 56.38,
+   "cap": 10
+  },
+  {
+   "text": "Mereka",
+   "start": 56.38,
+   "end": 57.16,
+   "cap": 11
+  },
+  {
+   "text": "tidak",
+   "start": 57.16,
+   "end": 57.36,
+   "cap": 11
+  },
+  {
+   "text": "menjual",
+   "start": 57.36,
+   "end": 57.66,
+   "cap": 11
+  },
+  {
+   "text": "imbal",
+   "start": 57.66,
+   "end": 57.9,
+   "cap": 11
+  },
+  {
+   "text": "hasil,",
+   "start": 57.9,
+   "end": 58.26,
+   "cap": 11
+  },
+  {
+   "text": "mereka",
+   "start": 58.58,
+   "end": 58.76,
+   "cap": 11
+  },
+  {
+   "text": "menjual",
+   "start": 58.76,
+   "end": 59.16,
+   "cap": 11
+  },
+  {
+   "text": "harapan",
+   "start": 59.16,
+   "end": 59.48,
+   "cap": 11
+  },
+  {
+   "text": "berubah",
+   "start": 59.48,
+   "end": 59.82,
+   "cap": 11
+  },
+  {
+   "text": "nasib",
+   "start": 59.82,
+   "end": 60.14,
+   "cap": 11
+  },
+  {
+   "text": "dalam",
+   "start": 60.14,
+   "end": 60.36,
+   "cap": 11
+  },
+  {
+   "text": "semalam.",
+   "start": 60.36,
+   "end": 60.78,
+   "cap": 11
+  },
+  {
+   "text": "Dan",
+   "start": 61.06,
+   "end": 61.32,
+   "cap": 12
+  },
+  {
+   "text": "harapan",
+   "start": 61.32,
+   "end": 61.64,
+   "cap": 12
+  },
+  {
+   "text": "itu",
+   "start": 61.64,
+   "end": 61.92,
+   "cap": 12
+  },
+  {
+   "text": "paling",
+   "start": 61.92,
+   "end": 62.14,
+   "cap": 12
+  },
+  {
+   "text": "laku",
+   "start": 62.14,
+   "end": 62.46,
+   "cap": 12
+  },
+  {
+   "text": "di",
+   "start": 62.46,
+   "end": 62.58,
+   "cap": 12
+  },
+  {
+   "text": "tempat",
+   "start": 62.58,
+   "end": 62.86,
+   "cap": 12
+  },
+  {
+   "text": "yang",
+   "start": 62.86,
+   "end": 63.06,
+   "cap": 12
+  },
+  {
+   "text": "paling",
+   "start": 63.06,
+   "end": 63.4,
+   "cap": 12
+  },
+  {
+   "text": "jarang",
+   "start": 63.4,
+   "end": 63.78,
+   "cap": 12
+  },
+  {
+   "text": "tersentuh",
+   "start": 63.78,
+   "end": 64.16,
+   "cap": 12
+  },
+  {
+   "text": "literasi",
+   "start": 64.16,
+   "end": 64.58,
+   "cap": 12
+  },
+  {
+   "text": "keuangan.",
+   "start": 64.58,
+   "end": 65,
+   "cap": 12
+  },
+  {
+   "text": "Bukan",
+   "start": 65.66,
+   "end": 65.96,
+   "cap": 13
+  },
+  {
+   "text": "karena",
+   "start": 65.96,
+   "end": 66.18,
+   "cap": 13
+  },
+  {
+   "text": "orangnya",
+   "start": 66.18,
+   "end": 66.56,
+   "cap": 13
+  },
+  {
+   "text": "bodoh,",
+   "start": 66.56,
+   "end": 66.84,
+   "cap": 13
+  },
+  {
+   "text": "tapi",
+   "start": 67.16,
+   "end": 67.38,
+   "cap": 13
+  },
+  {
+   "text": "karena",
+   "start": 67.38,
+   "end": 67.66,
+   "cap": 13
+  },
+  {
+   "text": "tidak",
+   "start": 67.66,
+   "end": 67.84,
+   "cap": 13
+  },
+  {
+   "text": "ada",
+   "start": 67.84,
+   "end": 68.04,
+   "cap": 13
+  },
+  {
+   "text": "yang",
+   "start": 68.04,
+   "end": 68.18,
+   "cap": 13
+  },
+  {
+   "text": "pernah",
+   "start": 68.18,
+   "end": 68.28,
+   "cap": 13
+  },
+  {
+   "text": "menjelaskan",
+   "start": 68.28,
+   "end": 68.9,
+   "cap": 13
+  },
+  {
+   "text": "matematika",
+   "start": 68.9,
+   "end": 69.36,
+   "cap": 13
+  },
+  {
+   "text": "tadi",
+   "start": 69.36,
+   "end": 69.66,
+   "cap": 13
+  },
+  {
+   "text": "kepada",
+   "start": 69.66,
+   "end": 69.88,
+   "cap": 13
+  },
+  {
+   "text": "mereka.",
+   "start": 69.88,
+   "end": 70.22,
+   "cap": 13
+  },
+  {
+   "text": "Selama",
+   "start": 70.72,
+   "end": 71.14,
+   "cap": 14
+  },
+  {
+   "text": "kebenaran",
+   "start": 71.14,
+   "end": 71.52,
+   "cap": 14
+  },
+  {
+   "text": "terasa",
+   "start": 71.52,
+   "end": 71.84,
+   "cap": 14
+  },
+  {
+   "text": "terlalu",
+   "start": 71.84,
+   "end": 72.16,
+   "cap": 14
+  },
+  {
+   "text": "lambat,",
+   "start": 72.16,
+   "end": 72.5,
+   "cap": 14
+  },
+  {
+   "text": "kebohongan",
+   "start": 72.78,
+   "end": 73.22,
+   "cap": 14
+  },
+  {
+   "text": "yang",
+   "start": 73.22,
+   "end": 73.36,
+   "cap": 14
+  },
+  {
+   "text": "cepat",
+   "start": 73.36,
+   "end": 73.68,
+   "cap": 14
+  },
+  {
+   "text": "akan",
+   "start": 73.68,
+   "end": 73.96,
+   "cap": 14
+  },
+  {
+   "text": "selalu",
+   "start": 73.96,
+   "end": 74.36,
+   "cap": 14
+  },
+  {
+   "text": "punya",
+   "start": 74.36,
+   "end": 74.6,
+   "cap": 14
+  },
+  {
+   "text": "pembeli.",
+   "start": 74.6,
+   "end": 74.94,
+   "cap": 14
+  },
+  {
+   "text": "Lalu,",
+   "start": 75.88,
+   "end": 76.24,
+   "cap": 15
+  },
+  {
+   "text": "apakah",
+   "start": 76.56,
+   "end": 76.84,
+   "cap": 15
+  },
+  {
+   "text": "orang",
+   "start": 76.84,
+   "end": 77.06,
+   "cap": 15
+  },
+  {
+   "text": "bermodal",
+   "start": 77.06,
+   "end": 77.48,
+   "cap": 15
+  },
+  {
+   "text": "kecil",
+   "start": 77.48,
+   "end": 77.74,
+   "cap": 15
+  },
+  {
+   "text": "tidak",
+   "start": 77.74,
+   "end": 77.94,
+   "cap": 15
+  },
+  {
+   "text": "usah",
+   "start": 77.94,
+   "end": 78.12,
+   "cap": 15
+  },
+  {
+   "text": "berinvestasi?",
+   "start": 78.12,
+   "end": 78.72,
+   "cap": 15
+  },
+  {
+   "text": "Justru",
+   "start": 79.2,
+   "end": 79.58,
+   "cap": 15
+  },
+  {
+   "text": "tetap",
+   "start": 79.58,
+   "end": 79.82,
+   "cap": 15
+  },
+  {
+   "text": "harus.",
+   "start": 79.82,
+   "end": 80.06,
+   "cap": 15
+  },
+  {
+   "text": "Tapi",
+   "start": 80.44,
+   "end": 80.66,
+   "cap": 16
+  },
+  {
+   "text": "sadari",
+   "start": 80.66,
+   "end": 81.02,
+   "cap": 16
+  },
+  {
+   "text": "peran",
+   "start": 81.02,
+   "end": 81.26,
+   "cap": 16
+  },
+  {
+   "text": "aslinya:",
+   "start": 81.26,
+   "end": 81.74,
+   "cap": 16
+  },
+  {
+   "text": "investasi",
+   "start": 82.04,
+   "end": 82.66,
+   "cap": 16
+  },
+  {
+   "text": "adalah",
+   "start": 82.66,
+   "end": 82.84,
+   "cap": 16
+  },
+  {
+   "text": "penjaga",
+   "start": 82.84,
+   "end": 83.3,
+   "cap": 16
+  },
+  {
+   "text": "dan",
+   "start": 83.3,
+   "end": 83.6,
+   "cap": 16
+  },
+  {
+   "text": "penumbuh,",
+   "start": 83.6,
+   "end": 84.08,
+   "cap": 16
+  },
+  {
+   "text": "bukan",
+   "start": 84.24,
+   "end": 84.52,
+   "cap": 16
+  },
+  {
+   "text": "lotere.",
+   "start": 84.52,
+   "end": 84.88,
+   "cap": 16
+  },
+  {
+   "text": "Mesin",
+   "start": 85.44,
+   "end": 85.78,
+   "cap": 17
+  },
+  {
+   "text": "pengubah",
+   "start": 85.78,
+   "end": 86.12,
+   "cap": 17
+  },
+  {
+   "text": "nasib",
+   "start": 86.12,
+   "end": 86.38,
+   "cap": 17
+  },
+  {
+   "text": "yang",
+   "start": 86.38,
+   "end": 86.52,
+   "cap": 17
+  },
+  {
+   "text": "sebenarnya",
+   "start": 86.52,
+   "end": 87,
+   "cap": 17
+  },
+  {
+   "text": "adalah",
+   "start": 87,
+   "end": 87.22,
+   "cap": 17
+  },
+  {
+   "text": "penghasilan",
+   "start": 87.22,
+   "end": 87.7,
+   "cap": 17
+  },
+  {
+   "text": "yang",
+   "start": 87.7,
+   "end": 87.9,
+   "cap": 17
+  },
+  {
+   "text": "naik,",
+   "start": 87.9,
+   "end": 88.22,
+   "cap": 17
+  },
+  {
+   "text": "setoran",
+   "start": 88.54,
+   "end": 88.86,
+   "cap": 17
+  },
+  {
+   "text": "yang",
+   "start": 88.86,
+   "end": 88.96,
+   "cap": 17
+  },
+  {
+   "text": "konsisten,",
+   "start": 88.96,
+   "end": 89.36,
+   "cap": 17
+  },
+  {
+   "text": "dan",
+   "start": 89.8,
+   "end": 89.94,
+   "cap": 17
+  },
+  {
+   "text": "waktu",
+   "start": 89.94,
+   "end": 90.26,
+   "cap": 17
+  },
+  {
+   "text": "yang",
+   "start": 90.26,
+   "end": 90.48,
+   "cap": 17
+  },
+  {
+   "text": "panjang.",
+   "start": 90.48,
+   "end": 90.82,
+   "cap": 17
+  },
+  {
+   "text": "Siapa",
+   "start": 91.82,
+   "end": 92.3,
+   "cap": 18
+  },
+  {
+   "text": "pun",
+   "start": 92.3,
+   "end": 92.35,
+   "cap": 18
+  },
+  {
+   "text": "yang",
+   "start": 92.3,
+   "end": 92.42,
+   "cap": 18
+  },
+  {
+   "text": "menjanjikanmu",
+   "start": 92.42,
+   "end": 92.84,
+   "cap": 18
+  },
+  {
+   "text": "kaya",
+   "start": 92.84,
+   "end": 93.08,
+   "cap": 18
+  },
+  {
+   "text": "mendadak",
+   "start": 93.26,
+   "end": 93.56,
+   "cap": 18
+  },
+  {
+   "text": "dari",
+   "start": 93.56,
+   "end": 93.72,
+   "cap": 18
+  },
+  {
+   "text": "modal",
+   "start": 93.72,
+   "end": 93.9,
+   "cap": 18
+  },
+  {
+   "text": "kecil,",
+   "start": 93.9,
+   "end": 94.22,
+   "cap": 18
+  },
+  {
+   "text": "sedang",
+   "start": 94.22,
+   "end": 94.5,
+   "cap": 18
+  },
+  {
+   "text": "menjual",
+   "start": 94.5,
+   "end": 94.78,
+   "cap": 18
+  },
+  {
+   "text": "sesuatu,",
+   "start": 94.78,
+   "end": 95.22,
+   "cap": 18
+  },
+  {
+   "text": "dan",
+   "start": 95.5,
+   "end": 95.64,
+   "cap": 18
+  },
+  {
+   "text": "sesuatu",
+   "start": 95.64,
+   "end": 96.02,
+   "cap": 18
+  },
+  {
+   "text": "itu",
+   "start": 96.02,
+   "end": 96.24,
+   "cap": 18
+  },
+  {
+   "text": "biasanya",
+   "start": 96.24,
+   "end": 96.64,
+   "cap": 18
+  },
+  {
+   "text": "adalah",
+   "start": 96.64,
+   "end": 96.84,
+   "cap": 18
+  },
+  {
+   "text": "dirimu.",
+   "start": 96.84,
+   "end": 97.28,
+   "cap": 18
+  },
+  {
+   "text": "Simpan",
+   "start": 98.18,
+   "end": 98.48,
+   "cap": 19
+  },
+  {
+   "text": "kalimat",
+   "start": 98.48,
+   "end": 98.76,
+   "cap": 19
+  },
+  {
+   "text": "ini",
+   "start": 98.76,
+   "end": 99.02,
+   "cap": 19
+  },
+  {
+   "text": "sebelum",
+   "start": 99.02,
+   "end": 99.32,
+   "cap": 19
+  },
+  {
+   "text": "menyentuh",
+   "start": 99.32,
+   "end": 99.62,
+   "cap": 19
+  },
+  {
+   "text": "aplikasi",
+   "start": 99.62,
+   "end": 100.06,
+   "cap": 19
+  },
+  {
+   "text": "apa",
+   "start": 100.06,
+   "end": 100.46,
+   "cap": 19
+  },
+  {
+   "text": "pun",
+   "start": 100.46,
+   "end": 100.51,
+   "cap": 19
+  },
+  {
+   "text": "yang",
+   "start": 100.46,
+   "end": 100.58,
+   "cap": 19
+  },
+  {
+   "text": "menjanjikan",
+   "start": 100.58,
+   "end": 101.1,
+   "cap": 19
+  },
+  {
+   "text": "cuan",
+   "start": 101.1,
+   "end": 101.34,
+   "cap": 19
+  },
+  {
+   "text": "instan,",
+   "start": 101.34,
+   "end": 101.8,
+   "cap": 19
+  },
+  {
+   "text": "dan",
+   "start": 102.12,
+   "end": 102.18,
+   "cap": 19
+  },
+  {
+   "text": "ikuti",
+   "start": 102.18,
+   "end": 102.5,
+   "cap": 19
+  },
+  {
+   "text": "Wealthnest",
+   "start": 102.5,
+   "end": 102.92,
+   "cap": 19
+  },
+  {
+   "text": "IDN",
+   "start": 102.92,
+   "end": 103.4,
+   "cap": 19
+  },
+  {
+   "text": "untuk",
+   "start": 103.4,
+   "end": 103.76,
+   "cap": 19
+  },
+  {
+   "text": "psikologi",
+   "start": 103.76,
+   "end": 104.3,
+   "cap": 19
+  },
+  {
+   "text": "uang",
+   "start": 104.3,
+   "end": 104.46,
+   "cap": 19
+  },
+  {
+   "text": "yang",
+   "start": 104.46,
+   "end": 104.6,
+   "cap": 19
+  },
+  {
+   "text": "jujur,",
+   "start": 104.6,
+   "end": 105.02,
+   "cap": 19
+  },
+  {
+   "text": "tanpa",
+   "start": 105.26,
+   "end": 105.58,
+   "cap": 19
+  },
+  {
+   "text": "janji",
+   "start": 105.58,
+   "end": 105.84,
+   "cap": 19
+  },
+  {
+   "text": "manis.",
+   "start": 105.84,
+   "end": 106.18,
+   "cap": 19
+  }
+ ]
+}

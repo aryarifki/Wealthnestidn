@@ -1,192 +1,229 @@
 # Wealthnest Tools
 
-Perkakas produksi kanal **Wealthnest IDN** (edukasi investasi & finansial,
-@Wealthnestidn): dari naskah sampai video Shorts siap unggah.
-Repo publik: https://github.com/aryarifki/Wealthnestidn (lisensi Apache-2.0,
-lihat `LICENSE`).
+Wealthnest Tools is the production system behind **Wealthnest IDN**, a short form education channel about money psychology, published as @Wealthnestidn on Instagram, TikTok, YouTube, and Facebook. The repository carries a video from its first script draft to a finished vertical file that is ready to upload: scripts and storyboards, voice production, a reusable Remotion component kit, chunked rendering, and the quality gates that every published video has passed.
 
-## Mulai Cepat (untuk pengguna lain)
+Public repository: https://github.com/aryarifki/Wealthnestidn. The code is licensed under Apache 2.0; see `LICENSE`.
 
-Siapa pun boleh clone repo ini dan memakai pipeline-nya.
+## What this repository is
 
-### Prasyarat
+The channel publishes one kind of video: a vertical education short of about one hundred seconds that explains one money psychology idea with verified numbers. Production is written as code. Narration is synthesized, timing comes from speech recognition on the final audio, and every visual element is a React component in a Remotion composition, so a finished video can be rebuilt exactly from the files in this repository.
 
-- **Node.js 18+** — untuk Remotion & HyperFrames
-- **Python 3.10+**
-- **FFmpeg** terpasang di sistem
-- **cmake + compiler C++** — untuk build whisper.cpp
-- **Chrome/Chromium** — dipakai Remotion & HyperFrames saat render
-- **API key Gemini** — gratis dari Google AI Studio
-  (https://aistudio.google.com/apikey)
+The binding production rules live in two internal rulebooks written in Indonesian: `BRAND.md` at the repository root and `video/KIT.md` for the component kit. This README is the public English overview. It describes the system as it operates today and never overrides the rulebooks.
 
-### Langkah
+## The two formats
 
-```bash
-git clone https://github.com/aryarifki/Wealthnestidn.git
-cd Wealthnestidn
-tools/setup.sh            # cek FFmpeg, build whisper.cpp, unduh model + yt-dlp
-cd video && npm install && cd ..
-export GEMINI_API_KEY="isi-key-kamu"   # kunci dibaca dari env ini
-```
+Every video is produced in one of two locked formats. The format is chosen before production starts, with a written recommendation that weighs topic fit, data strength, variety against the previous video, and production cost. The channel owner makes the final call.
 
-Render suara pertama (contoh memakai naskah bawaan repo):
+### Format 1, Mascot
 
-```bash
-python3 voice/gemini_tts.py content/naskah-video-01-panic-selling-2026-12-04.md \
-    --voice Charon --out output/narasi-gemini.wav
-```
+Format 1 tells its story with motion graphics over calm abstract backgrounds. The backgrounds come from a library of twenty original images generated procedurally from the official palette, ten in light mode and ten in dark mode, and they stay almost still while the foreground carries the story. Motion graphics deliver about 90 to 95 percent of the visual information: kinetic text, cards, diagrams, counters, charts, stamps, and icons animated on each narration beat.
 
-Lalu lanjutkan ke QC → caption → rakit video sesuai bagian
-"Cara pakai per tool" di bawah.
+The channel mascot, a professor owl drawn as flat 2D vector art, appears small and selectively, only on beats that need a presenter, an explainer, or a reaction. Illustrated panels from external generators are no longer the default stage. An animated clip serves only as small support, and only when the subject has natural motion while the camera stays steady.
 
-Catatan untuk pengguna lain:
+Format 1 carries the channel signature segment, Jejak Tape, and it uses the chunk caption system described below.
 
-- Kunci API dibaca dari environment variable `GEMINI_API_KEY`. Jalur
-  ekstraksi dari `~/telegram_bot.py` yang disebut di beberapa tempat adalah
-  kekhususan mesin pemilik repo — abaikan; cukup pakai env. `.env.example`
-  mencatat variabel yang dibutuhkan.
-- Jalur suara Luna (`voice/luna/`) berjalan di Kaggle GPU dan butuh akun
-  Kaggle gratis (https://www.kaggle.com) dengan `kaggle.json` milik sendiri.
+### Jejak Tape
 
-## Peta pipeline
+Jejak Tape is a detective style segment that reads broker flow data from the channel's own market database, SMtracker, for the stock under discussion and presents it as an evidence board in dark mode, with the mascot in its detective pose. Every signal chip, broker figure, and verdict comes from a database query made on the production day, and the data date is cited on screen. The honesty rules are strict: the tape is reported as it is, mixed signals are reported as mixed, the absence of a single mastermind is a legitimate finding, and the segment never issues a buy or sell signal and never predicts a price direction. The verdict always connects back to the psychology lesson of the video.
 
-```
-content/  naskah + bank topik
-   │
-   ▼
-SUARA — pilih salah satu:
-   ├─ voice/gemini_tts.py   Gemini TTS (preset, via API) → WAV
-   └─ voice/luna/           suara asli Adryan, Chatterbox Luna di Kaggle GPU → segmen WAV
-   │
-   ▼
-voice/qc.py  QC wajib: tail scan energi + ASR faster-whisper
-             (artefak ekor dipotong di titik hening, narasi dirakit ulang)
-   │
-   ▼
-tools/caption_timestamps.py  whisper.cpp → JSON timestamp per kata/kalimat
-   │
-   ▼
-video/  Remotion merakit Shorts 1080×1920 → MP4
-        (+ klip efek HyperFrames sebagai lapisan latar, prop fxClip)
-   │
-   ▼
-unggah YouTube (manual; penanda konten AI wajib — suara sintetis)
-```
+### Format 2, Kinetic
 
-## Stack video resmi
+Format 2 is a kinetic typography documentary style. Typography itself is the stage: there is no mascot, no illustrated stage panel, and no caption track of any kind. The narration text appears in full as kinetic typography in the middle band of the frame, built cumulatively word by word on the recognition timings of the final audio, so no second text layer ever duplicates the narration. The freed lower band is filled by expanding the diagrams and illustrations of the scene.
 
-| Tool | Peran |
+Large words use Anton and small connective words use Playfair Display Italic. Public domain black and white photographs with a small credit inside the frame may support a scene. Every motion in Format 2 carries a sound cue, finished text blocks stay readable until their sentence ends, and typography that has appeared persists inside a scene until the deliberate scene transition.
+
+## Brand system
+
+### The Terminal palette
+
+The official palette is the Terminal palette, taken from the channel companion site terminal.avenia.my.id, a warm Material 3 scheme with a light mode and a dark mode. It replaced every earlier palette for both formats. Every text and background pair below is measured to pass WCAG AA contrast, and no colour value is adjusted locally.
+
+Light mode:
+
+| Role | Value |
 |---|---|
-| **Remotion** (`video/`) | Editor utama — edit ditulis sebagai kode React |
-| **HyperFrames** (`video/hyperframes/`) | Lapisan efek — 3D, liquid glass, transisi shader; dirender jadi klip MP4 lalu ditempel Remotion |
-| **FFmpeg** (sistem) | Proses — potong, gabung, olah audio (dipakai juga whisper wrapper untuk resample 16 kHz) |
-| **whisper.cpp** (`tools/`) | Timestamp per kata untuk caption Remotion |
-| **yt-dlp** (`tools/bin/`) | Unduh video referensi/riset |
+| Background | `#F9EDE1` |
+| Pattern and card layers | `#F3E7DB`, `#EDDFD3`, `#E7D8CB`, `#E2D1C4` |
+| Brightest card | `#FFFFFF` |
+| Main text | `#1E1A17` |
+| Secondary text | `#4E453F` |
+| Accent, with white text on fills | `#8C5000` |
+| Accent container, with its text | `#FFDCC2`, text `#2D1600` |
+| Positive | `#166534` |
+| Negative | `#991B1B` |
+| Borders, lines only | `#84746A`, `#D7C2B4` |
 
-## Cara pakai per tool
+Dark mode:
 
-### Suara — Gemini TTS
+| Role | Value |
+|---|---|
+| Background | `#141210` |
+| Pattern and card layers | `#1C1916`, `#211D1A`, `#2B2622`, `#36302A` |
+| Deepest tone | `#0B0A08` |
+| Main text | `#EBE0D9` |
+| Secondary text | `#D7C2B4` |
+| Accent, with dark text on fills | `#FFB879`, text `#4B2800` |
+| Accent container, with its text | `#6B3B00`, text `#FFDCC2` |
+| Positive | `#10B981` |
+| Negative | `#F43F5E` |
+| Borders, lines only | `#9F8D83`, `#52443C` |
 
-```bash
-python3 voice/gemini_tts.py content/naskah-video-01-panic-selling-2026-12-04.md \
-    --voice Charon --out output/narasi-gemini.wav
-```
+### Layout and safe zone
 
-Opsi: `--voice` (default Charon), `--style` (prompt gaya), `--model`
-(default gemini-3.8-flash-tts), `--lang`, `--out`. API key dibaca dari env
-`GEMINI_API_KEY` atau diekstrak programatis dari `~/telegram_bot.py`;
-nilainya tidak pernah dicetak atau ditulis ke berkas.
+Branding sits at the top center for every format: the logo mark, black on light scenes and white on dark scenes, with a strip of Instagram, TikTok, and YouTube icons and the handle @wealthnestidn directly under it at 0.4 opacity. The main content block lives in the middle band of the frame, its top edge between about 26 and 32 percent of frame height and its center between about 42 and 48 percent. An accent progress bar runs along the bottom edge. Chapter numbers are banned in every format.
 
-### Suara — Luna (suara asli Adryan)
+Platform interface elements overlay the edges of a vertical video, so all essential typography and elements keep inside a strict safe zone on the 1080 by 1920 canvas: the content box runs from x 90 to x 990, nothing essential sits below y 1530, and the lower right action rail stays free of essential text. Decorative backgrounds may fill the whole frame; text may not leave the box.
 
-Lihat `voice/luna/README.md`: edit sel naskah di notebook, push ke Kaggle
-dengan `~/workspace/kaggle-venv/bin/kaggle`, pantau status, unduh hasil.
-Parameter terkunci Gaya B (exaggeration 0,8 · cfg_weight 0,35).
+### Logo, fonts, and sound
 
-### QC suara (wajib sebelum video)
+The master logo is a gold letter W drawn with compass and ruler geometry and an infinity mark at its center, used for avatars and profiles. Inside videos the logo appears only in black and white, from `logo-mark-black.png` and `logo-mark-white.png` in `video/public/`; the light or dark scene decides which one renders.
 
-```bash
-~/workspace/asr-venv/bin/python voice/qc.py <dir_segmEN> <manifest.json|naskah.md>
-```
+Format 1 text uses Baloo for banners, titles, large numbers, and captions, with Plus Jakarta Sans for body text and labels. Format 2 uses Anton and Playfair Display Italic as described above.
 
-Menandai artefak ekor (ucapan ekstra setelah kata terakhir naskah) dan
-burst energi setelah hening. Kode keluar 1 bila ada segmen FAIL.
+Both formats share one music bed, `musik-latar.wav`, looped at low volume under the narration, and one official sound effects library in `video/public/sfx/`, synthesized programmatically by `tools/build_sfx.py` and free of licensing restrictions. Motion without a sound cue is treated as a production defect.
 
-### Caption (whisper.cpp)
+### Captions, Format 1 only
 
-```bash
-tools/setup.sh   # sekali saja: cek FFmpeg, build whisper.cpp, unduh model + yt-dlp
-python3 tools/caption_timestamps.py narasi-bersih.wav --out captions.json
-```
+Chunk captions belong to Format 1 only. A caption shows a chunk of two to three consecutive words from the script, with every word of the chunk visible at once. The word being spoken sits on a solid accent pill that hugs only that word, following the accent pair of the mode on screen, while the other words render solid white with a thin dark halo. Chunks change by hard cut. Caption text always comes from the script; speech recognition supplies the timing and never the words. The standard closing scene follows the captions: a follow and share invitation whose spoken line is rendered inside the main narration take, never as a separate clip, so its voice and tempo match the rest of the video.
 
-### Video (Remotion + HyperFrames)
+## The component kit
 
-Lihat `video/README.md` dan `video/hyperframes/README.md`.
+`video/src/kit/` holds the reusable Remotion components that assemble a video, imported from a single entry point. `video/KIT.md` is its full manual. The inventory:
 
-### Unduh referensi (yt-dlp)
+- `theme.ts` — the official Terminal palette for both modes, the background library mapping, and Indonesian number formatting.
+- `timing.ts` — the scene boundary pause model and its acoustic gap validator.
+- `primitives.tsx` — entry animation wrappers with rotated variants, the selective mascot slot, per beat sound cues, mode aware cards, data citations, accent banners, and tilted stamps.
+- `branding.tsx` — the top center branding block and the accent progress bar.
+- `captions.tsx` — the chunk caption system, Format 1 only.
+- `shell.tsx` — full screen abstract scene backgrounds and the cover wipe transitions between scenes.
+- `dataviz.tsx` — animated counters that land exactly on verified values, a line chart, a bar chart, a counter stack card, and a flat range band for quiet periods.
+- `comparison.tsx` — verdict comparison cards in two layouts, side by side and stacked, which productions rotate between videos.
+- `jejaktape.tsx` — the Jejak Tape evidence board, evidence cards, and verdict block, always in dark mode.
+- `checklist.tsx` — the cumulative lesson checklist whose items persist until the scene ends.
+- `cta.tsx` — the standard closing scene, with follow and share buttons pressed on the exact spoken words.
+- `ilustrasi.tsx` — the IlustrasiProgram family described below.
 
-```bash
-tools/bin/yt-dlp --version
-tools/bin/yt-dlp <url-video>   # untuk riset/referensi internal
-```
+### IlustrasiProgram
 
-## Sengaja TIDAK masuk repo
+IlustrasiProgram is a family of layered vector illustrations that draw and build themselves progressively, beat by beat, following the narration. It exists so that a video can be understood with the sound off. Its members are `BatangBandingModal`, a unified capital comparison diagram; `KurvaMajemuk`, a compounding curve that draws itself at a speed set by the narration timing; `PonselRetak`, a cracked screen phone whose fake profit application lights up and later dims for the empathy beat; `NotifikasiCuan`, cumulative fake instant profit notification cards; and `TigaPilar`, three pillars that build one by one and close with a beam that may stay purely decorative when its phrase already appears in the headline.
 
-- **API key Gemini** dan kredensial apa pun (`.env`, nilai key di berkas).
-- **`kaggle.json`** (kredensial Kaggle).
-- **Audio referensi suara Adryan** (`ref*.wav`, dataset `wealthnest-voice-ref`
-  tetap privat di Kaggle).
-- **Berkas WAV hasil render** dan folder `output/` (artefak produksi,
-  selalu bisa dibuat ulang dari naskah).
-- **Biner & sumber eksternal**: `tools/whisper.cpp/`, `tools/bin/`
-  (dibangun/diunduh ulang oleh `tools/setup.sh`), `video/node_modules/`.
+### The unified diagram rule
 
-Semua pengecualian ini ditegakkan oleh `.gitignore`.
+A comparison between magnitudes of different orders, such as small capital against large capital, is always drawn as one single diagram. Bar heights use a compressed visual scale so both sides stay clearly visible with a slight to moderate height difference. There is never a second diagram, an inset, or a magnifier added to rescue an invisible bar. Honesty lives in the figures: the exact values are labeled prominently on both sides, and the on screen note states plainly that the figures are exact while the bar heights are compressed. A counter that is still counting toward its final value, passing through zero and intermediate values on the way, is normal locked behaviour and is never treated as a defect.
 
-## Perawatan & update
+### The variety guard
 
-- **Dependabot** (`.github/dependabot.yml`) membuka PR mingguan untuk
-  dependensi npm di `video/`; paket Remotion (`remotion`, `@remotion/*`)
-  dikelompokkan dalam satu grup. Update hanya masuk lewat PR yang ditinjau —
-  tidak ada auto-merge.
-- **`tools/check-updates.sh`** melaporkan versi terpasang vs versi terbaru
-  untuk npm, yt-dlp, whisper.cpp, dan FFmpeg. Skrip ini hanya melaporkan,
-  tidak menerapkan update apa pun.
-- Perkakas lokal (yt-dlp, whisper.cpp) dibangun/diunduh ulang oleh
-  `tools/setup.sh`; FFmpeg mengikuti update sistem operasi.
+The kit never freezes the scenes of one video into a template. Only the brand frame is constant: branding, captions where the format uses them, palette, safe zone, boundary pauses, and the progress bar. Everything inside the frame must vary between videos: backgrounds, chart variants, comparison layouts, mascot poses, entry directions, and scene order that follows the shape of each story. The storyboard step runs a written variety checklist, and when a story needs a pattern that does not exist yet, a new variant is added to the component instead of forcing an old one.
 
-## Branding & Konten
+## Production pipeline
 
-Logo di `video/public/` dan seluruh isi folder `content/` (naskah, bank
-topik, bank formula hook) adalah milik kanal **Wealthnest IDN**. Keduanya ada
-di repo sebagai contoh nyata pipeline yang berjalan, bukan sebagai aset
-untuk dipakai ulang: pengguna lain **wajib menggantinya** dengan logo,
-naskah, dan konten milik sendiri.
+1. **Topic and format.** The topic is picked from the money psychology topic bank or from verified market data, and the format decision follows the rule above.
+2. **Script and audit gate.** The script is written sentence by sentence, one sentence per visual beat, and passes a retention audit: the first sentence states the claim itself with no meta introduction, every beat earns the next, one single takeaway governs the whole script, and an empathy beat precedes the harshest line whenever the topic touches victims of scams. Every figure is verified arithmetically, and market data is queried on the production day. The channel owner audits the script before any production step begins.
+3. **Storyboard.** Every sentence receives its visual plan in a storyboard document stored under `content/`, including archetype and variant choices, the data to show, and sound cues per beat.
+4. **Voice.** Narration is rendered with Gemini text to speech using the Orus expressive preset on the `gemini-2.5-flash-preview-tts` model and the locked documentary style prompt, chosen for varied intonation: questions lift, statements land at varied depths, and each sentence stresses its key word or number. The opening of every render is checked by speech recognition, because the style prompt text must never be spoken aloud, and all numbers in the script are spelled out as words. An approved narration take is final and is never replaced wholesale; a defective segment alone is replaced with a take selected by measured timbre distance.
+5. **Pause build.** Silence of 0.5 seconds is padded into the narration track at every scene boundary, and an opinion piece may add one dramatic pause of 0.7 to 1.0 seconds after its climax line before the closing call to action. All later timings shift with the padded track; audio is never time stretched to create a pause.
+6. **Timing props.** Word and sentence timings are derived from speech recognition on the final paused track. Recognition supplies timing only; displayed text always comes from the script.
+7. **Assembly.** The composition is assembled from the kit: brand frame, one scene per sentence range, cover wipe transitions at scene boundaries, data layers drawn programmatically from real values, and a sound cue on every motion.
+8. **Quality control and render.** Stills first quality control, then the chunked render described below, then a full decode verification of the finished file.
 
-## Struktur
+### Chunked rendering and the chunk lifecycle
+
+Long renders run in chunks of 400 frames through the scripts beside the compositions, for example `render-chunks.sh` and the per video variants such as `render-chunks-opini-v3.sh`. Each finished chunk is verified by frame count and skipped on a rerun, the chunks are concatenated with FFmpeg, and an interrupted render loses at most the chunk in progress.
+
+When a video is published, its chunk folder is registered in `video/chunk-manifest.tsv` with the publication date. `cleanup-chunks.sh` deletes the chunk folders of published videos fourteen days after publication; a folder whose entry carries the never delete marker is kept permanently, and chunks of unpublished videos are never deleted. What is kept forever is the final video, the composition, the script, the props, and the voice files, so any video can be rebuilt with one full render.
+
+## Quality gates
+
+### Mute comprehension
+
+Every video must be fully understandable without sound. Core claims appear as large typography, numbers appear as counters and figures, and metaphors are drawn by the illustration layer, so a viewer who mutes the video loses nothing essential. Quality control includes a silent pass: the stills at every sentence boundary are reviewed as a sequence of silent images, the whole argument must read without audio, and any scene whose meaning depends on hearing the narration is redesigned before the final render.
+
+### The five anti defect gates
+
+These gates were locked after a screenshot audit of video number 7 caught defects that settled frame checks had passed. A failure on any single gate sends the video back for repair and a new quality control round.
+
+1. **Text exclusion zones are a build constraint, not a final check.** Every text block owns a bounding box that no illustration element, card, phone, beam, or motif may enter on any frame, including entry and exit animations and sentence transitions; the zone is computed from the full motion range of each element. Text of the next sentence never appears before the current block has fully exited.
+2. **Quality control stills are taken at vulnerable frames, not only at settled frames:** the midpoint of every sentence transition, the midpoint of every counter animation while its number phrase is being spoken, and the densest frame of every illustration scene. A defect that appears only briefly in mid animation is still a defect.
+3. **No phrase appears twice inside one frame** across headline, illustration labels, stamps, and beams. When one phrase must serve two roles, one of them renders without text, as a purely decorative element.
+4. **Comparison diagrams follow the unified diagram rule** above, with exact and prominent figures on both sides.
+5. **Frame fill is checked per narration beat, not per scene.** No beat may carry a large dead area; compositions grow or gain narration faithful supporting elements until content reaches about 80 percent of frame height inside the safe zone.
+
+### Standing visual rules
+
+Finished text blocks obey the read hold rule: they stay fully readable until their narration sentence ends, plus a short settle beat, and never exit mid sentence. Inside a scene the build is cumulative: typography that has appeared persists while later typography arrives, elements leave only at deliberate scene transitions, and no visual element may overlap text. Counters start together with the spoken number phrase, with anticipation of at most 0.3 seconds, land exactly on the narrated value at the end of the phrase, and run under the coin tick sound that closes with a ding on the final value. In dark scenes the render order is fixed as background, then illustration, then text, and illustrations behind text are dimmed or given a backing plate so the text always wins.
+
+## Repository layout
 
 ```
 wealthnest-tools/
-├─ README.md
-├─ .gitignore
-├─ .env.example   contoh variabel lingkungan (GEMINI_API_KEY)
-├─ .github/
-│  └─ dependabot.yml   PR update npm mingguan (grup Remotion)
-├─ content/     naskah video #1 (panic selling), bank 20 topik psikologi uang, bank formula hook
+├─ README.md          this public overview
+├─ BRAND.md           internal brand and production rulebook (Indonesian)
+├─ LICENSE            Apache 2.0
+├─ content/           scripts, storyboards, topic bank, hook formula bank, style studies
 ├─ voice/
-│  ├─ gemini_tts.py
-│  ├─ qc.py
-│  └─ luna/     notebook produksi + kernel-metadata.json + README alur Kaggle
+│  ├─ gemini_tts.py   Gemini narration renderer
+│  ├─ qc.py           voice quality control: tail energy scan plus recognition check
+│  └─ luna/           the channel owner recorded voice path on Kaggle GPU (archive era)
 ├─ tools/
-│  ├─ setup.sh               cek/siapkan FFmpeg, whisper.cpp, yt-dlp
-│  ├─ check-updates.sh       laporan versi terpasang vs terbaru (semua komponen)
-│  ├─ caption_timestamps.py  pembungkus whisper.cpp → JSON caption
-│  ├─ bin/yt-dlp             (tidak di-commit; unduh ulang via setup.sh)
-│  └─ whisper.cpp/           (tidak di-commit; clone+build via setup.sh)
+│  ├─ setup.sh               prepares FFmpeg checks, whisper.cpp, and yt-dlp
+│  ├─ check-updates.sh       reports installed against latest versions, applies nothing
+│  ├─ caption_timestamps.py  whisper.cpp wrapper that emits word and sentence timings
+│  ├─ build_sfx.py           synthesizes the official sound effects library
+│  └─ build-bg-abstrak.py    generates the twenty original abstract backgrounds
 └─ video/
-   ├─ package.json, remotion.config.ts, tsconfig.json
-   ├─ src/        Root.tsx (komposisi), Short.tsx, index.ts
-   ├─ public/     logo.webp (+ narration.wav & captions.json saat produksi)
-   ├─ hyperframes/  README integrasi + contoh komposisi efek hook-intro/
-   └─ README.md
+   ├─ package.json, tsconfig.json, remotion.config.ts
+   ├─ KIT.md               component kit manual (Indonesian)
+   ├─ chunk-manifest.tsv   chunk folders with publication dates
+   ├─ cleanup-chunks.sh    deletes published chunk folders after fourteen days
+   ├─ render-chunks*.sh    chunked render scripts, generic and per video
+   ├─ src/                 Root.tsx, all compositions, props files, and the kit/ components
+   └─ public/              logos, mascot poses, background library, sound effects library
 ```
+
+## Commands
+
+Video work, from the `video/` directory:
+
+```bash
+npm install            # once: Remotion and tooling
+npm run studio         # interactive preview in the browser
+npm run typecheck      # TypeScript check across all compositions
+npm run render         # renders the Short composition to video/out/short.mp4
+```
+
+Any registered composition can be rendered directly:
+
+```bash
+npx remotion render src/index.ts VideoOpini out/video-07.mp4 --props src/propsOpini.json
+```
+
+Chunked render and lifecycle, also from `video/`:
+
+```bash
+bash render-chunks-opini-v3.sh   # chunked render of one production, resumable
+bash cleanup-chunks.sh           # deletes published chunk folders past their fourteen days
+```
+
+Voice and timings, from the repository root, after one run of `tools/setup.sh`:
+
+```bash
+export GEMINI_API_KEY="your key"
+python3 voice/gemini_tts.py content/<script>.md --voice Orus --out output/<name>.wav
+python3 voice/qc.py <segments directory> <manifest or script>
+python3 tools/caption_timestamps.py <narration>.wav --out captions.json
+```
+
+## Deliberately not in this repository
+
+- API keys and credentials of any kind: `.env` files and `kaggle.json` are excluded by `.gitignore`, and key values are never printed or written into files.
+- The channel owner voice reference audio (`ref*.wav`) and rendered narration WAV files, together with every `output/` folder. Production audio is always regenerated from its script. The single exception is the official sound effects library in `video/public/sfx/`, a brand asset that is tracked on purpose.
+- External tool sources that `tools/setup.sh` rebuilds or downloads again: `tools/whisper.cpp/` and `tools/bin/`.
+- `video/node_modules/` and `video/out/`, plus the working narration and caption files that production drops into `video/public/`.
+
+## Maintenance
+
+Dependabot opens weekly pull requests for the npm dependencies in `video/`, with the Remotion packages grouped into a single group, and updates land only through reviewed pull requests. `tools/check-updates.sh` reports installed against latest versions for npm, yt-dlp, whisper.cpp, and FFmpeg; it reports only and applies nothing.
+
+## Ownership and license
+
+The logos in `video/public/` and the editorial content in `content/` belong to the Wealthnest IDN channel. They are present as the working material of a live pipeline, not as assets for reuse: anyone who clones this repository must replace them with their own logos, scripts, and content. The code is available under the Apache 2.0 license in `LICENSE`.

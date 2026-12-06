@@ -1,0 +1,3457 @@
+{
+ "sentences": [
+  {
+   "text": "Saham ini membagikan saham bonus, lalu harganya jatuh sembilan sesi beruntun tanpa satu hari pun hijau.",
+   "start": 0.0,
+   "end": 7.94,
+   "words": [
+    {
+     "text": "Saham",
+     "start": 0.0,
+     "end": 0.68
+    },
+    {
+     "text": "ini",
+     "start": 0.68,
+     "end": 1.04
+    },
+    {
+     "text": "membagikan",
+     "start": 1.04,
+     "end": 1.9
+    },
+    {
+     "text": "saham",
+     "start": 1.9,
+     "end": 2.46
+    },
+    {
+     "text": "bonus,",
+     "start": 2.46,
+     "end": 2.68
+    },
+    {
+     "text": "lalu",
+     "start": 3.26,
+     "end": 3.62
+    },
+    {
+     "text": "harganya",
+     "start": 3.62,
+     "end": 4.38
+    },
+    {
+     "text": "jatuh",
+     "start": 4.38,
+     "end": 5.02
+    },
+    {
+     "text": "sembilan",
+     "start": 5.02,
+     "end": 5.36
+    },
+    {
+     "text": "sesi",
+     "start": 5.36,
+     "end": 5.68
+    },
+    {
+     "text": "beruntun",
+     "start": 5.68,
+     "end": 6.12
+    },
+    {
+     "text": "tanpa",
+     "start": 6.12,
+     "end": 6.88
+    },
+    {
+     "text": "satu",
+     "start": 6.88,
+     "end": 7.18
+    },
+    {
+     "text": "hari",
+     "start": 7.18,
+     "end": 7.38
+    },
+    {
+     "text": "pun",
+     "start": 7.38,
+     "end": 7.58
+    },
+    {
+     "text": "hijau.",
+     "start": 7.58,
+     "end": 7.94
+    }
+   ]
+  },
+  {
+   "text": "Namanya PPGL, dan ceritanya adalah pelajaran mahal tentang uang gratisan.",
+   "start": 8.46,
+   "end": 14.42,
+   "words": [
+    {
+     "text": "Namanya",
+     "start": 8.46,
+     "end": 9.04
+    },
+    {
+     "text": "PPGL,",
+     "start": 9.04,
+     "end": 10.06
+    },
+    {
+     "text": "dan",
+     "start": 10.6,
+     "end": 10.82
+    },
+    {
+     "text": "ceritanya",
+     "start": 10.82,
+     "end": 11.64
+    },
+    {
+     "text": "adalah",
+     "start": 11.64,
+     "end": 12.22
+    },
+    {
+     "text": "pelajaran",
+     "start": 12.22,
+     "end": 12.76
+    },
+    {
+     "text": "mahal",
+     "start": 12.76,
+     "end": 13.12
+    },
+    {
+     "text": "tentang",
+     "start": 13.12,
+     "end": 13.52
+    },
+    {
+     "text": "uang",
+     "start": 13.52,
+     "end": 13.96
+    },
+    {
+     "text": "gratisan.",
+     "start": 13.96,
+     "end": 14.42
+    }
+   ]
+  },
+  {
+   "text": "Sampai dua puluh empat November, saham ini bahkan tidak bergerak: dua ratus delapan puluh rupiah, volume nol, berhari-hari.",
+   "start": 15.04,
+   "end": 22.26,
+   "words": [
+    {
+     "text": "Sampai",
+     "start": 15.04,
+     "end": 15.52
+    },
+    {
+     "text": "dua",
+     "start": 15.52,
+     "end": 15.88
+    },
+    {
+     "text": "puluh",
+     "start": 15.88,
+     "end": 15.88
+    },
+    {
+     "text": "empat",
+     "start": 15.88,
+     "end": 15.88
+    },
+    {
+     "text": "November,",
+     "start": 15.88,
+     "end": 16.42
+    },
+    {
+     "text": "saham",
+     "start": 16.94,
+     "end": 17.12
+    },
+    {
+     "text": "ini",
+     "start": 17.12,
+     "end": 17.32
+    },
+    {
+     "text": "bahkan",
+     "start": 17.32,
+     "end": 17.88
+    },
+    {
+     "text": "tidak",
+     "start": 17.88,
+     "end": 18.08
+    },
+    {
+     "text": "bergerak:",
+     "start": 18.08,
+     "end": 18.52
+    },
+    {
+     "text": "dua",
+     "start": 18.92,
+     "end": 19.5
+    },
+    {
+     "text": "ratus",
+     "start": 19.5,
+     "end": 19.5
+    },
+    {
+     "text": "delapan",
+     "start": 19.5,
+     "end": 19.5
+    },
+    {
+     "text": "puluh",
+     "start": 19.5,
+     "end": 19.5
+    },
+    {
+     "text": "rupiah,",
+     "start": 19.5,
+     "end": 20.32
+    },
+    {
+     "text": "volume",
+     "start": 20.8,
+     "end": 21.12
+    },
+    {
+     "text": "nol,",
+     "start": 21.12,
+     "end": 21.46
+    },
+    {
+     "text": "berhari-hari.",
+     "start": 21.46,
+     "end": 22.26
+    }
+   ]
+  },
+  {
+   "text": "Lalu pada dua puluh lima November, tercatat aksi korporasi saham bonus.",
+   "start": 22.48,
+   "end": 27.14,
+   "words": [
+    {
+     "text": "Lalu",
+     "start": 22.48,
+     "end": 23.5
+    },
+    {
+     "text": "pada",
+     "start": 23.5,
+     "end": 23.92
+    },
+    {
+     "text": "dua",
+     "start": 23.92,
+     "end": 24.3
+    },
+    {
+     "text": "puluh",
+     "start": 24.3,
+     "end": 24.3
+    },
+    {
+     "text": "lima",
+     "start": 24.3,
+     "end": 24.3
+    },
+    {
+     "text": "November,",
+     "start": 24.3,
+     "end": 24.88
+    },
+    {
+     "text": "tercatat",
+     "start": 24.88,
+     "end": 25.74
+    },
+    {
+     "text": "aksi",
+     "start": 25.74,
+     "end": 26.0
+    },
+    {
+     "text": "korporasi",
+     "start": 26.0,
+     "end": 26.52
+    },
+    {
+     "text": "saham",
+     "start": 26.52,
+     "end": 26.94
+    },
+    {
+     "text": "bonus.",
+     "start": 26.94,
+     "end": 27.14
+    }
+   ]
+  },
+  {
+   "text": "Pemegang saham menerima saham tambahan tanpa membayar sepeser pun.",
+   "start": 27.66,
+   "end": 31.3,
+   "words": [
+    {
+     "text": "Pemegang",
+     "start": 27.66,
+     "end": 28.08
+    },
+    {
+     "text": "saham",
+     "start": 28.08,
+     "end": 28.52
+    },
+    {
+     "text": "menerima",
+     "start": 28.52,
+     "end": 29.1
+    },
+    {
+     "text": "saham",
+     "start": 29.1,
+     "end": 29.44
+    },
+    {
+     "text": "tambahan",
+     "start": 29.44,
+     "end": 29.78
+    },
+    {
+     "text": "tanpa",
+     "start": 29.78,
+     "end": 30.36
+    },
+    {
+     "text": "membayar",
+     "start": 30.36,
+     "end": 30.74
+    },
+    {
+     "text": "sepeser",
+     "start": 30.74,
+     "end": 31.12
+    },
+    {
+     "text": "pun.",
+     "start": 31.12,
+     "end": 31.3
+    }
+   ]
+  },
+  {
+   "text": "Kedengarannya seperti rezeki. Siapa yang tidak suka gratisan?",
+   "start": 31.78,
+   "end": 34.94,
+   "words": [
+    {
+     "text": "Kedengarannya",
+     "start": 31.78,
+     "end": 32.48
+    },
+    {
+     "text": "seperti",
+     "start": 32.48,
+     "end": 32.66
+    },
+    {
+     "text": "rezeki.",
+     "start": 32.66,
+     "end": 33.18
+    },
+    {
+     "text": "Siapa",
+     "start": 33.68,
+     "end": 33.98
+    },
+    {
+     "text": "yang",
+     "start": 33.98,
+     "end": 34.16
+    },
+    {
+     "text": "tidak",
+     "start": 34.16,
+     "end": 34.32
+    },
+    {
+     "text": "suka",
+     "start": 34.32,
+     "end": 34.52
+    },
+    {
+     "text": "gratisan?",
+     "start": 34.52,
+     "end": 34.94
+    }
+   ]
+  },
+  {
+   "text": "Tapi dengarkan baik-baik: saham bonus tidak menciptakan nilai apa pun.",
+   "start": 35.64,
+   "end": 41.66,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 35.64,
+     "end": 36.02
+    },
+    {
+     "text": "dengarkan",
+     "start": 36.02,
+     "end": 36.88
+    },
+    {
+     "text": "baik-baik:",
+     "start": 36.88,
+     "end": 37.18
+    },
+    {
+     "text": "saham",
+     "start": 37.94,
+     "end": 38.3
+    },
+    {
+     "text": "bonus",
+     "start": 38.3,
+     "end": 38.52
+    },
+    {
+     "text": "tidak",
+     "start": 38.52,
+     "end": 39.0
+    },
+    {
+     "text": "menciptakan",
+     "start": 39.0,
+     "end": 39.54
+    },
+    {
+     "text": "nilai",
+     "start": 39.54,
+     "end": 39.96
+    },
+    {
+     "text": "apa",
+     "start": 39.96,
+     "end": 40.4
+    },
+    {
+     "text": "pun.",
+     "start": 40.9,
+     "end": 41.66
+    }
+   ]
+  },
+  {
+   "text": "Kue perusahaan tetap sama, hanya dipotong menjadi lebih banyak bagian.",
+   "start": 41.66,
+   "end": 44.46,
+   "words": [
+    {
+     "text": "Kue",
+     "start": 41.66,
+     "end": 41.66
+    },
+    {
+     "text": "perusahaan",
+     "start": 41.66,
+     "end": 41.66
+    },
+    {
+     "text": "tetap",
+     "start": 41.66,
+     "end": 41.88
+    },
+    {
+     "text": "sama,",
+     "start": 41.88,
+     "end": 42.2
+    },
+    {
+     "text": "hanya",
+     "start": 42.2,
+     "end": 42.84
+    },
+    {
+     "text": "dipotong",
+     "start": 42.84,
+     "end": 43.22
+    },
+    {
+     "text": "menjadi",
+     "start": 43.22,
+     "end": 43.44
+    },
+    {
+     "text": "lebih",
+     "start": 43.44,
+     "end": 43.78
+    },
+    {
+     "text": "banyak",
+     "start": 43.78,
+     "end": 44.1
+    },
+    {
+     "text": "bagian.",
+     "start": 44.1,
+     "end": 44.46
+    }
+   ]
+  },
+  {
+   "text": "Dan sejak dua puluh empat November, harganya turun terus: dua ratus lima puluh dua, dua ratus dua puluh delapan, dua ratus enam, seratus delapan puluh enam.",
+   "start": 44.46,
+   "end": 53.84,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 44.46,
+     "end": 45.3
+    },
+    {
+     "text": "sejak",
+     "start": 45.3,
+     "end": 45.86
+    },
+    {
+     "text": "dua",
+     "start": 45.86,
+     "end": 46.16
+    },
+    {
+     "text": "puluh",
+     "start": 46.16,
+     "end": 46.16
+    },
+    {
+     "text": "empat",
+     "start": 46.16,
+     "end": 46.16
+    },
+    {
+     "text": "November,",
+     "start": 46.16,
+     "end": 46.72
+    },
+    {
+     "text": "harganya",
+     "start": 46.72,
+     "end": 47.48
+    },
+    {
+     "text": "turun",
+     "start": 47.48,
+     "end": 47.82
+    },
+    {
+     "text": "terus:",
+     "start": 47.82,
+     "end": 48.02
+    },
+    {
+     "text": "dua",
+     "start": 48.56,
+     "end": 49.58
+    },
+    {
+     "text": "ratus",
+     "start": 50.06,
+     "end": 51.06
+    },
+    {
+     "text": "lima",
+     "start": 51.56,
+     "end": 52.44
+    },
+    {
+     "text": "puluh",
+     "start": 52.7,
+     "end": 53.62
+    },
+    {
+     "text": "dua,",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "dua",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "ratus",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "dua",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "puluh",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "delapan,",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "dua",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "ratus",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "enam,",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "seratus",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "delapan",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "puluh",
+     "start": 53.84,
+     "end": 53.84
+    },
+    {
+     "text": "enam.",
+     "start": 53.84,
+     "end": 53.84
+    }
+   ]
+  },
+  {
+   "text": "Lanjut ke seratus enam puluh delapan, seratus lima puluh dua, seratus tiga puluh tujuh, seratus dua puluh empat, sampai seratus empat belas rupiah pada empat Desember.",
+   "start": 54.06,
+   "end": 61.88,
+   "words": [
+    {
+     "text": "Lanjut",
+     "start": 54.06,
+     "end": 54.34
+    },
+    {
+     "text": "ke",
+     "start": 54.34,
+     "end": 54.5
+    },
+    {
+     "text": "seratus",
+     "start": 54.5,
+     "end": 55.46
+    },
+    {
+     "text": "enam",
+     "start": 55.9,
+     "end": 56.68
+    },
+    {
+     "text": "puluh",
+     "start": 57.06,
+     "end": 58.0
+    },
+    {
+     "text": "delapan,",
+     "start": 58.34,
+     "end": 59.1
+    },
+    {
+     "text": "seratus",
+     "start": 59.52,
+     "end": 60.34
+    },
+    {
+     "text": "lima",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "puluh",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "dua,",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "seratus",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "tiga",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "puluh",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "tujuh,",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "seratus",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "dua",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "puluh",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "empat,",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "sampai",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "seratus",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "empat",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "belas",
+     "start": 60.34,
+     "end": 60.34
+    },
+    {
+     "text": "rupiah",
+     "start": 60.34,
+     "end": 60.92
+    },
+    {
+     "text": "pada",
+     "start": 60.92,
+     "end": 61.28
+    },
+    {
+     "text": "empat",
+     "start": 61.28,
+     "end": 61.5
+    },
+    {
+     "text": "Desember.",
+     "start": 61.5,
+     "end": 61.88
+    }
+   ]
+  },
+  {
+   "text": "Totalnya jatuh sekitar lima puluh lima persen dalam sembilan sesi perdagangan.",
+   "start": 62.36,
+   "end": 66.38,
+   "words": [
+    {
+     "text": "Totalnya",
+     "start": 62.36,
+     "end": 62.96
+    },
+    {
+     "text": "jatuh",
+     "start": 62.96,
+     "end": 63.6
+    },
+    {
+     "text": "sekitar",
+     "start": 63.6,
+     "end": 63.92
+    },
+    {
+     "text": "lima",
+     "start": 63.92,
+     "end": 64.42
+    },
+    {
+     "text": "puluh",
+     "start": 64.42,
+     "end": 64.92
+    },
+    {
+     "text": "lima",
+     "start": 64.92,
+     "end": 64.92
+    },
+    {
+     "text": "persen",
+     "start": 64.92,
+     "end": 64.92
+    },
+    {
+     "text": "dalam",
+     "start": 64.92,
+     "end": 65.16
+    },
+    {
+     "text": "sembilan",
+     "start": 65.16,
+     "end": 65.58
+    },
+    {
+     "text": "sesi",
+     "start": 65.58,
+     "end": 65.84
+    },
+    {
+     "text": "perdagangan.",
+     "start": 65.84,
+     "end": 66.38
+    }
+   ]
+  },
+  {
+   "text": "Tidak ada satu hari pun untuk bernapas. Semua hari merah.",
+   "start": 66.38,
+   "end": 69.86,
+   "words": [
+    {
+     "text": "Tidak",
+     "start": 66.38,
+     "end": 67.18
+    },
+    {
+     "text": "ada",
+     "start": 67.18,
+     "end": 67.38
+    },
+    {
+     "text": "satu",
+     "start": 67.38,
+     "end": 67.58
+    },
+    {
+     "text": "hari",
+     "start": 67.58,
+     "end": 67.8
+    },
+    {
+     "text": "pun",
+     "start": 67.8,
+     "end": 67.92
+    },
+    {
+     "text": "untuk",
+     "start": 67.92,
+     "end": 68.22
+    },
+    {
+     "text": "bernapas.",
+     "start": 68.22,
+     "end": 68.68
+    },
+    {
+     "text": "Semua",
+     "start": 69.0,
+     "end": 69.28
+    },
+    {
+     "text": "hari",
+     "start": 69.28,
+     "end": 69.54
+    },
+    {
+     "text": "merah.",
+     "start": 69.54,
+     "end": 69.86
+    }
+   ]
+  },
+  {
+   "text": "Puncaknya empat Desember: seratus empat puluh satu juta lembar saham berpindah tangan dalam sehari.",
+   "start": 70.3,
+   "end": 74.7,
+   "words": [
+    {
+     "text": "Puncaknya",
+     "start": 70.3,
+     "end": 70.74
+    },
+    {
+     "text": "empat",
+     "start": 70.74,
+     "end": 71.02
+    },
+    {
+     "text": "Desember:",
+     "start": 71.02,
+     "end": 71.4
+    },
+    {
+     "text": "seratus",
+     "start": 71.84,
+     "end": 72.48
+    },
+    {
+     "text": "empat",
+     "start": 72.48,
+     "end": 72.48
+    },
+    {
+     "text": "puluh",
+     "start": 72.48,
+     "end": 72.48
+    },
+    {
+     "text": "satu",
+     "start": 72.48,
+     "end": 72.48
+    },
+    {
+     "text": "juta",
+     "start": 72.48,
+     "end": 72.94
+    },
+    {
+     "text": "lembar",
+     "start": 72.94,
+     "end": 73.16
+    },
+    {
+     "text": "saham",
+     "start": 73.16,
+     "end": 73.46
+    },
+    {
+     "text": "berpindah",
+     "start": 73.46,
+     "end": 73.88
+    },
+    {
+     "text": "tangan",
+     "start": 73.88,
+     "end": 74.14
+    },
+    {
+     "text": "dalam",
+     "start": 74.14,
+     "end": 74.3
+    },
+    {
+     "text": "sehari.",
+     "start": 74.3,
+     "end": 74.7
+    }
+   ]
+  },
+  {
+   "text": "Itu sekitar tiga puluh enam kali lipat rata-rata volume harian saham ini sepanjang tahun, senilai hampir enam belas miliar rupiah.",
+   "start": 75.06,
+   "end": 81.04,
+   "words": [
+    {
+     "text": "Itu",
+     "start": 75.06,
+     "end": 75.36
+    },
+    {
+     "text": "sekitar",
+     "start": 75.36,
+     "end": 75.68
+    },
+    {
+     "text": "tiga",
+     "start": 75.68,
+     "end": 76.14
+    },
+    {
+     "text": "puluh",
+     "start": 76.14,
+     "end": 76.14
+    },
+    {
+     "text": "enam",
+     "start": 76.14,
+     "end": 76.14
+    },
+    {
+     "text": "kali",
+     "start": 76.14,
+     "end": 76.5
+    },
+    {
+     "text": "lipat",
+     "start": 76.5,
+     "end": 76.74
+    },
+    {
+     "text": "rata-rata",
+     "start": 76.74,
+     "end": 76.92
+    },
+    {
+     "text": "volume",
+     "start": 76.92,
+     "end": 77.12
+    },
+    {
+     "text": "harian",
+     "start": 77.4,
+     "end": 77.68
+    },
+    {
+     "text": "saham",
+     "start": 77.68,
+     "end": 77.98
+    },
+    {
+     "text": "ini",
+     "start": 77.98,
+     "end": 78.16
+    },
+    {
+     "text": "sepanjang",
+     "start": 78.16,
+     "end": 78.6
+    },
+    {
+     "text": "tahun,",
+     "start": 78.6,
+     "end": 78.9
+    },
+    {
+     "text": "senilai",
+     "start": 79.38,
+     "end": 79.74
+    },
+    {
+     "text": "hampir",
+     "start": 79.74,
+     "end": 80.08
+    },
+    {
+     "text": "enam",
+     "start": 80.08,
+     "end": 80.44
+    },
+    {
+     "text": "belas",
+     "start": 80.44,
+     "end": 80.44
+    },
+    {
+     "text": "miliar",
+     "start": 80.44,
+     "end": 80.74
+    },
+    {
+     "text": "rupiah.",
+     "start": 80.74,
+     "end": 81.04
+    }
+   ]
+  },
+  {
+   "text": "Harganya? Justru jatuh lagi delapan persen hari itu.",
+   "start": 81.56,
+   "end": 84.22,
+   "words": [
+    {
+     "text": "Harganya?",
+     "start": 81.56,
+     "end": 82.04
+    },
+    {
+     "text": "Justru",
+     "start": 82.36,
+     "end": 82.64
+    },
+    {
+     "text": "jatuh",
+     "start": 82.64,
+     "end": 83.06
+    },
+    {
+     "text": "lagi",
+     "start": 83.06,
+     "end": 83.2
+    },
+    {
+     "text": "delapan",
+     "start": 83.2,
+     "end": 83.42
+    },
+    {
+     "text": "persen",
+     "start": 83.42,
+     "end": 83.72
+    },
+    {
+     "text": "hari",
+     "start": 83.72,
+     "end": 83.94
+    },
+    {
+     "text": "itu.",
+     "start": 83.94,
+     "end": 84.22
+    }
+   ]
+  },
+  {
+   "text": "Di Jejak Tape, sinyal pemain besar berantakan: distribusi muncul berulang, diselingi netral dan satu hari akumulasi.",
+   "start": 84.68,
+   "end": 90.72,
+   "words": [
+    {
+     "text": "Di",
+     "start": 84.68,
+     "end": 84.86
+    },
+    {
+     "text": "Jejak",
+     "start": 84.86,
+     "end": 85.12
+    },
+    {
+     "text": "Tape,",
+     "start": 85.12,
+     "end": 85.48
+    },
+    {
+     "text": "sinyal",
+     "start": 85.74,
+     "end": 85.96
+    },
+    {
+     "text": "pemain",
+     "start": 85.96,
+     "end": 86.22
+    },
+    {
+     "text": "besar",
+     "start": 86.22,
+     "end": 86.46
+    },
+    {
+     "text": "berantakan:",
+     "start": 86.46,
+     "end": 87.0
+    },
+    {
+     "text": "distribusi",
+     "start": 87.46,
+     "end": 87.86
+    },
+    {
+     "text": "muncul",
+     "start": 87.86,
+     "end": 88.1
+    },
+    {
+     "text": "berulang,",
+     "start": 88.1,
+     "end": 88.56
+    },
+    {
+     "text": "diselingi",
+     "start": 88.84,
+     "end": 89.22
+    },
+    {
+     "text": "netral",
+     "start": 89.22,
+     "end": 89.48
+    },
+    {
+     "text": "dan",
+     "start": 89.48,
+     "end": 89.68
+    },
+    {
+     "text": "satu",
+     "start": 89.68,
+     "end": 89.98
+    },
+    {
+     "text": "hari",
+     "start": 89.98,
+     "end": 90.22
+    },
+    {
+     "text": "akumulasi.",
+     "start": 90.22,
+     "end": 90.72
+    }
+   ]
+  },
+  {
+   "text": "Pada empat Desember, penjual terbesar melepas hampir dua miliar rupiah, sementara pembeli terbesar menyerap lebih dari dua miliar. Kerumunan bertarung melawan kerumunan.",
+   "start": 90.72,
+   "end": 98.84,
+   "words": [
+    {
+     "text": "Pada",
+     "start": 90.72,
+     "end": 91.36
+    },
+    {
+     "text": "empat",
+     "start": 91.36,
+     "end": 91.54
+    },
+    {
+     "text": "Desember,",
+     "start": 91.54,
+     "end": 91.9
+    },
+    {
+     "text": "penjual",
+     "start": 92.26,
+     "end": 92.5
+    },
+    {
+     "text": "terbesar",
+     "start": 92.5,
+     "end": 92.88
+    },
+    {
+     "text": "melepas",
+     "start": 92.88,
+     "end": 93.14
+    },
+    {
+     "text": "hampir",
+     "start": 93.14,
+     "end": 93.56
+    },
+    {
+     "text": "dua",
+     "start": 93.56,
+     "end": 93.74
+    },
+    {
+     "text": "miliar",
+     "start": 93.74,
+     "end": 93.96
+    },
+    {
+     "text": "rupiah,",
+     "start": 93.96,
+     "end": 94.28
+    },
+    {
+     "text": "sementara",
+     "start": 94.66,
+     "end": 94.9
+    },
+    {
+     "text": "pembeli",
+     "start": 94.9,
+     "end": 95.18
+    },
+    {
+     "text": "terbesar",
+     "start": 95.18,
+     "end": 95.56
+    },
+    {
+     "text": "menyerap",
+     "start": 95.56,
+     "end": 95.88
+    },
+    {
+     "text": "lebih",
+     "start": 95.88,
+     "end": 96.04
+    },
+    {
+     "text": "dari",
+     "start": 96.04,
+     "end": 96.24
+    },
+    {
+     "text": "dua",
+     "start": 96.24,
+     "end": 96.46
+    },
+    {
+     "text": "miliar.",
+     "start": 96.46,
+     "end": 96.76
+    },
+    {
+     "text": "Kerumunan",
+     "start": 97.2,
+     "end": 97.56
+    },
+    {
+     "text": "bertarung",
+     "start": 97.56,
+     "end": 98.04
+    },
+    {
+     "text": "melawan",
+     "start": 98.04,
+     "end": 98.3
+    },
+    {
+     "text": "kerumunan.",
+     "start": 98.3,
+     "end": 98.84
+    }
+   ]
+  },
+  {
+   "text": "Tidak ada satu dalang rapi di balik kejatuhan ini.",
+   "start": 99.18,
+   "end": 101.14,
+   "words": [
+    {
+     "text": "Tidak",
+     "start": 99.18,
+     "end": 99.36
+    },
+    {
+     "text": "ada",
+     "start": 99.36,
+     "end": 99.52
+    },
+    {
+     "text": "satu",
+     "start": 99.52,
+     "end": 99.7
+    },
+    {
+     "text": "dalang",
+     "start": 99.7,
+     "end": 99.98
+    },
+    {
+     "text": "rapi",
+     "start": 99.98,
+     "end": 100.24
+    },
+    {
+     "text": "di",
+     "start": 100.24,
+     "end": 100.34
+    },
+    {
+     "text": "balik",
+     "start": 100.34,
+     "end": 100.54
+    },
+    {
+     "text": "kejatuhan",
+     "start": 100.54,
+     "end": 100.66
+    },
+    {
+     "text": "ini.",
+     "start": 100.88,
+     "end": 101.14
+    }
+   ]
+  },
+  {
+   "text": "Inilah jebakan mental accounting: otak kita memperlakukan saham gratisan sebagai uang rumah judi, boleh hilang, bukan uang sungguhan.",
+   "start": 101.64,
+   "end": 108.06,
+   "words": [
+    {
+     "text": "Inilah",
+     "start": 101.64,
+     "end": 101.8
+    },
+    {
+     "text": "jebakan",
+     "start": 101.96,
+     "end": 102.28
+    },
+    {
+     "text": "mental",
+     "start": 102.28,
+     "end": 102.62
+    },
+    {
+     "text": "accounting:",
+     "start": 102.62,
+     "end": 103.06
+    },
+    {
+     "text": "otak",
+     "start": 103.46,
+     "end": 103.66
+    },
+    {
+     "text": "kita",
+     "start": 103.66,
+     "end": 103.86
+    },
+    {
+     "text": "memperlakukan",
+     "start": 103.86,
+     "end": 104.38
+    },
+    {
+     "text": "saham",
+     "start": 104.38,
+     "end": 104.68
+    },
+    {
+     "text": "gratisan",
+     "start": 104.68,
+     "end": 105.0
+    },
+    {
+     "text": "sebagai",
+     "start": 105.0,
+     "end": 105.32
+    },
+    {
+     "text": "uang",
+     "start": 105.32,
+     "end": 105.64
+    },
+    {
+     "text": "rumah",
+     "start": 105.64,
+     "end": 105.78
+    },
+    {
+     "text": "judi,",
+     "start": 105.78,
+     "end": 106.14
+    },
+    {
+     "text": "boleh",
+     "start": 106.44,
+     "end": 106.6
+    },
+    {
+     "text": "hilang,",
+     "start": 106.6,
+     "end": 106.96
+    },
+    {
+     "text": "bukan",
+     "start": 107.22,
+     "end": 107.4
+    },
+    {
+     "text": "uang",
+     "start": 107.4,
+     "end": 107.64
+    },
+    {
+     "text": "sungguhan.",
+     "start": 107.64,
+     "end": 108.06
+    }
+   ]
+  },
+  {
+   "text": "Padahal rupiah dari saham bonus sama berharganya dengan rupiah yang kamu beli memakai gajimu sendiri.",
+   "start": 108.42,
+   "end": 112.36,
+   "words": [
+    {
+     "text": "Padahal",
+     "start": 108.42,
+     "end": 108.6
+    },
+    {
+     "text": "rupiah",
+     "start": 108.76,
+     "end": 109.08
+    },
+    {
+     "text": "dari",
+     "start": 109.08,
+     "end": 109.22
+    },
+    {
+     "text": "saham",
+     "start": 109.22,
+     "end": 109.48
+    },
+    {
+     "text": "bonus",
+     "start": 109.48,
+     "end": 109.66
+    },
+    {
+     "text": "sama",
+     "start": 109.66,
+     "end": 109.92
+    },
+    {
+     "text": "berharganya",
+     "start": 109.92,
+     "end": 110.36
+    },
+    {
+     "text": "dengan",
+     "start": 110.36,
+     "end": 110.56
+    },
+    {
+     "text": "rupiah",
+     "start": 110.56,
+     "end": 110.84
+    },
+    {
+     "text": "yang",
+     "start": 110.84,
+     "end": 111.02
+    },
+    {
+     "text": "kamu",
+     "start": 111.02,
+     "end": 111.22
+    },
+    {
+     "text": "beli",
+     "start": 111.22,
+     "end": 111.42
+    },
+    {
+     "text": "memakai",
+     "start": 111.42,
+     "end": 111.74
+    },
+    {
+     "text": "gajimu",
+     "start": 111.74,
+     "end": 112.0
+    },
+    {
+     "text": "sendiri.",
+     "start": 112.0,
+     "end": 112.36
+    }
+   ]
+  },
+  {
+   "text": "Bonus tidak menambah nilai. Ia hanya menambah jumlah lembar, dan rasa aman palsu.",
+   "start": 112.86,
+   "end": 116.46,
+   "words": [
+    {
+     "text": "Bonus",
+     "start": 112.86,
+     "end": 113.02
+    },
+    {
+     "text": "tidak",
+     "start": 113.02,
+     "end": 113.32
+    },
+    {
+     "text": "menambah",
+     "start": 113.32,
+     "end": 113.66
+    },
+    {
+     "text": "nilai.",
+     "start": 113.66,
+     "end": 113.96
+    },
+    {
+     "text": "Ia",
+     "start": 114.3,
+     "end": 114.44
+    },
+    {
+     "text": "hanya",
+     "start": 114.44,
+     "end": 114.6
+    },
+    {
+     "text": "menambah",
+     "start": 114.6,
+     "end": 114.88
+    },
+    {
+     "text": "jumlah",
+     "start": 114.88,
+     "end": 115.12
+    },
+    {
+     "text": "lembar,",
+     "start": 115.12,
+     "end": 115.38
+    },
+    {
+     "text": "dan",
+     "start": 115.38,
+     "end": 115.6
+    },
+    {
+     "text": "rasa",
+     "start": 115.6,
+     "end": 115.84
+    },
+    {
+     "text": "aman",
+     "start": 115.84,
+     "end": 116.04
+    },
+    {
+     "text": "palsu.",
+     "start": 116.04,
+     "end": 116.46
+    }
+   ]
+  },
+  {
+   "text": "Kalau kamu tidak mau membeli sebuah saham dengan uangmu sendiri, jangan tahan saham gratisannya hanya karena terasa gratis.",
+   "start": 116.46,
+   "end": 121.54,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 116.46,
+     "end": 116.98
+    },
+    {
+     "text": "kamu",
+     "start": 116.98,
+     "end": 117.18
+    },
+    {
+     "text": "tidak",
+     "start": 117.18,
+     "end": 117.36
+    },
+    {
+     "text": "mau",
+     "start": 117.36,
+     "end": 117.5
+    },
+    {
+     "text": "membeli",
+     "start": 117.5,
+     "end": 117.74
+    },
+    {
+     "text": "sebuah",
+     "start": 117.74,
+     "end": 117.98
+    },
+    {
+     "text": "saham",
+     "start": 117.98,
+     "end": 118.18
+    },
+    {
+     "text": "dengan",
+     "start": 118.18,
+     "end": 118.38
+    },
+    {
+     "text": "uangmu",
+     "start": 118.38,
+     "end": 118.56
+    },
+    {
+     "text": "sendiri,",
+     "start": 118.56,
+     "end": 118.98
+    },
+    {
+     "text": "jangan",
+     "start": 119.36,
+     "end": 119.46
+    },
+    {
+     "text": "tahan",
+     "start": 119.46,
+     "end": 119.7
+    },
+    {
+     "text": "saham",
+     "start": 119.7,
+     "end": 119.94
+    },
+    {
+     "text": "gratisannya",
+     "start": 119.94,
+     "end": 120.4
+    },
+    {
+     "text": "hanya",
+     "start": 120.4,
+     "end": 120.64
+    },
+    {
+     "text": "karena",
+     "start": 120.64,
+     "end": 120.88
+    },
+    {
+     "text": "terasa",
+     "start": 120.88,
+     "end": 121.14
+    },
+    {
+     "text": "gratis.",
+     "start": 121.14,
+     "end": 121.54
+    }
+   ]
+  },
+  {
+   "text": "Kalau video ini bermanfaat, follow akun ini dan bagikan ke temanmu.",
+   "start": 121.86,
+   "end": 124.34,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 121.86,
+     "end": 122.04
+    },
+    {
+     "text": "video",
+     "start": 122.04,
+     "end": 122.24
+    },
+    {
+     "text": "ini",
+     "start": 122.24,
+     "end": 122.38
+    },
+    {
+     "text": "bermanfaat,",
+     "start": 122.38,
+     "end": 122.86
+    },
+    {
+     "text": "follow",
+     "start": 122.92,
+     "end": 123.02
+    },
+    {
+     "text": "akun",
+     "start": 123.02,
+     "end": 123.22
+    },
+    {
+     "text": "ini",
+     "start": 123.22,
+     "end": 123.42
+    },
+    {
+     "text": "dan",
+     "start": 123.42,
+     "end": 123.56
+    },
+    {
+     "text": "bagikan",
+     "start": 123.56,
+     "end": 123.88
+    },
+    {
+     "text": "ke",
+     "start": 123.88,
+     "end": 124.02
+    },
+    {
+     "text": "temanmu.",
+     "start": 124.02,
+     "end": 124.34
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "text": "Saham",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "text": "ini",
+   "start": 0.68,
+   "end": 1.04
+  },
+  {
+   "text": "membagikan",
+   "start": 1.04,
+   "end": 1.9
+  },
+  {
+   "text": "saham",
+   "start": 1.9,
+   "end": 2.46
+  },
+  {
+   "text": "bonus,",
+   "start": 2.46,
+   "end": 2.68
+  },
+  {
+   "text": "lalu",
+   "start": 3.26,
+   "end": 3.62
+  },
+  {
+   "text": "harganya",
+   "start": 3.62,
+   "end": 4.38
+  },
+  {
+   "text": "jatuh",
+   "start": 4.38,
+   "end": 5.02
+  },
+  {
+   "text": "sembilan",
+   "start": 5.02,
+   "end": 5.36
+  },
+  {
+   "text": "sesi",
+   "start": 5.36,
+   "end": 5.68
+  },
+  {
+   "text": "beruntun",
+   "start": 5.68,
+   "end": 6.12
+  },
+  {
+   "text": "tanpa",
+   "start": 6.12,
+   "end": 6.88
+  },
+  {
+   "text": "satu",
+   "start": 6.88,
+   "end": 7.18
+  },
+  {
+   "text": "hari",
+   "start": 7.18,
+   "end": 7.38
+  },
+  {
+   "text": "pun",
+   "start": 7.38,
+   "end": 7.58
+  },
+  {
+   "text": "hijau.",
+   "start": 7.58,
+   "end": 7.94
+  },
+  {
+   "text": "Namanya",
+   "start": 8.46,
+   "end": 9.04
+  },
+  {
+   "text": "PPGL,",
+   "start": 9.04,
+   "end": 10.06
+  },
+  {
+   "text": "dan",
+   "start": 10.6,
+   "end": 10.82
+  },
+  {
+   "text": "ceritanya",
+   "start": 10.82,
+   "end": 11.64
+  },
+  {
+   "text": "adalah",
+   "start": 11.64,
+   "end": 12.22
+  },
+  {
+   "text": "pelajaran",
+   "start": 12.22,
+   "end": 12.76
+  },
+  {
+   "text": "mahal",
+   "start": 12.76,
+   "end": 13.12
+  },
+  {
+   "text": "tentang",
+   "start": 13.12,
+   "end": 13.52
+  },
+  {
+   "text": "uang",
+   "start": 13.52,
+   "end": 13.96
+  },
+  {
+   "text": "gratisan.",
+   "start": 13.96,
+   "end": 14.42
+  },
+  {
+   "text": "Sampai",
+   "start": 15.04,
+   "end": 15.52
+  },
+  {
+   "text": "dua",
+   "start": 15.52,
+   "end": 15.88
+  },
+  {
+   "text": "puluh",
+   "start": 15.88,
+   "end": 15.88
+  },
+  {
+   "text": "empat",
+   "start": 15.88,
+   "end": 15.88
+  },
+  {
+   "text": "November,",
+   "start": 15.88,
+   "end": 16.42
+  },
+  {
+   "text": "saham",
+   "start": 16.94,
+   "end": 17.12
+  },
+  {
+   "text": "ini",
+   "start": 17.12,
+   "end": 17.32
+  },
+  {
+   "text": "bahkan",
+   "start": 17.32,
+   "end": 17.88
+  },
+  {
+   "text": "tidak",
+   "start": 17.88,
+   "end": 18.08
+  },
+  {
+   "text": "bergerak:",
+   "start": 18.08,
+   "end": 18.52
+  },
+  {
+   "text": "dua",
+   "start": 18.92,
+   "end": 19.5
+  },
+  {
+   "text": "ratus",
+   "start": 19.5,
+   "end": 19.5
+  },
+  {
+   "text": "delapan",
+   "start": 19.5,
+   "end": 19.5
+  },
+  {
+   "text": "puluh",
+   "start": 19.5,
+   "end": 19.5
+  },
+  {
+   "text": "rupiah,",
+   "start": 19.5,
+   "end": 20.32
+  },
+  {
+   "text": "volume",
+   "start": 20.8,
+   "end": 21.12
+  },
+  {
+   "text": "nol,",
+   "start": 21.12,
+   "end": 21.46
+  },
+  {
+   "text": "berhari-hari.",
+   "start": 21.46,
+   "end": 22.26
+  },
+  {
+   "text": "Lalu",
+   "start": 22.48,
+   "end": 23.5
+  },
+  {
+   "text": "pada",
+   "start": 23.5,
+   "end": 23.92
+  },
+  {
+   "text": "dua",
+   "start": 23.92,
+   "end": 24.3
+  },
+  {
+   "text": "puluh",
+   "start": 24.3,
+   "end": 24.3
+  },
+  {
+   "text": "lima",
+   "start": 24.3,
+   "end": 24.3
+  },
+  {
+   "text": "November,",
+   "start": 24.3,
+   "end": 24.88
+  },
+  {
+   "text": "tercatat",
+   "start": 24.88,
+   "end": 25.74
+  },
+  {
+   "text": "aksi",
+   "start": 25.74,
+   "end": 26.0
+  },
+  {
+   "text": "korporasi",
+   "start": 26.0,
+   "end": 26.52
+  },
+  {
+   "text": "saham",
+   "start": 26.52,
+   "end": 26.94
+  },
+  {
+   "text": "bonus.",
+   "start": 26.94,
+   "end": 27.14
+  },
+  {
+   "text": "Pemegang",
+   "start": 27.66,
+   "end": 28.08
+  },
+  {
+   "text": "saham",
+   "start": 28.08,
+   "end": 28.52
+  },
+  {
+   "text": "menerima",
+   "start": 28.52,
+   "end": 29.1
+  },
+  {
+   "text": "saham",
+   "start": 29.1,
+   "end": 29.44
+  },
+  {
+   "text": "tambahan",
+   "start": 29.44,
+   "end": 29.78
+  },
+  {
+   "text": "tanpa",
+   "start": 29.78,
+   "end": 30.36
+  },
+  {
+   "text": "membayar",
+   "start": 30.36,
+   "end": 30.74
+  },
+  {
+   "text": "sepeser",
+   "start": 30.74,
+   "end": 31.12
+  },
+  {
+   "text": "pun.",
+   "start": 31.12,
+   "end": 31.3
+  },
+  {
+   "text": "Kedengarannya",
+   "start": 31.78,
+   "end": 32.48
+  },
+  {
+   "text": "seperti",
+   "start": 32.48,
+   "end": 32.66
+  },
+  {
+   "text": "rezeki.",
+   "start": 32.66,
+   "end": 33.18
+  },
+  {
+   "text": "Siapa",
+   "start": 33.68,
+   "end": 33.98
+  },
+  {
+   "text": "yang",
+   "start": 33.98,
+   "end": 34.16
+  },
+  {
+   "text": "tidak",
+   "start": 34.16,
+   "end": 34.32
+  },
+  {
+   "text": "suka",
+   "start": 34.32,
+   "end": 34.52
+  },
+  {
+   "text": "gratisan?",
+   "start": 34.52,
+   "end": 34.94
+  },
+  {
+   "text": "Tapi",
+   "start": 35.64,
+   "end": 36.02
+  },
+  {
+   "text": "dengarkan",
+   "start": 36.02,
+   "end": 36.88
+  },
+  {
+   "text": "baik-baik:",
+   "start": 36.88,
+   "end": 37.18
+  },
+  {
+   "text": "saham",
+   "start": 37.94,
+   "end": 38.3
+  },
+  {
+   "text": "bonus",
+   "start": 38.3,
+   "end": 38.52
+  },
+  {
+   "text": "tidak",
+   "start": 38.52,
+   "end": 39.0
+  },
+  {
+   "text": "menciptakan",
+   "start": 39.0,
+   "end": 39.54
+  },
+  {
+   "text": "nilai",
+   "start": 39.54,
+   "end": 39.96
+  },
+  {
+   "text": "apa",
+   "start": 39.96,
+   "end": 40.4
+  },
+  {
+   "text": "pun.",
+   "start": 40.9,
+   "end": 41.66
+  },
+  {
+   "text": "Kue",
+   "start": 41.66,
+   "end": 41.66
+  },
+  {
+   "text": "perusahaan",
+   "start": 41.66,
+   "end": 41.66
+  },
+  {
+   "text": "tetap",
+   "start": 41.66,
+   "end": 41.88
+  },
+  {
+   "text": "sama,",
+   "start": 41.88,
+   "end": 42.2
+  },
+  {
+   "text": "hanya",
+   "start": 42.2,
+   "end": 42.84
+  },
+  {
+   "text": "dipotong",
+   "start": 42.84,
+   "end": 43.22
+  },
+  {
+   "text": "menjadi",
+   "start": 43.22,
+   "end": 43.44
+  },
+  {
+   "text": "lebih",
+   "start": 43.44,
+   "end": 43.78
+  },
+  {
+   "text": "banyak",
+   "start": 43.78,
+   "end": 44.1
+  },
+  {
+   "text": "bagian.",
+   "start": 44.1,
+   "end": 44.46
+  },
+  {
+   "text": "Dan",
+   "start": 44.46,
+   "end": 45.3
+  },
+  {
+   "text": "sejak",
+   "start": 45.3,
+   "end": 45.86
+  },
+  {
+   "text": "dua",
+   "start": 45.86,
+   "end": 46.16
+  },
+  {
+   "text": "puluh",
+   "start": 46.16,
+   "end": 46.16
+  },
+  {
+   "text": "empat",
+   "start": 46.16,
+   "end": 46.16
+  },
+  {
+   "text": "November,",
+   "start": 46.16,
+   "end": 46.72
+  },
+  {
+   "text": "harganya",
+   "start": 46.72,
+   "end": 47.48
+  },
+  {
+   "text": "turun",
+   "start": 47.48,
+   "end": 47.82
+  },
+  {
+   "text": "terus:",
+   "start": 47.82,
+   "end": 48.02
+  },
+  {
+   "text": "dua",
+   "start": 48.56,
+   "end": 49.58
+  },
+  {
+   "text": "ratus",
+   "start": 50.06,
+   "end": 51.06
+  },
+  {
+   "text": "lima",
+   "start": 51.56,
+   "end": 52.44
+  },
+  {
+   "text": "puluh",
+   "start": 52.7,
+   "end": 53.62
+  },
+  {
+   "text": "dua,",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "dua",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "ratus",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "dua",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "puluh",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "delapan,",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "dua",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "ratus",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "enam,",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "seratus",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "delapan",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "puluh",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "enam.",
+   "start": 53.84,
+   "end": 53.84
+  },
+  {
+   "text": "Lanjut",
+   "start": 54.06,
+   "end": 54.34
+  },
+  {
+   "text": "ke",
+   "start": 54.34,
+   "end": 54.5
+  },
+  {
+   "text": "seratus",
+   "start": 54.5,
+   "end": 55.46
+  },
+  {
+   "text": "enam",
+   "start": 55.9,
+   "end": 56.68
+  },
+  {
+   "text": "puluh",
+   "start": 57.06,
+   "end": 58.0
+  },
+  {
+   "text": "delapan,",
+   "start": 58.34,
+   "end": 59.1
+  },
+  {
+   "text": "seratus",
+   "start": 59.52,
+   "end": 60.34
+  },
+  {
+   "text": "lima",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "puluh",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "dua,",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "seratus",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "tiga",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "puluh",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "tujuh,",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "seratus",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "dua",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "puluh",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "empat,",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "sampai",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "seratus",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "empat",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "belas",
+   "start": 60.34,
+   "end": 60.34
+  },
+  {
+   "text": "rupiah",
+   "start": 60.34,
+   "end": 60.92
+  },
+  {
+   "text": "pada",
+   "start": 60.92,
+   "end": 61.28
+  },
+  {
+   "text": "empat",
+   "start": 61.28,
+   "end": 61.5
+  },
+  {
+   "text": "Desember.",
+   "start": 61.5,
+   "end": 61.88
+  },
+  {
+   "text": "Totalnya",
+   "start": 62.36,
+   "end": 62.96
+  },
+  {
+   "text": "jatuh",
+   "start": 62.96,
+   "end": 63.6
+  },
+  {
+   "text": "sekitar",
+   "start": 63.6,
+   "end": 63.92
+  },
+  {
+   "text": "lima",
+   "start": 63.92,
+   "end": 64.42
+  },
+  {
+   "text": "puluh",
+   "start": 64.42,
+   "end": 64.92
+  },
+  {
+   "text": "lima",
+   "start": 64.92,
+   "end": 64.92
+  },
+  {
+   "text": "persen",
+   "start": 64.92,
+   "end": 64.92
+  },
+  {
+   "text": "dalam",
+   "start": 64.92,
+   "end": 65.16
+  },
+  {
+   "text": "sembilan",
+   "start": 65.16,
+   "end": 65.58
+  },
+  {
+   "text": "sesi",
+   "start": 65.58,
+   "end": 65.84
+  },
+  {
+   "text": "perdagangan.",
+   "start": 65.84,
+   "end": 66.38
+  },
+  {
+   "text": "Tidak",
+   "start": 66.38,
+   "end": 67.18
+  },
+  {
+   "text": "ada",
+   "start": 67.18,
+   "end": 67.38
+  },
+  {
+   "text": "satu",
+   "start": 67.38,
+   "end": 67.58
+  },
+  {
+   "text": "hari",
+   "start": 67.58,
+   "end": 67.8
+  },
+  {
+   "text": "pun",
+   "start": 67.8,
+   "end": 67.92
+  },
+  {
+   "text": "untuk",
+   "start": 67.92,
+   "end": 68.22
+  },
+  {
+   "text": "bernapas.",
+   "start": 68.22,
+   "end": 68.68
+  },
+  {
+   "text": "Semua",
+   "start": 69.0,
+   "end": 69.28
+  },
+  {
+   "text": "hari",
+   "start": 69.28,
+   "end": 69.54
+  },
+  {
+   "text": "merah.",
+   "start": 69.54,
+   "end": 69.86
+  },
+  {
+   "text": "Puncaknya",
+   "start": 70.3,
+   "end": 70.74
+  },
+  {
+   "text": "empat",
+   "start": 70.74,
+   "end": 71.02
+  },
+  {
+   "text": "Desember:",
+   "start": 71.02,
+   "end": 71.4
+  },
+  {
+   "text": "seratus",
+   "start": 71.84,
+   "end": 72.48
+  },
+  {
+   "text": "empat",
+   "start": 72.48,
+   "end": 72.48
+  },
+  {
+   "text": "puluh",
+   "start": 72.48,
+   "end": 72.48
+  },
+  {
+   "text": "satu",
+   "start": 72.48,
+   "end": 72.48
+  },
+  {
+   "text": "juta",
+   "start": 72.48,
+   "end": 72.94
+  },
+  {
+   "text": "lembar",
+   "start": 72.94,
+   "end": 73.16
+  },
+  {
+   "text": "saham",
+   "start": 73.16,
+   "end": 73.46
+  },
+  {
+   "text": "berpindah",
+   "start": 73.46,
+   "end": 73.88
+  },
+  {
+   "text": "tangan",
+   "start": 73.88,
+   "end": 74.14
+  },
+  {
+   "text": "dalam",
+   "start": 74.14,
+   "end": 74.3
+  },
+  {
+   "text": "sehari.",
+   "start": 74.3,
+   "end": 74.7
+  },
+  {
+   "text": "Itu",
+   "start": 75.06,
+   "end": 75.36
+  },
+  {
+   "text": "sekitar",
+   "start": 75.36,
+   "end": 75.68
+  },
+  {
+   "text": "tiga",
+   "start": 75.68,
+   "end": 76.14
+  },
+  {
+   "text": "puluh",
+   "start": 76.14,
+   "end": 76.14
+  },
+  {
+   "text": "enam",
+   "start": 76.14,
+   "end": 76.14
+  },
+  {
+   "text": "kali",
+   "start": 76.14,
+   "end": 76.5
+  },
+  {
+   "text": "lipat",
+   "start": 76.5,
+   "end": 76.74
+  },
+  {
+   "text": "rata-rata",
+   "start": 76.74,
+   "end": 76.92
+  },
+  {
+   "text": "volume",
+   "start": 76.92,
+   "end": 77.12
+  },
+  {
+   "text": "harian",
+   "start": 77.4,
+   "end": 77.68
+  },
+  {
+   "text": "saham",
+   "start": 77.68,
+   "end": 77.98
+  },
+  {
+   "text": "ini",
+   "start": 77.98,
+   "end": 78.16
+  },
+  {
+   "text": "sepanjang",
+   "start": 78.16,
+   "end": 78.6
+  },
+  {
+   "text": "tahun,",
+   "start": 78.6,
+   "end": 78.9
+  },
+  {
+   "text": "senilai",
+   "start": 79.38,
+   "end": 79.74
+  },
+  {
+   "text": "hampir",
+   "start": 79.74,
+   "end": 80.08
+  },
+  {
+   "text": "enam",
+   "start": 80.08,
+   "end": 80.44
+  },
+  {
+   "text": "belas",
+   "start": 80.44,
+   "end": 80.44
+  },
+  {
+   "text": "miliar",
+   "start": 80.44,
+   "end": 80.74
+  },
+  {
+   "text": "rupiah.",
+   "start": 80.74,
+   "end": 81.04
+  },
+  {
+   "text": "Harganya?",
+   "start": 81.56,
+   "end": 82.04
+  },
+  {
+   "text": "Justru",
+   "start": 82.36,
+   "end": 82.64
+  },
+  {
+   "text": "jatuh",
+   "start": 82.64,
+   "end": 83.06
+  },
+  {
+   "text": "lagi",
+   "start": 83.06,
+   "end": 83.2
+  },
+  {
+   "text": "delapan",
+   "start": 83.2,
+   "end": 83.42
+  },
+  {
+   "text": "persen",
+   "start": 83.42,
+   "end": 83.72
+  },
+  {
+   "text": "hari",
+   "start": 83.72,
+   "end": 83.94
+  },
+  {
+   "text": "itu.",
+   "start": 83.94,
+   "end": 84.22
+  },
+  {
+   "text": "Di",
+   "start": 84.68,
+   "end": 84.86
+  },
+  {
+   "text": "Jejak",
+   "start": 84.86,
+   "end": 85.12
+  },
+  {
+   "text": "Tape,",
+   "start": 85.12,
+   "end": 85.48
+  },
+  {
+   "text": "sinyal",
+   "start": 85.74,
+   "end": 85.96
+  },
+  {
+   "text": "pemain",
+   "start": 85.96,
+   "end": 86.22
+  },
+  {
+   "text": "besar",
+   "start": 86.22,
+   "end": 86.46
+  },
+  {
+   "text": "berantakan:",
+   "start": 86.46,
+   "end": 87.0
+  },
+  {
+   "text": "distribusi",
+   "start": 87.46,
+   "end": 87.86
+  },
+  {
+   "text": "muncul",
+   "start": 87.86,
+   "end": 88.1
+  },
+  {
+   "text": "berulang,",
+   "start": 88.1,
+   "end": 88.56
+  },
+  {
+   "text": "diselingi",
+   "start": 88.84,
+   "end": 89.22
+  },
+  {
+   "text": "netral",
+   "start": 89.22,
+   "end": 89.48
+  },
+  {
+   "text": "dan",
+   "start": 89.48,
+   "end": 89.68
+  },
+  {
+   "text": "satu",
+   "start": 89.68,
+   "end": 89.98
+  },
+  {
+   "text": "hari",
+   "start": 89.98,
+   "end": 90.22
+  },
+  {
+   "text": "akumulasi.",
+   "start": 90.22,
+   "end": 90.72
+  },
+  {
+   "text": "Pada",
+   "start": 90.72,
+   "end": 91.36
+  },
+  {
+   "text": "empat",
+   "start": 91.36,
+   "end": 91.54
+  },
+  {
+   "text": "Desember,",
+   "start": 91.54,
+   "end": 91.9
+  },
+  {
+   "text": "penjual",
+   "start": 92.26,
+   "end": 92.5
+  },
+  {
+   "text": "terbesar",
+   "start": 92.5,
+   "end": 92.88
+  },
+  {
+   "text": "melepas",
+   "start": 92.88,
+   "end": 93.14
+  },
+  {
+   "text": "hampir",
+   "start": 93.14,
+   "end": 93.56
+  },
+  {
+   "text": "dua",
+   "start": 93.56,
+   "end": 93.74
+  },
+  {
+   "text": "miliar",
+   "start": 93.74,
+   "end": 93.96
+  },
+  {
+   "text": "rupiah,",
+   "start": 93.96,
+   "end": 94.28
+  },
+  {
+   "text": "sementara",
+   "start": 94.66,
+   "end": 94.9
+  },
+  {
+   "text": "pembeli",
+   "start": 94.9,
+   "end": 95.18
+  },
+  {
+   "text": "terbesar",
+   "start": 95.18,
+   "end": 95.56
+  },
+  {
+   "text": "menyerap",
+   "start": 95.56,
+   "end": 95.88
+  },
+  {
+   "text": "lebih",
+   "start": 95.88,
+   "end": 96.04
+  },
+  {
+   "text": "dari",
+   "start": 96.04,
+   "end": 96.24
+  },
+  {
+   "text": "dua",
+   "start": 96.24,
+   "end": 96.46
+  },
+  {
+   "text": "miliar.",
+   "start": 96.46,
+   "end": 96.76
+  },
+  {
+   "text": "Kerumunan",
+   "start": 97.2,
+   "end": 97.56
+  },
+  {
+   "text": "bertarung",
+   "start": 97.56,
+   "end": 98.04
+  },
+  {
+   "text": "melawan",
+   "start": 98.04,
+   "end": 98.3
+  },
+  {
+   "text": "kerumunan.",
+   "start": 98.3,
+   "end": 98.84
+  },
+  {
+   "text": "Tidak",
+   "start": 99.18,
+   "end": 99.36
+  },
+  {
+   "text": "ada",
+   "start": 99.36,
+   "end": 99.52
+  },
+  {
+   "text": "satu",
+   "start": 99.52,
+   "end": 99.7
+  },
+  {
+   "text": "dalang",
+   "start": 99.7,
+   "end": 99.98
+  },
+  {
+   "text": "rapi",
+   "start": 99.98,
+   "end": 100.24
+  },
+  {
+   "text": "di",
+   "start": 100.24,
+   "end": 100.34
+  },
+  {
+   "text": "balik",
+   "start": 100.34,
+   "end": 100.54
+  },
+  {
+   "text": "kejatuhan",
+   "start": 100.54,
+   "end": 100.66
+  },
+  {
+   "text": "ini.",
+   "start": 100.88,
+   "end": 101.14
+  },
+  {
+   "text": "Inilah",
+   "start": 101.64,
+   "end": 101.8
+  },
+  {
+   "text": "jebakan",
+   "start": 101.96,
+   "end": 102.28
+  },
+  {
+   "text": "mental",
+   "start": 102.28,
+   "end": 102.62
+  },
+  {
+   "text": "accounting:",
+   "start": 102.62,
+   "end": 103.06
+  },
+  {
+   "text": "otak",
+   "start": 103.46,
+   "end": 103.66
+  },
+  {
+   "text": "kita",
+   "start": 103.66,
+   "end": 103.86
+  },
+  {
+   "text": "memperlakukan",
+   "start": 103.86,
+   "end": 104.38
+  },
+  {
+   "text": "saham",
+   "start": 104.38,
+   "end": 104.68
+  },
+  {
+   "text": "gratisan",
+   "start": 104.68,
+   "end": 105.0
+  },
+  {
+   "text": "sebagai",
+   "start": 105.0,
+   "end": 105.32
+  },
+  {
+   "text": "uang",
+   "start": 105.32,
+   "end": 105.64
+  },
+  {
+   "text": "rumah",
+   "start": 105.64,
+   "end": 105.78
+  },
+  {
+   "text": "judi,",
+   "start": 105.78,
+   "end": 106.14
+  },
+  {
+   "text": "boleh",
+   "start": 106.44,
+   "end": 106.6
+  },
+  {
+   "text": "hilang,",
+   "start": 106.6,
+   "end": 106.96
+  },
+  {
+   "text": "bukan",
+   "start": 107.22,
+   "end": 107.4
+  },
+  {
+   "text": "uang",
+   "start": 107.4,
+   "end": 107.64
+  },
+  {
+   "text": "sungguhan.",
+   "start": 107.64,
+   "end": 108.06
+  },
+  {
+   "text": "Padahal",
+   "start": 108.42,
+   "end": 108.6
+  },
+  {
+   "text": "rupiah",
+   "start": 108.76,
+   "end": 109.08
+  },
+  {
+   "text": "dari",
+   "start": 109.08,
+   "end": 109.22
+  },
+  {
+   "text": "saham",
+   "start": 109.22,
+   "end": 109.48
+  },
+  {
+   "text": "bonus",
+   "start": 109.48,
+   "end": 109.66
+  },
+  {
+   "text": "sama",
+   "start": 109.66,
+   "end": 109.92
+  },
+  {
+   "text": "berharganya",
+   "start": 109.92,
+   "end": 110.36
+  },
+  {
+   "text": "dengan",
+   "start": 110.36,
+   "end": 110.56
+  },
+  {
+   "text": "rupiah",
+   "start": 110.56,
+   "end": 110.84
+  },
+  {
+   "text": "yang",
+   "start": 110.84,
+   "end": 111.02
+  },
+  {
+   "text": "kamu",
+   "start": 111.02,
+   "end": 111.22
+  },
+  {
+   "text": "beli",
+   "start": 111.22,
+   "end": 111.42
+  },
+  {
+   "text": "memakai",
+   "start": 111.42,
+   "end": 111.74
+  },
+  {
+   "text": "gajimu",
+   "start": 111.74,
+   "end": 112.0
+  },
+  {
+   "text": "sendiri.",
+   "start": 112.0,
+   "end": 112.36
+  },
+  {
+   "text": "Bonus",
+   "start": 112.86,
+   "end": 113.02
+  },
+  {
+   "text": "tidak",
+   "start": 113.02,
+   "end": 113.32
+  },
+  {
+   "text": "menambah",
+   "start": 113.32,
+   "end": 113.66
+  },
+  {
+   "text": "nilai.",
+   "start": 113.66,
+   "end": 113.96
+  },
+  {
+   "text": "Ia",
+   "start": 114.3,
+   "end": 114.44
+  },
+  {
+   "text": "hanya",
+   "start": 114.44,
+   "end": 114.6
+  },
+  {
+   "text": "menambah",
+   "start": 114.6,
+   "end": 114.88
+  },
+  {
+   "text": "jumlah",
+   "start": 114.88,
+   "end": 115.12
+  },
+  {
+   "text": "lembar,",
+   "start": 115.12,
+   "end": 115.38
+  },
+  {
+   "text": "dan",
+   "start": 115.38,
+   "end": 115.6
+  },
+  {
+   "text": "rasa",
+   "start": 115.6,
+   "end": 115.84
+  },
+  {
+   "text": "aman",
+   "start": 115.84,
+   "end": 116.04
+  },
+  {
+   "text": "palsu.",
+   "start": 116.04,
+   "end": 116.46
+  },
+  {
+   "text": "Kalau",
+   "start": 116.46,
+   "end": 116.98
+  },
+  {
+   "text": "kamu",
+   "start": 116.98,
+   "end": 117.18
+  },
+  {
+   "text": "tidak",
+   "start": 117.18,
+   "end": 117.36
+  },
+  {
+   "text": "mau",
+   "start": 117.36,
+   "end": 117.5
+  },
+  {
+   "text": "membeli",
+   "start": 117.5,
+   "end": 117.74
+  },
+  {
+   "text": "sebuah",
+   "start": 117.74,
+   "end": 117.98
+  },
+  {
+   "text": "saham",
+   "start": 117.98,
+   "end": 118.18
+  },
+  {
+   "text": "dengan",
+   "start": 118.18,
+   "end": 118.38
+  },
+  {
+   "text": "uangmu",
+   "start": 118.38,
+   "end": 118.56
+  },
+  {
+   "text": "sendiri,",
+   "start": 118.56,
+   "end": 118.98
+  },
+  {
+   "text": "jangan",
+   "start": 119.36,
+   "end": 119.46
+  },
+  {
+   "text": "tahan",
+   "start": 119.46,
+   "end": 119.7
+  },
+  {
+   "text": "saham",
+   "start": 119.7,
+   "end": 119.94
+  },
+  {
+   "text": "gratisannya",
+   "start": 119.94,
+   "end": 120.4
+  },
+  {
+   "text": "hanya",
+   "start": 120.4,
+   "end": 120.64
+  },
+  {
+   "text": "karena",
+   "start": 120.64,
+   "end": 120.88
+  },
+  {
+   "text": "terasa",
+   "start": 120.88,
+   "end": 121.14
+  },
+  {
+   "text": "gratis.",
+   "start": 121.14,
+   "end": 121.54
+  },
+  {
+   "text": "Kalau",
+   "start": 121.86,
+   "end": 122.04
+  },
+  {
+   "text": "video",
+   "start": 122.04,
+   "end": 122.24
+  },
+  {
+   "text": "ini",
+   "start": 122.24,
+   "end": 122.38
+  },
+  {
+   "text": "bermanfaat,",
+   "start": 122.38,
+   "end": 122.86
+  },
+  {
+   "text": "follow",
+   "start": 122.92,
+   "end": 123.02
+  },
+  {
+   "text": "akun",
+   "start": 123.02,
+   "end": 123.22
+  },
+  {
+   "text": "ini",
+   "start": 123.22,
+   "end": 123.42
+  },
+  {
+   "text": "dan",
+   "start": 123.42,
+   "end": 123.56
+  },
+  {
+   "text": "bagikan",
+   "start": 123.56,
+   "end": 123.88
+  },
+  {
+   "text": "ke",
+   "start": 123.88,
+   "end": 124.02
+  },
+  {
+   "text": "temanmu.",
+   "start": 124.02,
+   "end": 124.34
+  }
+ ]
+}
