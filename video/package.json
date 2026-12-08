@@ -9,7 +9,7 @@
   "description": "Perakit video Shorts Wealthnest IDN — Remotion (editor utama)",
   "devDependencies": {
     "@types/react": "^18.3.3",
-    "typescript": "^5.6.0"
+    "typescript": "^7.0.2"
   },
   "name": "wealthnest-video",
   "private": true,
