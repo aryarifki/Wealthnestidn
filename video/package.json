@@ -3,7 +3,7 @@
     "@remotion/cli": "^4.0.549",
     "@remotion/media-utils": "^4.0.549",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "react-dom": "^19.3.1",
     "remotion": "^4.0.549"
   },
   "description": "Perakit video Shorts Wealthnest IDN — Remotion (editor utama)",
