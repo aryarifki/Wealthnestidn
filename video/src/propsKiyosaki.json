@@ -1,0 +1,1529 @@
+{
+ "duration": 120.751,
+ "sentences": [
+  {
+   "text": "Robert Kiyosaki berutang satu koma dua miliar dolar, sekitar sembilan belas triliun rupiah.",
+   "start": 0.0,
+   "end": 5.98,
+   "words": [
+    {
+     "text": "Robert",
+     "start": 0.0,
+     "end": 0.54
+    },
+    {
+     "text": "Kiyosaki",
+     "start": 0.54,
+     "end": 1.22
+    },
+    {
+     "text": "berutang",
+     "start": 1.22,
+     "end": 1.82
+    },
+    {
+     "text": "satu",
+     "start": 1.82,
+     "end": 2.24
+    },
+    {
+     "text": "koma",
+     "start": 2.24,
+     "end": 2.98
+    },
+    {
+     "text": "dua",
+     "start": 2.98,
+     "end": 3.03
+    },
+    {
+     "text": "miliar",
+     "start": 2.98,
+     "end": 3.32
+    },
+    {
+     "text": "dolar,",
+     "start": 3.32,
+     "end": 3.78
+    },
+    {
+     "text": "sekitar",
+     "start": 4.04,
+     "end": 4.34
+    },
+    {
+     "text": "sembilan",
+     "start": 4.34,
+     "end": 4.96
+    },
+    {
+     "text": "belas",
+     "start": 4.96,
+     "end": 5.54
+    },
+    {
+     "text": "triliun",
+     "start": 5.54,
+     "end": 5.59
+    },
+    {
+     "text": "rupiah.",
+     "start": 5.54,
+     "end": 5.98
+    }
+   ]
+  },
+  {
+   "text": "Dia tidak malu. Dia justru menyuruh kita ikut berutang ke bank.",
+   "start": 6.4,
+   "end": 10.7,
+   "words": [
+    {
+     "text": "Dia",
+     "start": 6.4,
+     "end": 6.58
+    },
+    {
+     "text": "tidak",
+     "start": 6.58,
+     "end": 6.84
+    },
+    {
+     "text": "malu.",
+     "start": 6.84,
+     "end": 7.26
+    },
+    {
+     "text": "Dia",
+     "start": 7.66,
+     "end": 7.86
+    },
+    {
+     "text": "justru",
+     "start": 7.86,
+     "end": 8.24
+    },
+    {
+     "text": "menyuruh",
+     "start": 8.24,
+     "end": 8.6
+    },
+    {
+     "text": "kita",
+     "start": 8.6,
+     "end": 8.92
+    },
+    {
+     "text": "ikut",
+     "start": 8.92,
+     "end": 9.34
+    },
+    {
+     "text": "berutang",
+     "start": 9.34,
+     "end": 9.94
+    },
+    {
+     "text": "ke",
+     "start": 9.94,
+     "end": 10.3
+    },
+    {
+     "text": "bank.",
+     "start": 10.3,
+     "end": 10.7
+    }
+   ]
+  },
+  {
+   "text": "Menyesatkan, atau jenius? Tergantung satu hal yang jarang dibahas.",
+   "start": 11.2,
+   "end": 15.48,
+   "words": [
+    {
+     "text": "Menyesatkan,",
+     "start": 11.2,
+     "end": 11.78
+    },
+    {
+     "text": "atau",
+     "start": 11.78,
+     "end": 12.38
+    },
+    {
+     "text": "jenius?",
+     "start": 12.38,
+     "end": 12.72
+    },
+    {
+     "text": "Tergantung",
+     "start": 13.2,
+     "end": 13.66
+    },
+    {
+     "text": "satu",
+     "start": 13.66,
+     "end": 14.02
+    },
+    {
+     "text": "hal",
+     "start": 14.02,
+     "end": 14.28
+    },
+    {
+     "text": "yang",
+     "start": 14.28,
+     "end": 14.52
+    },
+    {
+     "text": "jarang",
+     "start": 14.52,
+     "end": 14.9
+    },
+    {
+     "text": "dibahas.",
+     "start": 14.9,
+     "end": 15.48
+    }
+   ]
+  },
+  {
+   "text": "Ia penulis Rich Dad Poor Dad, salah satu buku keuangan pribadi terlaris sepanjang masa.",
+   "start": 15.76,
+   "end": 20.9,
+   "words": [
+    {
+     "text": "Ia",
+     "start": 15.76,
+     "end": 15.96
+    },
+    {
+     "text": "penulis",
+     "start": 15.96,
+     "end": 16.46
+    },
+    {
+     "text": "Rich",
+     "start": 16.46,
+     "end": 16.86
+    },
+    {
+     "text": "Dad",
+     "start": 16.86,
+     "end": 17.04
+    },
+    {
+     "text": "Poor",
+     "start": 17.04,
+     "end": 17.34
+    },
+    {
+     "text": "Dad,",
+     "start": 17.34,
+     "end": 17.62
+    },
+    {
+     "text": "salah",
+     "start": 17.96,
+     "end": 18.08
+    },
+    {
+     "text": "satu",
+     "start": 18.08,
+     "end": 18.4
+    },
+    {
+     "text": "buku",
+     "start": 18.4,
+     "end": 18.7
+    },
+    {
+     "text": "keuangan",
+     "start": 18.7,
+     "end": 19.1
+    },
+    {
+     "text": "pribadi",
+     "start": 19.1,
+     "end": 19.62
+    },
+    {
+     "text": "terlaris",
+     "start": 19.62,
+     "end": 20.2
+    },
+    {
+     "text": "sepanjang",
+     "start": 20.2,
+     "end": 20.64
+    },
+    {
+     "text": "masa.",
+     "start": 20.64,
+     "end": 20.9
+    }
+   ]
+  },
+  {
+   "text": "Utangnya bukan utang kartu kredit, bukan utang konsumtif.",
+   "start": 21.86,
+   "end": 25.14,
+   "words": [
+    {
+     "text": "Utangnya",
+     "start": 21.86,
+     "end": 22.32
+    },
+    {
+     "text": "bukan",
+     "start": 22.32,
+     "end": 22.54
+    },
+    {
+     "text": "utang",
+     "start": 22.54,
+     "end": 22.86
+    },
+    {
+     "text": "kartu",
+     "start": 22.86,
+     "end": 23.16
+    },
+    {
+     "text": "kredit,",
+     "start": 23.16,
+     "end": 23.52
+    },
+    {
+     "text": "bukan",
+     "start": 23.86,
+     "end": 24.06
+    },
+    {
+     "text": "utang",
+     "start": 24.06,
+     "end": 24.48
+    },
+    {
+     "text": "konsumtif.",
+     "start": 24.48,
+     "end": 25.14
+    }
+   ]
+  },
+  {
+   "text": "Utang itu menempel pada seribu lima ratus unit apartemen milik bersama mitranya.",
+   "start": 25.36,
+   "end": 29.76,
+   "words": [
+    {
+     "text": "Utang",
+     "start": 25.36,
+     "end": 25.6
+    },
+    {
+     "text": "itu",
+     "start": 25.6,
+     "end": 25.84
+    },
+    {
+     "text": "menempel",
+     "start": 25.84,
+     "end": 26.36
+    },
+    {
+     "text": "pada",
+     "start": 26.36,
+     "end": 26.6
+    },
+    {
+     "text": "seribu",
+     "start": 26.6,
+     "end": 27.24
+    },
+    {
+     "text": "lima",
+     "start": 27.24,
+     "end": 27.29
+    },
+    {
+     "text": "ratus",
+     "start": 27.24,
+     "end": 27.29
+    },
+    {
+     "text": "unit",
+     "start": 27.24,
+     "end": 27.88
+    },
+    {
+     "text": "apartemen",
+     "start": 27.88,
+     "end": 28.2
+    },
+    {
+     "text": "milik",
+     "start": 28.5,
+     "end": 28.82
+    },
+    {
+     "text": "bersama",
+     "start": 28.82,
+     "end": 29.24
+    },
+    {
+     "text": "mitranya.",
+     "start": 29.24,
+     "end": 29.76
+    }
+   ]
+  },
+  {
+   "text": "Setiap properti dalam perusahaan terpisah, cicilannya dibayar uang sewa penyewa.",
+   "start": 29.76,
+   "end": 34.68,
+   "words": [
+    {
+     "text": "Setiap",
+     "start": 29.76,
+     "end": 30.56
+    },
+    {
+     "text": "properti",
+     "start": 30.56,
+     "end": 31.02
+    },
+    {
+     "text": "dalam",
+     "start": 31.02,
+     "end": 31.2
+    },
+    {
+     "text": "perusahaan",
+     "start": 31.2,
+     "end": 31.88
+    },
+    {
+     "text": "terpisah,",
+     "start": 31.88,
+     "end": 32.38
+    },
+    {
+     "text": "cicilannya",
+     "start": 32.76,
+     "end": 33.2
+    },
+    {
+     "text": "dibayar",
+     "start": 33.2,
+     "end": 33.66
+    },
+    {
+     "text": "uang",
+     "start": 33.66,
+     "end": 33.96
+    },
+    {
+     "text": "sewa",
+     "start": 33.96,
+     "end": 34.22
+    },
+    {
+     "text": "penyewa.",
+     "start": 34.22,
+     "end": 34.68
+    }
+   ]
+  },
+  {
+   "text": "Dalam bahasanya, ini utang baik: membeli aset, bukan gaya hidup.",
+   "start": 35.04,
+   "end": 39.3,
+   "words": [
+    {
+     "text": "Dalam",
+     "start": 35.04,
+     "end": 35.3
+    },
+    {
+     "text": "bahasanya,",
+     "start": 35.3,
+     "end": 35.8
+    },
+    {
+     "text": "ini",
+     "start": 36.16,
+     "end": 36.34
+    },
+    {
+     "text": "utang",
+     "start": 36.34,
+     "end": 36.7
+    },
+    {
+     "text": "baik:",
+     "start": 36.7,
+     "end": 36.98
+    },
+    {
+     "text": "membeli",
+     "start": 37.42,
+     "end": 37.74
+    },
+    {
+     "text": "aset,",
+     "start": 37.74,
+     "end": 38.14
+    },
+    {
+     "text": "bukan",
+     "start": 38.4,
+     "end": 38.62
+    },
+    {
+     "text": "gaya",
+     "start": 38.62,
+     "end": 38.96
+    },
+    {
+     "text": "hidup.",
+     "start": 38.96,
+     "end": 39.3
+    }
+   ]
+  },
+  {
+   "text": "Dia meminjam lagi dari kenaikan nilai propertinya, karena pinjaman bukan penghasilan kena pajak.",
+   "start": 39.64,
+   "end": 45.0,
+   "words": [
+    {
+     "text": "Dia",
+     "start": 39.64,
+     "end": 39.8
+    },
+    {
+     "text": "meminjam",
+     "start": 39.8,
+     "end": 40.24
+    },
+    {
+     "text": "lagi",
+     "start": 40.24,
+     "end": 40.56
+    },
+    {
+     "text": "dari",
+     "start": 40.56,
+     "end": 40.8
+    },
+    {
+     "text": "kenaikan",
+     "start": 40.8,
+     "end": 41.02
+    },
+    {
+     "text": "nilai",
+     "start": 41.24,
+     "end": 41.46
+    },
+    {
+     "text": "propertinya,",
+     "start": 41.46,
+     "end": 42.14
+    },
+    {
+     "text": "karena",
+     "start": 42.44,
+     "end": 42.66
+    },
+    {
+     "text": "pinjaman",
+     "start": 42.66,
+     "end": 43.18
+    },
+    {
+     "text": "bukan",
+     "start": 43.18,
+     "end": 43.5
+    },
+    {
+     "text": "penghasilan",
+     "start": 43.5,
+     "end": 44.04
+    },
+    {
+     "text": "kena",
+     "start": 44.04,
+     "end": 44.66
+    },
+    {
+     "text": "pajak.",
+     "start": 44.66,
+     "end": 45.0
+    }
+   ]
+  },
+  {
+   "text": "Tapi tunggu. Siapa yang sebenarnya menanggungnya?",
+   "start": 45.5,
+   "end": 48.16,
+   "words": [
+    {
+     "text": "Tapi",
+     "start": 45.5,
+     "end": 45.74
+    },
+    {
+     "text": "tunggu.",
+     "start": 45.74,
+     "end": 46.18
+    },
+    {
+     "text": "Siapa",
+     "start": 46.56,
+     "end": 46.9
+    },
+    {
+     "text": "yang",
+     "start": 46.9,
+     "end": 47.08
+    },
+    {
+     "text": "sebenarnya",
+     "start": 47.08,
+     "end": 47.52
+    },
+    {
+     "text": "menanggungnya?",
+     "start": 47.52,
+     "end": 48.16
+    }
+   ]
+  },
+  {
+   "text": "Kim Kiyosaki, mantan istri sekaligus mitra bisnisnya, meluruskan: itu utang entitas dan kemitraan, bukan utang pribadi.",
+   "start": 48.56,
+   "end": 55.76,
+   "words": [
+    {
+     "text": "Kim",
+     "start": 48.56,
+     "end": 48.72
+    },
+    {
+     "text": "Kiyosaki,",
+     "start": 48.72,
+     "end": 49.3
+    },
+    {
+     "text": "mantan",
+     "start": 49.3,
+     "end": 49.78
+    },
+    {
+     "text": "istri",
+     "start": 49.78,
+     "end": 50.16
+    },
+    {
+     "text": "sekaligus",
+     "start": 50.16,
+     "end": 50.66
+    },
+    {
+     "text": "mitra",
+     "start": 50.66,
+     "end": 51.02
+    },
+    {
+     "text": "bisnisnya,",
+     "start": 51.02,
+     "end": 51.62
+    },
+    {
+     "text": "meluruskan:",
+     "start": 51.62,
+     "end": 52.26
+    },
+    {
+     "text": "itu",
+     "start": 52.54,
+     "end": 52.8
+    },
+    {
+     "text": "utang",
+     "start": 52.8,
+     "end": 53.16
+    },
+    {
+     "text": "entitas",
+     "start": 53.16,
+     "end": 53.6
+    },
+    {
+     "text": "dan",
+     "start": 53.6,
+     "end": 53.82
+    },
+    {
+     "text": "kemitraan,",
+     "start": 53.82,
+     "end": 54.5
+    },
+    {
+     "text": "bukan",
+     "start": 54.7,
+     "end": 54.9
+    },
+    {
+     "text": "utang",
+     "start": 54.9,
+     "end": 55.34
+    },
+    {
+     "text": "pribadi.",
+     "start": 55.34,
+     "end": 55.76
+    }
+   ]
+  },
+  {
+   "text": "Porsi pribadinya? Hanya tiga puluh sampai enam puluh juta dolar.",
+   "start": 56.14,
+   "end": 59.72,
+   "words": [
+    {
+     "text": "Porsi",
+     "start": 56.14,
+     "end": 56.44
+    },
+    {
+     "text": "pribadinya?",
+     "start": 56.44,
+     "end": 56.8
+    },
+    {
+     "text": "Hanya",
+     "start": 57.02,
+     "end": 57.54
+    },
+    {
+     "text": "tiga",
+     "start": 57.54,
+     "end": 57.96
+    },
+    {
+     "text": "puluh",
+     "start": 57.96,
+     "end": 58.01
+    },
+    {
+     "text": "sampai",
+     "start": 57.96,
+     "end": 58.46
+    },
+    {
+     "text": "enam",
+     "start": 58.46,
+     "end": 58.88
+    },
+    {
+     "text": "puluh",
+     "start": 58.88,
+     "end": 58.93
+    },
+    {
+     "text": "juta",
+     "start": 58.88,
+     "end": 59.3
+    },
+    {
+     "text": "dolar.",
+     "start": 59.3,
+     "end": 59.72
+    }
+   ]
+  },
+  {
+   "text": "Dia sendiri memperingatkan: jangan lakukan apa yang saya lakukan, tanpa pendidikan finansial.",
+   "start": 59.72,
+   "end": 65.16,
+   "words": [
+    {
+     "text": "Dia",
+     "start": 59.72,
+     "end": 60.16
+    },
+    {
+     "text": "sendiri",
+     "start": 60.16,
+     "end": 60.5
+    },
+    {
+     "text": "memperingatkan:",
+     "start": 60.5,
+     "end": 61.28
+    },
+    {
+     "text": "jangan",
+     "start": 61.54,
+     "end": 61.76
+    },
+    {
+     "text": "lakukan",
+     "start": 61.76,
+     "end": 62.08
+    },
+    {
+     "text": "apa",
+     "start": 62.08,
+     "end": 62.52
+    },
+    {
+     "text": "yang",
+     "start": 62.52,
+     "end": 62.72
+    },
+    {
+     "text": "saya",
+     "start": 62.72,
+     "end": 62.92
+    },
+    {
+     "text": "lakukan,",
+     "start": 62.92,
+     "end": 63.26
+    },
+    {
+     "text": "tanpa",
+     "start": 63.26,
+     "end": 63.96
+    },
+    {
+     "text": "pendidikan",
+     "start": 63.96,
+     "end": 64.42
+    },
+    {
+     "text": "finansial.",
+     "start": 64.42,
+     "end": 65.16
+    }
+   ]
+  },
+  {
+   "text": "Perisai itu pernah diuji: tahun dua ribu dua belas, perusahaannya Rich Global bangkrut setelah kalah gugatan dua puluh tiga koma tujuh juta dolar.",
+   "start": 65.98,
+   "end": 74.12,
+   "words": [
+    {
+     "text": "Perisai",
+     "start": 65.98,
+     "end": 66.3
+    },
+    {
+     "text": "itu",
+     "start": 66.3,
+     "end": 66.52
+    },
+    {
+     "text": "pernah",
+     "start": 66.52,
+     "end": 66.76
+    },
+    {
+     "text": "diuji:",
+     "start": 66.76,
+     "end": 66.92
+    },
+    {
+     "text": "tahun",
+     "start": 67.56,
+     "end": 67.78
+    },
+    {
+     "text": "dua",
+     "start": 67.78,
+     "end": 68.54
+    },
+    {
+     "text": "ribu",
+     "start": 68.54,
+     "end": 68.86
+    },
+    {
+     "text": "dua",
+     "start": 68.54,
+     "end": 68.86
+    },
+    {
+     "text": "belas,",
+     "start": 68.54,
+     "end": 68.86
+    },
+    {
+     "text": "perusahaannya",
+     "start": 68.86,
+     "end": 69.46
+    },
+    {
+     "text": "Rich",
+     "start": 69.46,
+     "end": 69.78
+    },
+    {
+     "text": "Global",
+     "start": 69.78,
+     "end": 70.1
+    },
+    {
+     "text": "bangkrut",
+     "start": 70.1,
+     "end": 70.7
+    },
+    {
+     "text": "setelah",
+     "start": 71.0,
+     "end": 71.3
+    },
+    {
+     "text": "kalah",
+     "start": 71.3,
+     "end": 71.6
+    },
+    {
+     "text": "gugatan",
+     "start": 71.6,
+     "end": 71.94
+    },
+    {
+     "text": "dua",
+     "start": 71.94,
+     "end": 72.56
+    },
+    {
+     "text": "puluh",
+     "start": 72.56,
+     "end": 73.42
+    },
+    {
+     "text": "tiga",
+     "start": 73.42,
+     "end": 73.47
+    },
+    {
+     "text": "koma",
+     "start": 73.42,
+     "end": 73.47
+    },
+    {
+     "text": "tujuh",
+     "start": 73.42,
+     "end": 73.47
+    },
+    {
+     "text": "juta",
+     "start": 73.42,
+     "end": 73.76
+    },
+    {
+     "text": "dolar.",
+     "start": 73.76,
+     "end": 74.12
+    }
+   ]
+  },
+  {
+   "text": "Yang bangkrut perusahaannya. Orangnya tetap berdiri, karena risikonya diparkir di badan hukum.",
+   "start": 74.34,
+   "end": 79.4,
+   "words": [
+    {
+     "text": "Yang",
+     "start": 74.34,
+     "end": 74.52
+    },
+    {
+     "text": "bangkrut",
+     "start": 74.52,
+     "end": 74.9
+    },
+    {
+     "text": "perusahaannya.",
+     "start": 74.9,
+     "end": 75.64
+    },
+    {
+     "text": "Orangnya",
+     "start": 76.0,
+     "end": 76.38
+    },
+    {
+     "text": "tetap",
+     "start": 76.38,
+     "end": 76.62
+    },
+    {
+     "text": "berdiri,",
+     "start": 76.62,
+     "end": 77.1
+    },
+    {
+     "text": "karena",
+     "start": 77.4,
+     "end": 77.6
+    },
+    {
+     "text": "risikonya",
+     "start": 77.6,
+     "end": 78.12
+    },
+    {
+     "text": "diparkir",
+     "start": 78.12,
+     "end": 78.68
+    },
+    {
+     "text": "di",
+     "start": 78.68,
+     "end": 78.82
+    },
+    {
+     "text": "badan",
+     "start": 78.82,
+     "end": 79.06
+    },
+    {
+     "text": "hukum.",
+     "start": 79.06,
+     "end": 79.4
+    }
+   ]
+  },
+  {
+   "text": "Jadi dia jenius? Untuk posisinya, ya: aset menghasilkan, arus kas menanggung, risiko terkurung di perusahaan.",
+   "start": 80.3,
+   "end": 87.28,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 80.3,
+     "end": 80.52
+    },
+    {
+     "text": "dia",
+     "start": 80.52,
+     "end": 80.82
+    },
+    {
+     "text": "jenius?",
+     "start": 80.82,
+     "end": 81.28
+    },
+    {
+     "text": "Untuk",
+     "start": 81.28,
+     "end": 81.78
+    },
+    {
+     "text": "posisinya,",
+     "start": 81.78,
+     "end": 82.36
+    },
+    {
+     "text": "ya:",
+     "start": 82.36,
+     "end": 82.66
+    },
+    {
+     "text": "aset",
+     "start": 83.06,
+     "end": 83.3
+    },
+    {
+     "text": "menghasilkan,",
+     "start": 83.3,
+     "end": 83.88
+    },
+    {
+     "text": "arus",
+     "start": 84.28,
+     "end": 84.68
+    },
+    {
+     "text": "kas",
+     "start": 84.68,
+     "end": 84.73
+    },
+    {
+     "text": "menanggung,",
+     "start": 84.68,
+     "end": 85.22
+    },
+    {
+     "text": "risiko",
+     "start": 85.64,
+     "end": 85.96
+    },
+    {
+     "text": "terkurung",
+     "start": 85.96,
+     "end": 86.5
+    },
+    {
+     "text": "di",
+     "start": 86.5,
+     "end": 86.58
+    },
+    {
+     "text": "perusahaan.",
+     "start": 86.58,
+     "end": 87.28
+    }
+   ]
+  },
+  {
+   "text": "Apakah nasihatnya menyesatkan? Ditiru mentah-mentah tanpa mesin itu, ya juga.",
+   "start": 87.48,
+   "end": 91.6,
+   "words": [
+    {
+     "text": "Apakah",
+     "start": 87.48,
+     "end": 87.78
+    },
+    {
+     "text": "nasihatnya",
+     "start": 87.78,
+     "end": 88.4
+    },
+    {
+     "text": "menyesatkan?",
+     "start": 88.4,
+     "end": 88.98
+    },
+    {
+     "text": "Ditiru",
+     "start": 88.98,
+     "end": 89.7
+    },
+    {
+     "text": "mentah-mentah",
+     "start": 89.7,
+     "end": 89.96
+    },
+    {
+     "text": "tanpa",
+     "start": 90.24,
+     "end": 90.56
+    },
+    {
+     "text": "mesin",
+     "start": 90.56,
+     "end": 90.84
+    },
+    {
+     "text": "itu,",
+     "start": 90.84,
+     "end": 91.14
+    },
+    {
+     "text": "ya",
+     "start": 91.14,
+     "end": 91.32
+    },
+    {
+     "text": "juga.",
+     "start": 91.32,
+     "end": 91.6
+    }
+   ]
+  },
+  {
+   "text": "Leverage itu setia: ia memperbesar hasil ke arah mana pun.",
+   "start": 92.56,
+   "end": 96.26,
+   "words": [
+    {
+     "text": "Leverage",
+     "start": 92.56,
+     "end": 92.98
+    },
+    {
+     "text": "itu",
+     "start": 92.98,
+     "end": 93.24
+    },
+    {
+     "text": "setia:",
+     "start": 93.24,
+     "end": 93.66
+    },
+    {
+     "text": "ia",
+     "start": 94.0,
+     "end": 94.2
+    },
+    {
+     "text": "memperbesar",
+     "start": 94.2,
+     "end": 94.68
+    },
+    {
+     "text": "hasil",
+     "start": 94.68,
+     "end": 95.06
+    },
+    {
+     "text": "ke",
+     "start": 95.06,
+     "end": 95.2
+    },
+    {
+     "text": "arah",
+     "start": 95.2,
+     "end": 95.5
+    },
+    {
+     "text": "mana",
+     "start": 95.5,
+     "end": 95.98
+    },
+    {
+     "text": "pun.",
+     "start": 95.98,
+     "end": 96.26
+    }
+   ]
+  },
+  {
+   "text": "Kalau asetmu mengalahkan bunga, utang membuatmu kaya lebih cepat.",
+   "start": 96.26,
+   "end": 99.82,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 96.26,
+     "end": 96.44
+    },
+    {
+     "text": "asetmu",
+     "start": 96.44,
+     "end": 96.8
+    },
+    {
+     "text": "mengalahkan",
+     "start": 96.96,
+     "end": 97.46
+    },
+    {
+     "text": "bunga,",
+     "start": 97.46,
+     "end": 97.8
+    },
+    {
+     "text": "utang",
+     "start": 98.18,
+     "end": 98.4
+    },
+    {
+     "text": "membuatmu",
+     "start": 98.4,
+     "end": 98.76
+    },
+    {
+     "text": "kaya",
+     "start": 98.76,
+     "end": 99.14
+    },
+    {
+     "text": "lebih",
+     "start": 99.14,
+     "end": 99.44
+    },
+    {
+     "text": "cepat.",
+     "start": 99.44,
+     "end": 99.82
+    }
+   ]
+  },
+  {
+   "text": "Kalau tidak, utang yang sama membuatmu miskin lebih cepat, dan bunganya tidak peduli pada ceritamu.",
+   "start": 100.1,
+   "end": 105.56,
+   "words": [
+    {
+     "text": "Kalau",
+     "start": 100.1,
+     "end": 100.3
+    },
+    {
+     "text": "tidak,",
+     "start": 100.3,
+     "end": 100.52
+    },
+    {
+     "text": "utang",
+     "start": 100.96,
+     "end": 101.22
+    },
+    {
+     "text": "yang",
+     "start": 101.22,
+     "end": 101.34
+    },
+    {
+     "text": "sama",
+     "start": 101.34,
+     "end": 101.54
+    },
+    {
+     "text": "membuatmu",
+     "start": 101.54,
+     "end": 102.02
+    },
+    {
+     "text": "miskin",
+     "start": 102.24,
+     "end": 102.56
+    },
+    {
+     "text": "lebih",
+     "start": 102.56,
+     "end": 102.82
+    },
+    {
+     "text": "cepat,",
+     "start": 102.82,
+     "end": 103.3
+    },
+    {
+     "text": "dan",
+     "start": 103.54,
+     "end": 103.62
+    },
+    {
+     "text": "bunganya",
+     "start": 103.62,
+     "end": 103.94
+    },
+    {
+     "text": "tidak",
+     "start": 104.1,
+     "end": 104.36
+    },
+    {
+     "text": "peduli",
+     "start": 104.36,
+     "end": 104.76
+    },
+    {
+     "text": "pada",
+     "start": 104.76,
+     "end": 105.02
+    },
+    {
+     "text": "ceritamu.",
+     "start": 105.02,
+     "end": 105.56
+    }
+   ]
+  },
+  {
+   "text": "Yang berbahaya bukan utangnya, tapi meniru utang seseorang tanpa meniru mesin yang membayar utang itu.",
+   "start": 106.38,
+   "end": 111.8,
+   "words": [
+    {
+     "text": "Yang",
+     "start": 106.38,
+     "end": 106.52
+    },
+    {
+     "text": "berbahaya",
+     "start": 106.52,
+     "end": 106.98
+    },
+    {
+     "text": "bukan",
+     "start": 106.98,
+     "end": 107.24
+    },
+    {
+     "text": "utangnya,",
+     "start": 107.24,
+     "end": 107.84
+    },
+    {
+     "text": "tapi",
+     "start": 108.16,
+     "end": 108.36
+    },
+    {
+     "text": "meniru",
+     "start": 108.36,
+     "end": 108.8
+    },
+    {
+     "text": "utang",
+     "start": 108.8,
+     "end": 109.06
+    },
+    {
+     "text": "seseorang",
+     "start": 109.06,
+     "end": 109.46
+    },
+    {
+     "text": "tanpa",
+     "start": 109.46,
+     "end": 109.94
+    },
+    {
+     "text": "meniru",
+     "start": 109.94,
+     "end": 110.34
+    },
+    {
+     "text": "mesin",
+     "start": 110.34,
+     "end": 110.6
+    },
+    {
+     "text": "yang",
+     "start": 110.6,
+     "end": 110.78
+    },
+    {
+     "text": "membayar",
+     "start": 110.78,
+     "end": 111.28
+    },
+    {
+     "text": "utang",
+     "start": 111.28,
+     "end": 111.56
+    },
+    {
+     "text": "itu.",
+     "start": 111.56,
+     "end": 111.8
+    }
+   ]
+  },
+  {
+   "text": "Simpan video ini sebelum tergoda berutang demi terlihat kaya, dan ikuti Wealthnest IDN untuk psikologi uang yang jujur, tanpa janji manis.",
+   "start": 112.7,
+   "end": 120.52,
+   "words": [
+    {
+     "text": "Simpan",
+     "start": 112.7,
+     "end": 112.96
+    },
+    {
+     "text": "video",
+     "start": 112.96,
+     "end": 113.26
+    },
+    {
+     "text": "ini",
+     "start": 113.26,
+     "end": 113.54
+    },
+    {
+     "text": "sebelum",
+     "start": 113.54,
+     "end": 113.88
+    },
+    {
+     "text": "tergoda",
+     "start": 113.88,
+     "end": 114.22
+    },
+    {
+     "text": "berutang",
+     "start": 114.22,
+     "end": 114.74
+    },
+    {
+     "text": "demi",
+     "start": 114.74,
+     "end": 114.96
+    },
+    {
+     "text": "terlihat",
+     "start": 114.96,
+     "end": 115.38
+    },
+    {
+     "text": "kaya,",
+     "start": 115.38,
+     "end": 115.68
+    },
+    {
+     "text": "dan",
+     "start": 116.06,
+     "end": 116.2
+    },
+    {
+     "text": "ikuti",
+     "start": 116.2,
+     "end": 116.52
+    },
+    {
+     "text": "Wealthnest",
+     "start": 116.52,
+     "end": 117.06
+    },
+    {
+     "text": "IDN",
+     "start": 117.06,
+     "end": 117.5
+    },
+    {
+     "text": "untuk",
+     "start": 117.5,
+     "end": 117.84
+    },
+    {
+     "text": "psikologi",
+     "start": 117.84,
+     "end": 118.38
+    },
+    {
+     "text": "uang",
+     "start": 118.38,
+     "end": 118.6
+    },
+    {
+     "text": "yang",
+     "start": 118.6,
+     "end": 118.8
+    },
+    {
+     "text": "jujur,",
+     "start": 118.8,
+     "end": 119.26
+    },
+    {
+     "text": "tanpa",
+     "start": 119.26,
+     "end": 119.76
+    },
+    {
+     "text": "janji",
+     "start": 119.76,
+     "end": 120.14
+    },
+    {
+     "text": "manis.",
+     "start": 120.14,
+     "end": 120.52
+    }
+   ]
+  }
+ ]
+}

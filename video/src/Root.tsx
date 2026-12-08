@@ -30,6 +30,10 @@ import { CoverProfA916, CoverVideo2, CoverVideo3, CoverVideo4 } from "./CoverV2"
 import { CoverPonzi } from "./CoverPonzi";
 import { CoverFutr } from "./CoverFutr";
 import { CoverOpini } from "./CoverOpini";
+import { CoverKiyosaki } from "./CoverKiyosaki";
+import { CoverHargaSaham } from "./CoverHargaSaham";
+import { CoverPortofolio } from "./CoverPortofolio";
+import { CoverRans } from "./CoverRans";
 import { Short2, SHORT2_FRAMES } from "./Short2";
 import { Short3, SHORT3_FRAMES } from "./Short3";
 import { Short4, SHORT4_FRAMES } from "./Short4";
@@ -49,6 +53,17 @@ import { VideoOpiniPilot, PILOT_FRAMES } from "./VideoOpiniPilot";
 import { VideoOpiniPilot2, PILOT2_FRAMES } from "./VideoOpiniPilot2";
 import { VideoOpiniPilot3, PILOT3_FRAMES } from "./VideoOpiniPilot3";
 import { VideoOpiniPilot4, PILOT4_FRAMES } from "./VideoOpiniPilot4";
+import { VideoKiyosaki, KIYOSAKI_FRAMES } from "./VideoKiyosaki";
+import { VideoHargaSaham, HARGA_FRAMES } from "./VideoHargaSaham";
+import { VideoPortofolio, PORTOFOLIO_FRAMES } from "./VideoPortofolio";
+import { VideoPortofolioV2, PORTOFOLIO_V2_FRAMES } from "./VideoPortofolioV2";
+import { VideoMenabung, MENABUNG_FRAMES } from "./VideoMenabung";
+import { VideoBBCA, BBCA_FRAMES } from "./VideoBBCA";
+import { CoverMenabung } from "./CoverMenabung";
+import { CoverMenabungFusi } from "./CoverMenabungFusi";
+import { CoverBBCA } from "./CoverBBCA";
+import { ContohF1, CONTOH_FRAMES } from "./ContohF1";
+import { VideoRans, RANS_FRAMES } from "./VideoRans";
 
 const FPS = 30;
 
@@ -95,6 +110,13 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverPonzi", component: CoverPonzi },
   { id: "CoverFutr", component: CoverFutr },
   { id: "CoverOpini", component: CoverOpini },
+  { id: "CoverKiyosaki", component: CoverKiyosaki },
+  { id: "CoverHargaSaham", component: CoverHargaSaham },
+  { id: "CoverPortofolio", component: CoverPortofolio },
+  { id: "CoverMenabung", component: CoverMenabung },
+  { id: "CoverMenabungFusi", component: CoverMenabungFusi },
+  { id: "CoverBBCA", component: CoverBBCA },
+  { id: "CoverRans", component: CoverRans },
 ];
 
 const labWide: { id: string; component: React.FC }[] = [
@@ -274,6 +296,70 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={PILOT4_FRAMES}
+      />
+      <Composition
+        id="VideoKiyosaki"
+        component={VideoKiyosaki}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={KIYOSAKI_FRAMES}
+      />
+      <Composition
+        id="VideoHargaSaham"
+        component={VideoHargaSaham}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={HARGA_FRAMES}
+      />
+      <Composition
+        id="VideoPortofolio"
+        component={VideoPortofolio}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PORTOFOLIO_FRAMES}
+      />
+      <Composition
+        id="VideoMenabung"
+        component={VideoMenabung}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={MENABUNG_FRAMES}
+      />
+      <Composition
+        id="VideoBBCA"
+        component={VideoBBCA}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={BBCA_FRAMES}
+      />
+      <Composition
+        id="VideoPortofolioV2"
+        component={VideoPortofolioV2}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={PORTOFOLIO_V2_FRAMES}
+      />
+      <Composition
+        id="VideoRans"
+        component={VideoRans}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={RANS_FRAMES}
+      />
+      <Composition
+        id="ContohF1"
+        component={ContohF1}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={CONTOH_FRAMES}
       />
       <Composition
         id="PembukaPonzi"

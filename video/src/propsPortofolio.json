@@ -1,0 +1,2937 @@
+{
+ "source_wav": "narasi-portofolio.wav",
+ "duration": 115.113,
+ "inserts": {
+  "4": 0.5,
+  "7": 0.5,
+  "10": 0.5,
+  "12": 0.5,
+  "15": 0.5,
+  "17": 0.5,
+  "18": 0.22
+ },
+ "sentences": [
+  {
+   "text": "Investor yang paling jarang membuka aplikasi investasinya sering mengalahkan investor yang paling rajin.",
+   "start": 0.0,
+   "end": 5.94,
+   "words": [
+    {
+     "text": "Investor",
+     "start": 0.0,
+     "end": 0.7
+    },
+    {
+     "text": "yang",
+     "start": 0.7,
+     "end": 0.84
+    },
+    {
+     "text": "paling",
+     "start": 0.84,
+     "end": 1.06
+    },
+    {
+     "text": "jarang",
+     "start": 1.06,
+     "end": 1.5
+    },
+    {
+     "text": "membuka",
+     "start": 1.5,
+     "end": 1.86
+    },
+    {
+     "text": "aplikasi",
+     "start": 1.86,
+     "end": 2.4
+    },
+    {
+     "text": "investasinya",
+     "start": 2.4,
+     "end": 3.16
+    },
+    {
+     "text": "sering",
+     "start": 3.16,
+     "end": 3.82
+    },
+    {
+     "text": "mengalahkan",
+     "start": 3.82,
+     "end": 4.34
+    },
+    {
+     "text": "investor",
+     "start": 4.34,
+     "end": 4.82
+    },
+    {
+     "text": "yang",
+     "start": 4.82,
+     "end": 5.04
+    },
+    {
+     "text": "paling",
+     "start": 5.04,
+     "end": 5.4
+    },
+    {
+     "text": "rajin.",
+     "start": 5.4,
+     "end": 5.94
+    }
+   ]
+  },
+  {
+   "text": "Bukan karena mereka lebih pintar, dan bukan karena mereka lebih beruntung.",
+   "start": 6.28,
+   "end": 10.1,
+   "words": [
+    {
+     "text": "Bukan",
+     "start": 6.28,
+     "end": 6.66
+    },
+    {
+     "text": "karena",
+     "start": 6.66,
+     "end": 6.96
+    },
+    {
+     "text": "mereka",
+     "start": 6.96,
+     "end": 7.14
+    },
+    {
+     "text": "lebih",
+     "start": 7.14,
+     "end": 7.46
+    },
+    {
+     "text": "pintar,",
+     "start": 7.46,
+     "end": 7.96
+    },
+    {
+     "text": "dan",
+     "start": 8.34,
+     "end": 8.42
+    },
+    {
+     "text": "bukan",
+     "start": 8.42,
+     "end": 8.7
+    },
+    {
+     "text": "karena",
+     "start": 8.7,
+     "end": 9.04
+    },
+    {
+     "text": "mereka",
+     "start": 9.04,
+     "end": 9.28
+    },
+    {
+     "text": "lebih",
+     "start": 9.28,
+     "end": 9.58
+    },
+    {
+     "text": "beruntung.",
+     "start": 9.58,
+     "end": 10.1
+    }
+   ]
+  },
+  {
+   "text": "Mereka hanya lebih jarang bertemu angka merah.",
+   "start": 10.62,
+   "end": 12.9,
+   "words": [
+    {
+     "text": "Mereka",
+     "start": 10.62,
+     "end": 11.04
+    },
+    {
+     "text": "hanya",
+     "start": 11.04,
+     "end": 11.26
+    },
+    {
+     "text": "lebih",
+     "start": 11.26,
+     "end": 11.48
+    },
+    {
+     "text": "jarang",
+     "start": 11.48,
+     "end": 11.84
+    },
+    {
+     "text": "bertemu",
+     "start": 11.84,
+     "end": 12.16
+    },
+    {
+     "text": "angka",
+     "start": 12.16,
+     "end": 12.46
+    },
+    {
+     "text": "merah.",
+     "start": 12.46,
+     "end": 12.9
+    }
+   ]
+  },
+  {
+   "text": "Kita semua pernah melakukannya: membuka portofolio sebelum tidur, di lampu merah, di sela antrean kopi, seolah harga bisa berubah karena kita menatapnya.",
+   "start": 13.98,
+   "end": 23.42,
+   "words": [
+    {
+     "text": "Kita",
+     "start": 13.98,
+     "end": 14.26
+    },
+    {
+     "text": "semua",
+     "start": 14.26,
+     "end": 14.54
+    },
+    {
+     "text": "pernah",
+     "start": 14.54,
+     "end": 14.82
+    },
+    {
+     "text": "melakukannya:",
+     "start": 14.82,
+     "end": 15.54
+    },
+    {
+     "text": "membuka",
+     "start": 16.18,
+     "end": 16.52
+    },
+    {
+     "text": "portofolio",
+     "start": 16.52,
+     "end": 17.18
+    },
+    {
+     "text": "sebelum",
+     "start": 17.18,
+     "end": 17.56
+    },
+    {
+     "text": "tidur,",
+     "start": 17.56,
+     "end": 17.94
+    },
+    {
+     "text": "di",
+     "start": 18.28,
+     "end": 18.68
+    },
+    {
+     "text": "lampu",
+     "start": 18.68,
+     "end": 18.73
+    },
+    {
+     "text": "merah,",
+     "start": 18.68,
+     "end": 19.06
+    },
+    {
+     "text": "di",
+     "start": 19.36,
+     "end": 19.68
+    },
+    {
+     "text": "sela",
+     "start": 19.68,
+     "end": 19.94
+    },
+    {
+     "text": "antrean",
+     "start": 19.94,
+     "end": 19.99
+    },
+    {
+     "text": "kopi,",
+     "start": 19.94,
+     "end": 20.44
+    },
+    {
+     "text": "seolah",
+     "start": 20.94,
+     "end": 21.36
+    },
+    {
+     "text": "harga",
+     "start": 21.36,
+     "end": 21.62
+    },
+    {
+     "text": "bisa",
+     "start": 21.62,
+     "end": 21.84
+    },
+    {
+     "text": "berubah",
+     "start": 21.84,
+     "end": 22.18
+    },
+    {
+     "text": "karena",
+     "start": 22.18,
+     "end": 22.54
+    },
+    {
+     "text": "kita",
+     "start": 22.54,
+     "end": 22.82
+    },
+    {
+     "text": "menatapnya.",
+     "start": 22.82,
+     "end": 23.42
+    }
+   ]
+  },
+  {
+   "text": "Padahal dalam setahun, hampir separuh hari perdagangan berakhir merah, bahkan di tahun ketika pasar akhirnya naik.",
+   "start": 24.08,
+   "end": 30.56,
+   "words": [
+    {
+     "text": "Padahal",
+     "start": 24.08,
+     "end": 24.62
+    },
+    {
+     "text": "dalam",
+     "start": 24.62,
+     "end": 24.8
+    },
+    {
+     "text": "setahun,",
+     "start": 24.8,
+     "end": 25.38
+    },
+    {
+     "text": "hampir",
+     "start": 25.78,
+     "end": 26.06
+    },
+    {
+     "text": "separuh",
+     "start": 26.06,
+     "end": 26.4
+    },
+    {
+     "text": "hari",
+     "start": 26.4,
+     "end": 26.58
+    },
+    {
+     "text": "perdagangan",
+     "start": 26.58,
+     "end": 27.14
+    },
+    {
+     "text": "berakhir",
+     "start": 27.14,
+     "end": 27.56
+    },
+    {
+     "text": "merah,",
+     "start": 27.56,
+     "end": 27.98
+    },
+    {
+     "text": "bahkan",
+     "start": 27.98,
+     "end": 28.64
+    },
+    {
+     "text": "di",
+     "start": 28.64,
+     "end": 29.08
+    },
+    {
+     "text": "tahun",
+     "start": 29.08,
+     "end": 29.13
+    },
+    {
+     "text": "ketika",
+     "start": 29.08,
+     "end": 29.32
+    },
+    {
+     "text": "pasar",
+     "start": 29.32,
+     "end": 29.74
+    },
+    {
+     "text": "akhirnya",
+     "start": 29.74,
+     "end": 30.14
+    },
+    {
+     "text": "naik.",
+     "start": 30.14,
+     "end": 30.56
+    }
+   ]
+  },
+  {
+   "text": "Setiap angka merah itu terasa seperti kerugian, meski kamu tidak menjual satu lembar pun.",
+   "start": 31.04,
+   "end": 36.08,
+   "words": [
+    {
+     "text": "Setiap",
+     "start": 31.04,
+     "end": 31.6
+    },
+    {
+     "text": "angka",
+     "start": 31.6,
+     "end": 31.82
+    },
+    {
+     "text": "merah",
+     "start": 31.82,
+     "end": 32.12
+    },
+    {
+     "text": "itu",
+     "start": 32.12,
+     "end": 32.32
+    },
+    {
+     "text": "terasa",
+     "start": 32.32,
+     "end": 32.62
+    },
+    {
+     "text": "seperti",
+     "start": 32.62,
+     "end": 33.0
+    },
+    {
+     "text": "kerugian,",
+     "start": 33.0,
+     "end": 33.52
+    },
+    {
+     "text": "meski",
+     "start": 34.1,
+     "end": 34.4
+    },
+    {
+     "text": "kamu",
+     "start": 34.4,
+     "end": 34.66
+    },
+    {
+     "text": "tidak",
+     "start": 34.66,
+     "end": 34.86
+    },
+    {
+     "text": "menjual",
+     "start": 34.86,
+     "end": 35.28
+    },
+    {
+     "text": "satu",
+     "start": 35.28,
+     "end": 35.56
+    },
+    {
+     "text": "lembar",
+     "start": 35.56,
+     "end": 35.86
+    },
+    {
+     "text": "pun.",
+     "start": 35.86,
+     "end": 36.08
+    }
+   ]
+  },
+  {
+   "text": "Dan kerugian memang terasa dua kali lebih menyakitkan daripada keuntungan dengan besar yang sama.",
+   "start": 37.18,
+   "end": 41.98,
+   "words": [
+    {
+     "text": "Dan",
+     "start": 37.18,
+     "end": 37.44
+    },
+    {
+     "text": "kerugian",
+     "start": 37.44,
+     "end": 37.96
+    },
+    {
+     "text": "memang",
+     "start": 37.96,
+     "end": 38.2
+    },
+    {
+     "text": "terasa",
+     "start": 38.2,
+     "end": 38.64
+    },
+    {
+     "text": "dua",
+     "start": 38.64,
+     "end": 38.92
+    },
+    {
+     "text": "kali",
+     "start": 38.92,
+     "end": 39.16
+    },
+    {
+     "text": "lebih",
+     "start": 39.16,
+     "end": 39.36
+    },
+    {
+     "text": "menyakitkan",
+     "start": 39.36,
+     "end": 39.98
+    },
+    {
+     "text": "daripada",
+     "start": 39.98,
+     "end": 40.38
+    },
+    {
+     "text": "keuntungan",
+     "start": 40.38,
+     "end": 40.98
+    },
+    {
+     "text": "dengan",
+     "start": 40.98,
+     "end": 41.16
+    },
+    {
+     "text": "besar",
+     "start": 41.16,
+     "end": 41.42
+    },
+    {
+     "text": "yang",
+     "start": 41.42,
+     "end": 41.6
+    },
+    {
+     "text": "sama.",
+     "start": 41.6,
+     "end": 41.98
+    }
+   ]
+  },
+  {
+   "text": "Maka semakin sering kamu membuka aplikasi itu, semakin sering kamu menjadwalkan rasa sakitmu sendiri.",
+   "start": 42.58,
+   "end": 48.24,
+   "words": [
+    {
+     "text": "Maka",
+     "start": 42.58,
+     "end": 42.88
+    },
+    {
+     "text": "semakin",
+     "start": 42.88,
+     "end": 43.36
+    },
+    {
+     "text": "sering",
+     "start": 43.36,
+     "end": 43.68
+    },
+    {
+     "text": "kamu",
+     "start": 43.68,
+     "end": 43.86
+    },
+    {
+     "text": "membuka",
+     "start": 43.86,
+     "end": 44.28
+    },
+    {
+     "text": "aplikasi",
+     "start": 44.28,
+     "end": 44.76
+    },
+    {
+     "text": "itu,",
+     "start": 44.76,
+     "end": 45.12
+    },
+    {
+     "text": "semakin",
+     "start": 45.58,
+     "end": 45.84
+    },
+    {
+     "text": "sering",
+     "start": 45.84,
+     "end": 46.24
+    },
+    {
+     "text": "kamu",
+     "start": 46.24,
+     "end": 46.46
+    },
+    {
+     "text": "menjadwalkan",
+     "start": 46.46,
+     "end": 47.12
+    },
+    {
+     "text": "rasa",
+     "start": 47.12,
+     "end": 47.46
+    },
+    {
+     "text": "sakitmu",
+     "start": 47.46,
+     "end": 47.76
+    },
+    {
+     "text": "sendiri.",
+     "start": 47.76,
+     "end": 48.24
+    }
+   ]
+  },
+  {
+   "text": "Rasa sakit itu tidak pernah diam. Ia berbisik menyuruhmu menjual, berpindah, melakukan sesuatu, apa pun.",
+   "start": 49.0,
+   "end": 56.42,
+   "words": [
+    {
+     "text": "Rasa",
+     "start": 49.0,
+     "end": 49.32
+    },
+    {
+     "text": "sakit",
+     "start": 49.32,
+     "end": 49.68
+    },
+    {
+     "text": "itu",
+     "start": 49.68,
+     "end": 49.88
+    },
+    {
+     "text": "tidak",
+     "start": 49.88,
+     "end": 50.1
+    },
+    {
+     "text": "pernah",
+     "start": 50.1,
+     "end": 50.28
+    },
+    {
+     "text": "diam.",
+     "start": 50.28,
+     "end": 50.64
+    },
+    {
+     "text": "Ia",
+     "start": 51.12,
+     "end": 51.32
+    },
+    {
+     "text": "berbisik",
+     "start": 51.32,
+     "end": 51.76
+    },
+    {
+     "text": "menyuruhmu",
+     "start": 51.76,
+     "end": 52.06
+    },
+    {
+     "text": "menjual,",
+     "start": 52.06,
+     "end": 52.64
+    },
+    {
+     "text": "berpindah,",
+     "start": 53.06,
+     "end": 53.64
+    },
+    {
+     "text": "melakukan",
+     "start": 53.96,
+     "end": 54.22
+    },
+    {
+     "text": "sesuatu,",
+     "start": 54.22,
+     "end": 54.72
+    },
+    {
+     "text": "apa",
+     "start": 54.72,
+     "end": 55.36
+    },
+    {
+     "text": "pun.",
+     "start": 55.36,
+     "end": 56.42
+    }
+   ]
+  },
+  {
+   "text": "Memeriksa portofolio memang terasa seperti tanggung jawab, padahal yang sedang kamu awasi bukan perusahaanmu, melainkan emosimu sendiri.",
+   "start": 56.92,
+   "end": 64.08,
+   "words": [
+    {
+     "text": "Memeriksa",
+     "start": 56.92,
+     "end": 56.97
+    },
+    {
+     "text": "portofolio",
+     "start": 56.92,
+     "end": 57.54
+    },
+    {
+     "text": "memang",
+     "start": 57.54,
+     "end": 57.74
+    },
+    {
+     "text": "terasa",
+     "start": 57.74,
+     "end": 58.18
+    },
+    {
+     "text": "seperti",
+     "start": 58.18,
+     "end": 58.48
+    },
+    {
+     "text": "tanggung",
+     "start": 58.48,
+     "end": 58.84
+    },
+    {
+     "text": "jawab,",
+     "start": 58.84,
+     "end": 59.32
+    },
+    {
+     "text": "padahal",
+     "start": 59.64,
+     "end": 60.14
+    },
+    {
+     "text": "yang",
+     "start": 60.14,
+     "end": 60.26
+    },
+    {
+     "text": "sedang",
+     "start": 60.26,
+     "end": 60.58
+    },
+    {
+     "text": "kamu",
+     "start": 60.58,
+     "end": 60.8
+    },
+    {
+     "text": "awasi",
+     "start": 60.8,
+     "end": 61.22
+    },
+    {
+     "text": "bukan",
+     "start": 61.22,
+     "end": 61.42
+    },
+    {
+     "text": "perusahaanmu,",
+     "start": 61.42,
+     "end": 62.2
+    },
+    {
+     "text": "melainkan",
+     "start": 62.68,
+     "end": 63.14
+    },
+    {
+     "text": "emosimu",
+     "start": 63.14,
+     "end": 63.48
+    },
+    {
+     "text": "sendiri.",
+     "start": 63.48,
+     "end": 64.08
+    }
+   ]
+  },
+  {
+   "text": "Peneliti perilaku keuangan menemukan pola ini sejak puluhan tahun lalu: investor yang paling sering menilai hasilnya adalah yang paling mudah menjual di saat terburuk.",
+   "start": 64.84,
+   "end": 73.26,
+   "words": [
+    {
+     "text": "Peneliti",
+     "start": 64.84,
+     "end": 65.3
+    },
+    {
+     "text": "perilaku",
+     "start": 65.3,
+     "end": 65.74
+    },
+    {
+     "text": "keuangan",
+     "start": 65.74,
+     "end": 66.14
+    },
+    {
+     "text": "menemukan",
+     "start": 66.14,
+     "end": 66.74
+    },
+    {
+     "text": "pola",
+     "start": 66.74,
+     "end": 67.02
+    },
+    {
+     "text": "ini",
+     "start": 67.02,
+     "end": 67.22
+    },
+    {
+     "text": "sejak",
+     "start": 67.22,
+     "end": 67.46
+    },
+    {
+     "text": "puluhan",
+     "start": 67.46,
+     "end": 67.84
+    },
+    {
+     "text": "tahun",
+     "start": 67.84,
+     "end": 68.1
+    },
+    {
+     "text": "lalu:",
+     "start": 68.1,
+     "end": 68.48
+    },
+    {
+     "text": "investor",
+     "start": 68.92,
+     "end": 69.42
+    },
+    {
+     "text": "yang",
+     "start": 69.42,
+     "end": 69.54
+    },
+    {
+     "text": "paling",
+     "start": 69.54,
+     "end": 69.76
+    },
+    {
+     "text": "sering",
+     "start": 69.76,
+     "end": 70.06
+    },
+    {
+     "text": "menilai",
+     "start": 70.06,
+     "end": 70.36
+    },
+    {
+     "text": "hasilnya",
+     "start": 70.36,
+     "end": 70.82
+    },
+    {
+     "text": "adalah",
+     "start": 70.82,
+     "end": 71.04
+    },
+    {
+     "text": "yang",
+     "start": 71.04,
+     "end": 71.32
+    },
+    {
+     "text": "paling",
+     "start": 71.32,
+     "end": 71.6
+    },
+    {
+     "text": "mudah",
+     "start": 71.6,
+     "end": 71.84
+    },
+    {
+     "text": "menjual",
+     "start": 71.84,
+     "end": 72.22
+    },
+    {
+     "text": "di",
+     "start": 72.22,
+     "end": 72.42
+    },
+    {
+     "text": "saat",
+     "start": 72.42,
+     "end": 72.62
+    },
+    {
+     "text": "terburuk.",
+     "start": 72.62,
+     "end": 73.26
+    }
+   ]
+  },
+  {
+   "text": "Perusahaan yang kamu miliki tidak bekerja lebih cepat karena kamu menatap grafiknya.",
+   "start": 74.46,
+   "end": 79.26,
+   "words": [
+    {
+     "text": "Perusahaan",
+     "start": 74.46,
+     "end": 75.2
+    },
+    {
+     "text": "yang",
+     "start": 75.2,
+     "end": 75.34
+    },
+    {
+     "text": "kamu",
+     "start": 75.34,
+     "end": 75.64
+    },
+    {
+     "text": "miliki",
+     "start": 75.64,
+     "end": 76.0
+    },
+    {
+     "text": "tidak",
+     "start": 76.0,
+     "end": 76.44
+    },
+    {
+     "text": "bekerja",
+     "start": 76.44,
+     "end": 76.88
+    },
+    {
+     "text": "lebih",
+     "start": 76.88,
+     "end": 77.1
+    },
+    {
+     "text": "cepat",
+     "start": 77.1,
+     "end": 77.5
+    },
+    {
+     "text": "karena",
+     "start": 77.66,
+     "end": 77.84
+    },
+    {
+     "text": "kamu",
+     "start": 77.84,
+     "end": 78.22
+    },
+    {
+     "text": "menatap",
+     "start": 78.22,
+     "end": 78.62
+    },
+    {
+     "text": "grafiknya.",
+     "start": 78.62,
+     "end": 79.26
+    }
+   ]
+  },
+  {
+   "text": "Mereka bertumbuh dalam hitungan kuartal dan tahun, sementara kamu menilai mereka dalam hitungan menit.",
+   "start": 79.76,
+   "end": 85.46,
+   "words": [
+    {
+     "text": "Mereka",
+     "start": 79.76,
+     "end": 80.04
+    },
+    {
+     "text": "bertumbuh",
+     "start": 80.04,
+     "end": 80.58
+    },
+    {
+     "text": "dalam",
+     "start": 80.58,
+     "end": 80.8
+    },
+    {
+     "text": "hitungan",
+     "start": 80.8,
+     "end": 81.3
+    },
+    {
+     "text": "kuartal",
+     "start": 81.3,
+     "end": 81.76
+    },
+    {
+     "text": "dan",
+     "start": 81.76,
+     "end": 81.9
+    },
+    {
+     "text": "tahun,",
+     "start": 81.9,
+     "end": 82.22
+    },
+    {
+     "text": "sementara",
+     "start": 82.78,
+     "end": 83.12
+    },
+    {
+     "text": "kamu",
+     "start": 83.12,
+     "end": 83.48
+    },
+    {
+     "text": "menilai",
+     "start": 83.48,
+     "end": 84.02
+    },
+    {
+     "text": "mereka",
+     "start": 84.02,
+     "end": 84.38
+    },
+    {
+     "text": "dalam",
+     "start": 84.38,
+     "end": 84.7
+    },
+    {
+     "text": "hitungan",
+     "start": 84.7,
+     "end": 85.18
+    },
+    {
+     "text": "menit.",
+     "start": 85.18,
+     "end": 85.46
+    }
+   ]
+  },
+  {
+   "text": "Jadi tetapkan jadwal membosankan untuk melihat portofoliomu: sebulan sekali, atau sekuartal sekali, lalu tutup aplikasinya.",
+   "start": 85.46,
+   "end": 94.08,
+   "words": [
+    {
+     "text": "Jadi",
+     "start": 85.46,
+     "end": 86.38
+    },
+    {
+     "text": "tetapkan",
+     "start": 86.38,
+     "end": 87.16
+    },
+    {
+     "text": "jadwal",
+     "start": 87.16,
+     "end": 87.48
+    },
+    {
+     "text": "membosankan",
+     "start": 87.48,
+     "end": 88.14
+    },
+    {
+     "text": "untuk",
+     "start": 88.14,
+     "end": 88.48
+    },
+    {
+     "text": "melihat",
+     "start": 88.48,
+     "end": 88.86
+    },
+    {
+     "text": "portofoliomu:",
+     "start": 88.86,
+     "end": 89.52
+    },
+    {
+     "text": "sebulan",
+     "start": 90.26,
+     "end": 90.56
+    },
+    {
+     "text": "sekali,",
+     "start": 90.56,
+     "end": 90.84
+    },
+    {
+     "text": "atau",
+     "start": 90.84,
+     "end": 91.48
+    },
+    {
+     "text": "sekuartal",
+     "start": 91.48,
+     "end": 92.1
+    },
+    {
+     "text": "sekali,",
+     "start": 92.1,
+     "end": 92.44
+    },
+    {
+     "text": "lalu",
+     "start": 92.92,
+     "end": 93.12
+    },
+    {
+     "text": "tutup",
+     "start": 93.12,
+     "end": 93.48
+    },
+    {
+     "text": "aplikasinya.",
+     "start": 93.48,
+     "end": 94.08
+    }
+   ]
+  },
+  {
+   "text": "Di antara dua jadwal itu, biarkan uangmu bekerja tanpa penonton.",
+   "start": 95.18,
+   "end": 98.9,
+   "words": [
+    {
+     "text": "Di",
+     "start": 95.18,
+     "end": 95.34
+    },
+    {
+     "text": "antara",
+     "start": 95.34,
+     "end": 95.76
+    },
+    {
+     "text": "dua",
+     "start": 95.76,
+     "end": 95.98
+    },
+    {
+     "text": "jadwal",
+     "start": 95.98,
+     "end": 96.26
+    },
+    {
+     "text": "itu,",
+     "start": 96.26,
+     "end": 96.72
+    },
+    {
+     "text": "biarkan",
+     "start": 96.92,
+     "end": 97.16
+    },
+    {
+     "text": "uangmu",
+     "start": 97.16,
+     "end": 97.68
+    },
+    {
+     "text": "bekerja",
+     "start": 97.68,
+     "end": 98.08
+    },
+    {
+     "text": "tanpa",
+     "start": 98.08,
+     "end": 98.54
+    },
+    {
+     "text": "penonton.",
+     "start": 98.54,
+     "end": 98.9
+    }
+   ]
+  },
+  {
+   "text": "Portofoliomu tidak kekurangan pengawasan.",
+   "start": 99.6,
+   "end": 101.58,
+   "words": [
+    {
+     "text": "Portofoliomu",
+     "start": 99.6,
+     "end": 100.18
+    },
+    {
+     "text": "tidak",
+     "start": 100.34,
+     "end": 100.64
+    },
+    {
+     "text": "kekurangan",
+     "start": 100.64,
+     "end": 101.1
+    },
+    {
+     "text": "pengawasan.",
+     "start": 101.1,
+     "end": 101.58
+    }
+   ]
+  },
+  {
+   "text": "Ia kelebihan penonton.",
+   "start": 102.56,
+   "end": 103.54,
+   "words": [
+    {
+     "text": "Ia",
+     "start": 102.56,
+     "end": 102.72
+    },
+    {
+     "text": "kelebihan",
+     "start": 102.72,
+     "end": 103.14
+    },
+    {
+     "text": "penonton.",
+     "start": 103.14,
+     "end": 103.54
+    }
+   ]
+  },
+  {
+   "text": "Simpan video ini untuk pengingat setiap kali jarimu gatal membuka aplikasi itu, dan ikuti akun ini kalau kamu ingin berinvestasi dengan kepala dingin, bukan dengan jadwal mengecek yang menyiksa.",
+   "start": 104.44,
+   "end": 114.82,
+   "words": [
+    {
+     "text": "Simpan",
+     "start": 104.44,
+     "end": 104.76
+    },
+    {
+     "text": "video",
+     "start": 104.76,
+     "end": 105.04
+    },
+    {
+     "text": "ini",
+     "start": 105.04,
+     "end": 105.3
+    },
+    {
+     "text": "untuk",
+     "start": 105.3,
+     "end": 105.6
+    },
+    {
+     "text": "pengingat",
+     "start": 105.6,
+     "end": 106.02
+    },
+    {
+     "text": "setiap",
+     "start": 106.02,
+     "end": 106.36
+    },
+    {
+     "text": "kali",
+     "start": 106.36,
+     "end": 106.62
+    },
+    {
+     "text": "jarimu",
+     "start": 106.62,
+     "end": 106.9
+    },
+    {
+     "text": "gatal",
+     "start": 106.9,
+     "end": 107.34
+    },
+    {
+     "text": "membuka",
+     "start": 107.34,
+     "end": 107.74
+    },
+    {
+     "text": "aplikasi",
+     "start": 107.74,
+     "end": 108.24
+    },
+    {
+     "text": "itu,",
+     "start": 108.24,
+     "end": 108.5
+    },
+    {
+     "text": "dan",
+     "start": 109.04,
+     "end": 109.1
+    },
+    {
+     "text": "ikuti",
+     "start": 109.1,
+     "end": 109.48
+    },
+    {
+     "text": "akun",
+     "start": 109.48,
+     "end": 109.7
+    },
+    {
+     "text": "ini",
+     "start": 109.7,
+     "end": 109.9
+    },
+    {
+     "text": "kalau",
+     "start": 109.9,
+     "end": 110.28
+    },
+    {
+     "text": "kamu",
+     "start": 110.28,
+     "end": 110.58
+    },
+    {
+     "text": "ingin",
+     "start": 110.58,
+     "end": 110.84
+    },
+    {
+     "text": "berinvestasi",
+     "start": 110.84,
+     "end": 111.5
+    },
+    {
+     "text": "dengan",
+     "start": 111.5,
+     "end": 111.8
+    },
+    {
+     "text": "kepala",
+     "start": 111.8,
+     "end": 112.14
+    },
+    {
+     "text": "dingin,",
+     "start": 112.14,
+     "end": 112.52
+    },
+    {
+     "text": "bukan",
+     "start": 112.88,
+     "end": 113.06
+    },
+    {
+     "text": "dengan",
+     "start": 113.06,
+     "end": 113.32
+    },
+    {
+     "text": "jadwal",
+     "start": 113.32,
+     "end": 113.7
+    },
+    {
+     "text": "mengecek",
+     "start": 113.7,
+     "end": 114.08
+    },
+    {
+     "text": "yang",
+     "start": 114.08,
+     "end": 114.34
+    },
+    {
+     "text": "menyiksa.",
+     "start": 114.34,
+     "end": 114.82
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "text": "Investor",
+   "start": 0.0,
+   "end": 0.7,
+   "cap": 0
+  },
+  {
+   "text": "yang",
+   "start": 0.7,
+   "end": 0.84,
+   "cap": 0
+  },
+  {
+   "text": "paling",
+   "start": 0.84,
+   "end": 1.06,
+   "cap": 0
+  },
+  {
+   "text": "jarang",
+   "start": 1.06,
+   "end": 1.5,
+   "cap": 0
+  },
+  {
+   "text": "membuka",
+   "start": 1.5,
+   "end": 1.86,
+   "cap": 0
+  },
+  {
+   "text": "aplikasi",
+   "start": 1.86,
+   "end": 2.4,
+   "cap": 0
+  },
+  {
+   "text": "investasinya",
+   "start": 2.4,
+   "end": 3.16,
+   "cap": 0
+  },
+  {
+   "text": "sering",
+   "start": 3.16,
+   "end": 3.82,
+   "cap": 0
+  },
+  {
+   "text": "mengalahkan",
+   "start": 3.82,
+   "end": 4.34,
+   "cap": 0
+  },
+  {
+   "text": "investor",
+   "start": 4.34,
+   "end": 4.82,
+   "cap": 0
+  },
+  {
+   "text": "yang",
+   "start": 4.82,
+   "end": 5.04,
+   "cap": 0
+  },
+  {
+   "text": "paling",
+   "start": 5.04,
+   "end": 5.4,
+   "cap": 0
+  },
+  {
+   "text": "rajin.",
+   "start": 5.4,
+   "end": 5.94,
+   "cap": 0
+  },
+  {
+   "text": "Bukan",
+   "start": 6.28,
+   "end": 6.66,
+   "cap": 1
+  },
+  {
+   "text": "karena",
+   "start": 6.66,
+   "end": 6.96,
+   "cap": 1
+  },
+  {
+   "text": "mereka",
+   "start": 6.96,
+   "end": 7.14,
+   "cap": 1
+  },
+  {
+   "text": "lebih",
+   "start": 7.14,
+   "end": 7.46,
+   "cap": 1
+  },
+  {
+   "text": "pintar,",
+   "start": 7.46,
+   "end": 7.96,
+   "cap": 1
+  },
+  {
+   "text": "dan",
+   "start": 8.34,
+   "end": 8.42,
+   "cap": 1
+  },
+  {
+   "text": "bukan",
+   "start": 8.42,
+   "end": 8.7,
+   "cap": 1
+  },
+  {
+   "text": "karena",
+   "start": 8.7,
+   "end": 9.04,
+   "cap": 1
+  },
+  {
+   "text": "mereka",
+   "start": 9.04,
+   "end": 9.28,
+   "cap": 1
+  },
+  {
+   "text": "lebih",
+   "start": 9.28,
+   "end": 9.58,
+   "cap": 1
+  },
+  {
+   "text": "beruntung.",
+   "start": 9.58,
+   "end": 10.1,
+   "cap": 1
+  },
+  {
+   "text": "Mereka",
+   "start": 10.62,
+   "end": 11.04,
+   "cap": 2
+  },
+  {
+   "text": "hanya",
+   "start": 11.04,
+   "end": 11.26,
+   "cap": 2
+  },
+  {
+   "text": "lebih",
+   "start": 11.26,
+   "end": 11.48,
+   "cap": 2
+  },
+  {
+   "text": "jarang",
+   "start": 11.48,
+   "end": 11.84,
+   "cap": 2
+  },
+  {
+   "text": "bertemu",
+   "start": 11.84,
+   "end": 12.16,
+   "cap": 2
+  },
+  {
+   "text": "angka",
+   "start": 12.16,
+   "end": 12.46,
+   "cap": 2
+  },
+  {
+   "text": "merah.",
+   "start": 12.46,
+   "end": 12.9,
+   "cap": 2
+  },
+  {
+   "text": "Kita",
+   "start": 13.98,
+   "end": 14.26,
+   "cap": 3
+  },
+  {
+   "text": "semua",
+   "start": 14.26,
+   "end": 14.54,
+   "cap": 3
+  },
+  {
+   "text": "pernah",
+   "start": 14.54,
+   "end": 14.82,
+   "cap": 3
+  },
+  {
+   "text": "melakukannya:",
+   "start": 14.82,
+   "end": 15.54,
+   "cap": 3
+  },
+  {
+   "text": "membuka",
+   "start": 16.18,
+   "end": 16.52,
+   "cap": 3
+  },
+  {
+   "text": "portofolio",
+   "start": 16.52,
+   "end": 17.18,
+   "cap": 3
+  },
+  {
+   "text": "sebelum",
+   "start": 17.18,
+   "end": 17.56,
+   "cap": 3
+  },
+  {
+   "text": "tidur,",
+   "start": 17.56,
+   "end": 17.94,
+   "cap": 3
+  },
+  {
+   "text": "di",
+   "start": 18.28,
+   "end": 18.68,
+   "cap": 3
+  },
+  {
+   "text": "lampu",
+   "start": 18.68,
+   "end": 18.73,
+   "cap": 3
+  },
+  {
+   "text": "merah,",
+   "start": 18.68,
+   "end": 19.06,
+   "cap": 3
+  },
+  {
+   "text": "di",
+   "start": 19.36,
+   "end": 19.68,
+   "cap": 3
+  },
+  {
+   "text": "sela",
+   "start": 19.68,
+   "end": 19.94,
+   "cap": 3
+  },
+  {
+   "text": "antrean",
+   "start": 19.94,
+   "end": 19.99,
+   "cap": 3
+  },
+  {
+   "text": "kopi,",
+   "start": 19.94,
+   "end": 20.44,
+   "cap": 3
+  },
+  {
+   "text": "seolah",
+   "start": 20.94,
+   "end": 21.36,
+   "cap": 3
+  },
+  {
+   "text": "harga",
+   "start": 21.36,
+   "end": 21.62,
+   "cap": 3
+  },
+  {
+   "text": "bisa",
+   "start": 21.62,
+   "end": 21.84,
+   "cap": 3
+  },
+  {
+   "text": "berubah",
+   "start": 21.84,
+   "end": 22.18,
+   "cap": 3
+  },
+  {
+   "text": "karena",
+   "start": 22.18,
+   "end": 22.54,
+   "cap": 3
+  },
+  {
+   "text": "kita",
+   "start": 22.54,
+   "end": 22.82,
+   "cap": 3
+  },
+  {
+   "text": "menatapnya.",
+   "start": 22.82,
+   "end": 23.42,
+   "cap": 3
+  },
+  {
+   "text": "Padahal",
+   "start": 24.08,
+   "end": 24.62,
+   "cap": 4
+  },
+  {
+   "text": "dalam",
+   "start": 24.62,
+   "end": 24.8,
+   "cap": 4
+  },
+  {
+   "text": "setahun,",
+   "start": 24.8,
+   "end": 25.38,
+   "cap": 4
+  },
+  {
+   "text": "hampir",
+   "start": 25.78,
+   "end": 26.06,
+   "cap": 4
+  },
+  {
+   "text": "separuh",
+   "start": 26.06,
+   "end": 26.4,
+   "cap": 4
+  },
+  {
+   "text": "hari",
+   "start": 26.4,
+   "end": 26.58,
+   "cap": 4
+  },
+  {
+   "text": "perdagangan",
+   "start": 26.58,
+   "end": 27.14,
+   "cap": 4
+  },
+  {
+   "text": "berakhir",
+   "start": 27.14,
+   "end": 27.56,
+   "cap": 4
+  },
+  {
+   "text": "merah,",
+   "start": 27.56,
+   "end": 27.98,
+   "cap": 4
+  },
+  {
+   "text": "bahkan",
+   "start": 27.98,
+   "end": 28.64,
+   "cap": 4
+  },
+  {
+   "text": "di",
+   "start": 28.64,
+   "end": 29.08,
+   "cap": 4
+  },
+  {
+   "text": "tahun",
+   "start": 29.08,
+   "end": 29.13,
+   "cap": 4
+  },
+  {
+   "text": "ketika",
+   "start": 29.08,
+   "end": 29.32,
+   "cap": 4
+  },
+  {
+   "text": "pasar",
+   "start": 29.32,
+   "end": 29.74,
+   "cap": 4
+  },
+  {
+   "text": "akhirnya",
+   "start": 29.74,
+   "end": 30.14,
+   "cap": 4
+  },
+  {
+   "text": "naik.",
+   "start": 30.14,
+   "end": 30.56,
+   "cap": 4
+  },
+  {
+   "text": "Setiap",
+   "start": 31.04,
+   "end": 31.6,
+   "cap": 5
+  },
+  {
+   "text": "angka",
+   "start": 31.6,
+   "end": 31.82,
+   "cap": 5
+  },
+  {
+   "text": "merah",
+   "start": 31.82,
+   "end": 32.12,
+   "cap": 5
+  },
+  {
+   "text": "itu",
+   "start": 32.12,
+   "end": 32.32,
+   "cap": 5
+  },
+  {
+   "text": "terasa",
+   "start": 32.32,
+   "end": 32.62,
+   "cap": 5
+  },
+  {
+   "text": "seperti",
+   "start": 32.62,
+   "end": 33.0,
+   "cap": 5
+  },
+  {
+   "text": "kerugian,",
+   "start": 33.0,
+   "end": 33.52,
+   "cap": 5
+  },
+  {
+   "text": "meski",
+   "start": 34.1,
+   "end": 34.4,
+   "cap": 5
+  },
+  {
+   "text": "kamu",
+   "start": 34.4,
+   "end": 34.66,
+   "cap": 5
+  },
+  {
+   "text": "tidak",
+   "start": 34.66,
+   "end": 34.86,
+   "cap": 5
+  },
+  {
+   "text": "menjual",
+   "start": 34.86,
+   "end": 35.28,
+   "cap": 5
+  },
+  {
+   "text": "satu",
+   "start": 35.28,
+   "end": 35.56,
+   "cap": 5
+  },
+  {
+   "text": "lembar",
+   "start": 35.56,
+   "end": 35.86,
+   "cap": 5
+  },
+  {
+   "text": "pun.",
+   "start": 35.86,
+   "end": 36.08,
+   "cap": 5
+  },
+  {
+   "text": "Dan",
+   "start": 37.18,
+   "end": 37.44,
+   "cap": 6
+  },
+  {
+   "text": "kerugian",
+   "start": 37.44,
+   "end": 37.96,
+   "cap": 6
+  },
+  {
+   "text": "memang",
+   "start": 37.96,
+   "end": 38.2,
+   "cap": 6
+  },
+  {
+   "text": "terasa",
+   "start": 38.2,
+   "end": 38.64,
+   "cap": 6
+  },
+  {
+   "text": "dua",
+   "start": 38.64,
+   "end": 38.92,
+   "cap": 6
+  },
+  {
+   "text": "kali",
+   "start": 38.92,
+   "end": 39.16,
+   "cap": 6
+  },
+  {
+   "text": "lebih",
+   "start": 39.16,
+   "end": 39.36,
+   "cap": 6
+  },
+  {
+   "text": "menyakitkan",
+   "start": 39.36,
+   "end": 39.98,
+   "cap": 6
+  },
+  {
+   "text": "daripada",
+   "start": 39.98,
+   "end": 40.38,
+   "cap": 6
+  },
+  {
+   "text": "keuntungan",
+   "start": 40.38,
+   "end": 40.98,
+   "cap": 6
+  },
+  {
+   "text": "dengan",
+   "start": 40.98,
+   "end": 41.16,
+   "cap": 6
+  },
+  {
+   "text": "besar",
+   "start": 41.16,
+   "end": 41.42,
+   "cap": 6
+  },
+  {
+   "text": "yang",
+   "start": 41.42,
+   "end": 41.6,
+   "cap": 6
+  },
+  {
+   "text": "sama.",
+   "start": 41.6,
+   "end": 41.98,
+   "cap": 6
+  },
+  {
+   "text": "Maka",
+   "start": 42.58,
+   "end": 42.88,
+   "cap": 7
+  },
+  {
+   "text": "semakin",
+   "start": 42.88,
+   "end": 43.36,
+   "cap": 7
+  },
+  {
+   "text": "sering",
+   "start": 43.36,
+   "end": 43.68,
+   "cap": 7
+  },
+  {
+   "text": "kamu",
+   "start": 43.68,
+   "end": 43.86,
+   "cap": 7
+  },
+  {
+   "text": "membuka",
+   "start": 43.86,
+   "end": 44.28,
+   "cap": 7
+  },
+  {
+   "text": "aplikasi",
+   "start": 44.28,
+   "end": 44.76,
+   "cap": 7
+  },
+  {
+   "text": "itu,",
+   "start": 44.76,
+   "end": 45.12,
+   "cap": 7
+  },
+  {
+   "text": "semakin",
+   "start": 45.58,
+   "end": 45.84,
+   "cap": 7
+  },
+  {
+   "text": "sering",
+   "start": 45.84,
+   "end": 46.24,
+   "cap": 7
+  },
+  {
+   "text": "kamu",
+   "start": 46.24,
+   "end": 46.46,
+   "cap": 7
+  },
+  {
+   "text": "menjadwalkan",
+   "start": 46.46,
+   "end": 47.12,
+   "cap": 7
+  },
+  {
+   "text": "rasa",
+   "start": 47.12,
+   "end": 47.46,
+   "cap": 7
+  },
+  {
+   "text": "sakitmu",
+   "start": 47.46,
+   "end": 47.76,
+   "cap": 7
+  },
+  {
+   "text": "sendiri.",
+   "start": 47.76,
+   "end": 48.24,
+   "cap": 7
+  },
+  {
+   "text": "Rasa",
+   "start": 49.0,
+   "end": 49.32,
+   "cap": 8
+  },
+  {
+   "text": "sakit",
+   "start": 49.32,
+   "end": 49.68,
+   "cap": 8
+  },
+  {
+   "text": "itu",
+   "start": 49.68,
+   "end": 49.88,
+   "cap": 8
+  },
+  {
+   "text": "tidak",
+   "start": 49.88,
+   "end": 50.1,
+   "cap": 8
+  },
+  {
+   "text": "pernah",
+   "start": 50.1,
+   "end": 50.28,
+   "cap": 8
+  },
+  {
+   "text": "diam.",
+   "start": 50.28,
+   "end": 50.64,
+   "cap": 8
+  },
+  {
+   "text": "Ia",
+   "start": 51.12,
+   "end": 51.32,
+   "cap": 8
+  },
+  {
+   "text": "berbisik",
+   "start": 51.32,
+   "end": 51.76,
+   "cap": 8
+  },
+  {
+   "text": "menyuruhmu",
+   "start": 51.76,
+   "end": 52.06,
+   "cap": 8
+  },
+  {
+   "text": "menjual,",
+   "start": 52.06,
+   "end": 52.64,
+   "cap": 8
+  },
+  {
+   "text": "berpindah,",
+   "start": 53.06,
+   "end": 53.64,
+   "cap": 8
+  },
+  {
+   "text": "melakukan",
+   "start": 53.96,
+   "end": 54.22,
+   "cap": 8
+  },
+  {
+   "text": "sesuatu,",
+   "start": 54.22,
+   "end": 54.72,
+   "cap": 8
+  },
+  {
+   "text": "apa",
+   "start": 54.72,
+   "end": 55.36,
+   "cap": 8
+  },
+  {
+   "text": "pun.",
+   "start": 55.36,
+   "end": 56.42,
+   "cap": 8
+  },
+  {
+   "text": "Memeriksa",
+   "start": 56.92,
+   "end": 56.97,
+   "cap": 9
+  },
+  {
+   "text": "portofolio",
+   "start": 56.92,
+   "end": 57.54,
+   "cap": 9
+  },
+  {
+   "text": "memang",
+   "start": 57.54,
+   "end": 57.74,
+   "cap": 9
+  },
+  {
+   "text": "terasa",
+   "start": 57.74,
+   "end": 58.18,
+   "cap": 9
+  },
+  {
+   "text": "seperti",
+   "start": 58.18,
+   "end": 58.48,
+   "cap": 9
+  },
+  {
+   "text": "tanggung",
+   "start": 58.48,
+   "end": 58.84,
+   "cap": 9
+  },
+  {
+   "text": "jawab,",
+   "start": 58.84,
+   "end": 59.32,
+   "cap": 9
+  },
+  {
+   "text": "padahal",
+   "start": 59.64,
+   "end": 60.14,
+   "cap": 9
+  },
+  {
+   "text": "yang",
+   "start": 60.14,
+   "end": 60.26,
+   "cap": 9
+  },
+  {
+   "text": "sedang",
+   "start": 60.26,
+   "end": 60.58,
+   "cap": 9
+  },
+  {
+   "text": "kamu",
+   "start": 60.58,
+   "end": 60.8,
+   "cap": 9
+  },
+  {
+   "text": "awasi",
+   "start": 60.8,
+   "end": 61.22,
+   "cap": 9
+  },
+  {
+   "text": "bukan",
+   "start": 61.22,
+   "end": 61.42,
+   "cap": 9
+  },
+  {
+   "text": "perusahaanmu,",
+   "start": 61.42,
+   "end": 62.2,
+   "cap": 9
+  },
+  {
+   "text": "melainkan",
+   "start": 62.68,
+   "end": 63.14,
+   "cap": 9
+  },
+  {
+   "text": "emosimu",
+   "start": 63.14,
+   "end": 63.48,
+   "cap": 9
+  },
+  {
+   "text": "sendiri.",
+   "start": 63.48,
+   "end": 64.08,
+   "cap": 9
+  },
+  {
+   "text": "Peneliti",
+   "start": 64.84,
+   "end": 65.3,
+   "cap": 10
+  },
+  {
+   "text": "perilaku",
+   "start": 65.3,
+   "end": 65.74,
+   "cap": 10
+  },
+  {
+   "text": "keuangan",
+   "start": 65.74,
+   "end": 66.14,
+   "cap": 10
+  },
+  {
+   "text": "menemukan",
+   "start": 66.14,
+   "end": 66.74,
+   "cap": 10
+  },
+  {
+   "text": "pola",
+   "start": 66.74,
+   "end": 67.02,
+   "cap": 10
+  },
+  {
+   "text": "ini",
+   "start": 67.02,
+   "end": 67.22,
+   "cap": 10
+  },
+  {
+   "text": "sejak",
+   "start": 67.22,
+   "end": 67.46,
+   "cap": 10
+  },
+  {
+   "text": "puluhan",
+   "start": 67.46,
+   "end": 67.84,
+   "cap": 10
+  },
+  {
+   "text": "tahun",
+   "start": 67.84,
+   "end": 68.1,
+   "cap": 10
+  },
+  {
+   "text": "lalu:",
+   "start": 68.1,
+   "end": 68.48,
+   "cap": 10
+  },
+  {
+   "text": "investor",
+   "start": 68.92,
+   "end": 69.42,
+   "cap": 10
+  },
+  {
+   "text": "yang",
+   "start": 69.42,
+   "end": 69.54,
+   "cap": 10
+  },
+  {
+   "text": "paling",
+   "start": 69.54,
+   "end": 69.76,
+   "cap": 10
+  },
+  {
+   "text": "sering",
+   "start": 69.76,
+   "end": 70.06,
+   "cap": 10
+  },
+  {
+   "text": "menilai",
+   "start": 70.06,
+   "end": 70.36,
+   "cap": 10
+  },
+  {
+   "text": "hasilnya",
+   "start": 70.36,
+   "end": 70.82,
+   "cap": 10
+  },
+  {
+   "text": "adalah",
+   "start": 70.82,
+   "end": 71.04,
+   "cap": 10
+  },
+  {
+   "text": "yang",
+   "start": 71.04,
+   "end": 71.32,
+   "cap": 10
+  },
+  {
+   "text": "paling",
+   "start": 71.32,
+   "end": 71.6,
+   "cap": 10
+  },
+  {
+   "text": "mudah",
+   "start": 71.6,
+   "end": 71.84,
+   "cap": 10
+  },
+  {
+   "text": "menjual",
+   "start": 71.84,
+   "end": 72.22,
+   "cap": 10
+  },
+  {
+   "text": "di",
+   "start": 72.22,
+   "end": 72.42,
+   "cap": 10
+  },
+  {
+   "text": "saat",
+   "start": 72.42,
+   "end": 72.62,
+   "cap": 10
+  },
+  {
+   "text": "terburuk.",
+   "start": 72.62,
+   "end": 73.26,
+   "cap": 10
+  },
+  {
+   "text": "Perusahaan",
+   "start": 74.46,
+   "end": 75.2,
+   "cap": 11
+  },
+  {
+   "text": "yang",
+   "start": 75.2,
+   "end": 75.34,
+   "cap": 11
+  },
+  {
+   "text": "kamu",
+   "start": 75.34,
+   "end": 75.64,
+   "cap": 11
+  },
+  {
+   "text": "miliki",
+   "start": 75.64,
+   "end": 76.0,
+   "cap": 11
+  },
+  {
+   "text": "tidak",
+   "start": 76.0,
+   "end": 76.44,
+   "cap": 11
+  },
+  {
+   "text": "bekerja",
+   "start": 76.44,
+   "end": 76.88,
+   "cap": 11
+  },
+  {
+   "text": "lebih",
+   "start": 76.88,
+   "end": 77.1,
+   "cap": 11
+  },
+  {
+   "text": "cepat",
+   "start": 77.1,
+   "end": 77.5,
+   "cap": 11
+  },
+  {
+   "text": "karena",
+   "start": 77.66,
+   "end": 77.84,
+   "cap": 11
+  },
+  {
+   "text": "kamu",
+   "start": 77.84,
+   "end": 78.22,
+   "cap": 11
+  },
+  {
+   "text": "menatap",
+   "start": 78.22,
+   "end": 78.62,
+   "cap": 11
+  },
+  {
+   "text": "grafiknya.",
+   "start": 78.62,
+   "end": 79.26,
+   "cap": 11
+  },
+  {
+   "text": "Mereka",
+   "start": 79.76,
+   "end": 80.04,
+   "cap": 12
+  },
+  {
+   "text": "bertumbuh",
+   "start": 80.04,
+   "end": 80.58,
+   "cap": 12
+  },
+  {
+   "text": "dalam",
+   "start": 80.58,
+   "end": 80.8,
+   "cap": 12
+  },
+  {
+   "text": "hitungan",
+   "start": 80.8,
+   "end": 81.3,
+   "cap": 12
+  },
+  {
+   "text": "kuartal",
+   "start": 81.3,
+   "end": 81.76,
+   "cap": 12
+  },
+  {
+   "text": "dan",
+   "start": 81.76,
+   "end": 81.9,
+   "cap": 12
+  },
+  {
+   "text": "tahun,",
+   "start": 81.9,
+   "end": 82.22,
+   "cap": 12
+  },
+  {
+   "text": "sementara",
+   "start": 82.78,
+   "end": 83.12,
+   "cap": 12
+  },
+  {
+   "text": "kamu",
+   "start": 83.12,
+   "end": 83.48,
+   "cap": 12
+  },
+  {
+   "text": "menilai",
+   "start": 83.48,
+   "end": 84.02,
+   "cap": 12
+  },
+  {
+   "text": "mereka",
+   "start": 84.02,
+   "end": 84.38,
+   "cap": 12
+  },
+  {
+   "text": "dalam",
+   "start": 84.38,
+   "end": 84.7,
+   "cap": 12
+  },
+  {
+   "text": "hitungan",
+   "start": 84.7,
+   "end": 85.18,
+   "cap": 12
+  },
+  {
+   "text": "menit.",
+   "start": 85.18,
+   "end": 85.46,
+   "cap": 12
+  },
+  {
+   "text": "Jadi",
+   "start": 85.46,
+   "end": 86.38,
+   "cap": 13
+  },
+  {
+   "text": "tetapkan",
+   "start": 86.38,
+   "end": 87.16,
+   "cap": 13
+  },
+  {
+   "text": "jadwal",
+   "start": 87.16,
+   "end": 87.48,
+   "cap": 13
+  },
+  {
+   "text": "membosankan",
+   "start": 87.48,
+   "end": 88.14,
+   "cap": 13
+  },
+  {
+   "text": "untuk",
+   "start": 88.14,
+   "end": 88.48,
+   "cap": 13
+  },
+  {
+   "text": "melihat",
+   "start": 88.48,
+   "end": 88.86,
+   "cap": 13
+  },
+  {
+   "text": "portofoliomu:",
+   "start": 88.86,
+   "end": 89.52,
+   "cap": 13
+  },
+  {
+   "text": "sebulan",
+   "start": 90.26,
+   "end": 90.56,
+   "cap": 13
+  },
+  {
+   "text": "sekali,",
+   "start": 90.56,
+   "end": 90.84,
+   "cap": 13
+  },
+  {
+   "text": "atau",
+   "start": 90.84,
+   "end": 91.48,
+   "cap": 13
+  },
+  {
+   "text": "sekuartal",
+   "start": 91.48,
+   "end": 92.1,
+   "cap": 13
+  },
+  {
+   "text": "sekali,",
+   "start": 92.1,
+   "end": 92.44,
+   "cap": 13
+  },
+  {
+   "text": "lalu",
+   "start": 92.92,
+   "end": 93.12,
+   "cap": 13
+  },
+  {
+   "text": "tutup",
+   "start": 93.12,
+   "end": 93.48,
+   "cap": 13
+  },
+  {
+   "text": "aplikasinya.",
+   "start": 93.48,
+   "end": 94.08,
+   "cap": 13
+  },
+  {
+   "text": "Di",
+   "start": 95.18,
+   "end": 95.34,
+   "cap": 14
+  },
+  {
+   "text": "antara",
+   "start": 95.34,
+   "end": 95.76,
+   "cap": 14
+  },
+  {
+   "text": "dua",
+   "start": 95.76,
+   "end": 95.98,
+   "cap": 14
+  },
+  {
+   "text": "jadwal",
+   "start": 95.98,
+   "end": 96.26,
+   "cap": 14
+  },
+  {
+   "text": "itu,",
+   "start": 96.26,
+   "end": 96.72,
+   "cap": 14
+  },
+  {
+   "text": "biarkan",
+   "start": 96.92,
+   "end": 97.16,
+   "cap": 14
+  },
+  {
+   "text": "uangmu",
+   "start": 97.16,
+   "end": 97.68,
+   "cap": 14
+  },
+  {
+   "text": "bekerja",
+   "start": 97.68,
+   "end": 98.08,
+   "cap": 14
+  },
+  {
+   "text": "tanpa",
+   "start": 98.08,
+   "end": 98.54,
+   "cap": 14
+  },
+  {
+   "text": "penonton.",
+   "start": 98.54,
+   "end": 98.9,
+   "cap": 14
+  },
+  {
+   "text": "Portofoliomu",
+   "start": 99.6,
+   "end": 100.18,
+   "cap": 15
+  },
+  {
+   "text": "tidak",
+   "start": 100.34,
+   "end": 100.64,
+   "cap": 15
+  },
+  {
+   "text": "kekurangan",
+   "start": 100.64,
+   "end": 101.1,
+   "cap": 15
+  },
+  {
+   "text": "pengawasan.",
+   "start": 101.1,
+   "end": 101.58,
+   "cap": 15
+  },
+  {
+   "text": "Ia",
+   "start": 102.56,
+   "end": 102.72,
+   "cap": 16
+  },
+  {
+   "text": "kelebihan",
+   "start": 102.72,
+   "end": 103.14,
+   "cap": 16
+  },
+  {
+   "text": "penonton.",
+   "start": 103.14,
+   "end": 103.54,
+   "cap": 16
+  },
+  {
+   "text": "Simpan",
+   "start": 104.44,
+   "end": 104.76,
+   "cap": 17
+  },
+  {
+   "text": "video",
+   "start": 104.76,
+   "end": 105.04,
+   "cap": 17
+  },
+  {
+   "text": "ini",
+   "start": 105.04,
+   "end": 105.3,
+   "cap": 17
+  },
+  {
+   "text": "untuk",
+   "start": 105.3,
+   "end": 105.6,
+   "cap": 17
+  },
+  {
+   "text": "pengingat",
+   "start": 105.6,
+   "end": 106.02,
+   "cap": 17
+  },
+  {
+   "text": "setiap",
+   "start": 106.02,
+   "end": 106.36,
+   "cap": 17
+  },
+  {
+   "text": "kali",
+   "start": 106.36,
+   "end": 106.62,
+   "cap": 17
+  },
+  {
+   "text": "jarimu",
+   "start": 106.62,
+   "end": 106.9,
+   "cap": 17
+  },
+  {
+   "text": "gatal",
+   "start": 106.9,
+   "end": 107.34,
+   "cap": 17
+  },
+  {
+   "text": "membuka",
+   "start": 107.34,
+   "end": 107.74,
+   "cap": 17
+  },
+  {
+   "text": "aplikasi",
+   "start": 107.74,
+   "end": 108.24,
+   "cap": 17
+  },
+  {
+   "text": "itu,",
+   "start": 108.24,
+   "end": 108.5,
+   "cap": 17
+  },
+  {
+   "text": "dan",
+   "start": 109.04,
+   "end": 109.1,
+   "cap": 17
+  },
+  {
+   "text": "ikuti",
+   "start": 109.1,
+   "end": 109.48,
+   "cap": 17
+  },
+  {
+   "text": "akun",
+   "start": 109.48,
+   "end": 109.7,
+   "cap": 17
+  },
+  {
+   "text": "ini",
+   "start": 109.7,
+   "end": 109.9,
+   "cap": 17
+  },
+  {
+   "text": "kalau",
+   "start": 109.9,
+   "end": 110.28,
+   "cap": 17
+  },
+  {
+   "text": "kamu",
+   "start": 110.28,
+   "end": 110.58,
+   "cap": 17
+  },
+  {
+   "text": "ingin",
+   "start": 110.58,
+   "end": 110.84,
+   "cap": 17
+  },
+  {
+   "text": "berinvestasi",
+   "start": 110.84,
+   "end": 111.5,
+   "cap": 17
+  },
+  {
+   "text": "dengan",
+   "start": 111.5,
+   "end": 111.8,
+   "cap": 17
+  },
+  {
+   "text": "kepala",
+   "start": 111.8,
+   "end": 112.14,
+   "cap": 17
+  },
+  {
+   "text": "dingin,",
+   "start": 112.14,
+   "end": 112.52,
+   "cap": 17
+  },
+  {
+   "text": "bukan",
+   "start": 112.88,
+   "end": 113.06,
+   "cap": 17
+  },
+  {
+   "text": "dengan",
+   "start": 113.06,
+   "end": 113.32,
+   "cap": 17
+  },
+  {
+   "text": "jadwal",
+   "start": 113.32,
+   "end": 113.7,
+   "cap": 17
+  },
+  {
+   "text": "mengecek",
+   "start": 113.7,
+   "end": 114.08,
+   "cap": 17
+  },
+  {
+   "text": "yang",
+   "start": 114.08,
+   "end": 114.34,
+   "cap": 17
+  },
+  {
+   "text": "menyiksa.",
+   "start": 114.34,
+   "end": 114.82,
+   "cap": 17
+  }
+ ]
+}
