@@ -1,1 +1,22 @@
-{"dependencies":{"@remotion/cli":"^4.0.0","@remotion/media-utils":"^4.0.0","react":"^18.3.1","react-dom":"^18.3.1","remotion":"^4.0.0"},"description":"Perakit video Shorts Wealthnest IDN — Remotion (editor utama) + HyperFrames (lapisan efek)","devDependencies":{"@types/react":"^18.3.3","hyperframes":"0.9.70","typescript":"^5.6.0"},"name":"wealthnest-video","private":true,"scripts":{"render":"remotion render src/index.ts Short out/short.mp4","studio":"remotion studio src/index.ts","typecheck":"tsc --noEmit"},"version":"0.1.0"}
+{
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.549"
+  },
+  "description": "Perakit video Shorts Wealthnest IDN — Remotion (editor utama)",
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "typescript": "^5.6.0"
+  },
+  "name": "wealthnest-video",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts Short out/short.mp4",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "version": "0.1.0"
+}
