@@ -165,6 +165,14 @@ bersifat indikatif; (3) resolusi langkah 0,005 dan penurunan skala ke
 pada komposisi keseluruhan (teks + pendukung diskala bersama); apakah
 latar ikut diskala tidak dapat dipisahkan pada latar polos referensi.
 
+**Keputusan produksi sesudah pengukuran ini (Adryan 2026-12-07 malam):**
+gerak kamera dinaikkan statusnya menjadi lapisan berdiri (hadir pada
+setiap beat kecuali ketukan diam yang disengaja) dan ditambah komponen
+geser mengikuti penempatan ilustrasi — lihat Spesifikasi target butir
+10. Keputusan itu adalah pilihan produksi pemilik kanal yang melampaui
+karakter selektif yang terukur di bagian ini, dan dicatat sebagai
+penyimpangan sadar baru, bukan sebagai temuan.
+
 ### Warna & tekstur (referensi)
 - Latar terang: putih keabu-abuan radial (pusat terang → tepi abu), tinta
   hitam pekat, SATU warna aksen lime (≈#C8F542) untuk semua sorotan.
@@ -184,31 +192,97 @@ latar ikut diskala tidak dapat dipisahkan pada latar polos referensi.
    Maksimal SATU baris PAHLAWAN per beat; rasio PAHLAWAN:STANDAR 2,2–2,7×.
 3. **Bangun kata**: kata masuk pada start ASR-nya (±0,05 dtk); durasi masuk
    0,25–0,45 dtk; TANPA stagger tetap — jeda mengikuti jeda ASR; kumulatif
-   di dalam adegan.
+   di dalam adegan. **(Keputusan produksi Adryan 2026-12-08: kumulatif
+   kini hanya di dalam KELOMPOK FRASA — lihat butir 11. Perilaku per
+   frasa sendiri punya preseden terukur di referensi: teks kartu CTA
+   beat 28 "terbangun per frasa".)**
 4. **Kosakata masuk** (saham per beat): rise+deblur untuk kata standar &
    sambung; pop overshoot (puncak 1,10–1,25×) untuk kata penekanan;
    sapuan blok aksen 0,2–0,3 dtk untuk maks. 1 kata kunci; gambar-garis
    0,4–0,6 dtk; penghitung sinkron frasa; stempel 0,25 dtk maks. 1×/adegan.
-5. **Carry-over**: kalimat baru dalam adegan yang sama → blok lama menyusut
-   0,5–0,6× + desaturasi ke abu ±45%, tetap tampil; keluar penuh hanya
-   pada pergantian adegan.
+5. **Carry-over (dua modus — amendemen produksi Adryan 2026-12-07 malam
+   menyelaraskan aturan produksi dengan perilaku terukur ini)**: kalimat
+   baru yang MASIH SATU KONTEKS → blok lama menyusut 0,5–0,6× +
+   desaturasi ke abu, BERGESER KE ATAS dan TETAP tampil sebagai konteks
+   (maksimal satu blok konteks; pola terukur beat 1→2); kalimat yang
+   membuka KONTEKS BARU atau pergantian adegan → blok lama keluar penuh
+   memakai kosakata enam jurus serah-terima, hilang sebelum blok
+   berikutnya mapan. (Aturan produksi 2026-12-06 sempat membatalkan
+   retensi ini sepenuhnya; amendemen 2026-12-07 mengembalikannya khusus
+   untuk kesinambungan konteks, dengan syarat anti-tumpuk di BRAND.md
+   Format 2 butir (g) amendemen.) **(Amendemen produksi Adryan
+   2026-12-08: satuan retensi turun ke tingkat FRASA — yang tertahan
+   maksimal frasa terakhir kalimat sebelumnya, bukan blok kalimat utuh;
+   lihat butir 11.)**
 6. **Keluar/transisi**: blur-wipe 0,35–0,5 dtk (dominan); sapuan aksen
    untuk masuk adegan konsep; potong keras ≤3 per video (kartu bab,
    memorial); dua beat berurutan tidak berbagi perlakuan keluar yang sama.
 7. **Ritme**: peristiwa mikro tiap 0,5–1,5 dtk; celah statis maks. 1,5 dtk
    (kecuali tahan dramatis yang disengaja ≤3 dtk); sediakan ≥1 elemen
    persisten bergerak per adegan untuk mengisi celah antar kata.
-8. **Pendukung**: hidup di 0,45–0,88H; foto B&W tinggi 25–35%H + kredit
-   mungil di frame; diagram menggambar diri mengikuti frasa narasinya.
+   **(Klausul napas produksi, Adryan 2026-12-08: pada level TEKS berlaku
+   pengecualian arah sebaliknya — kelompok frasa diberi waktu mapan dan
+   celah napas visual antar frame, serah-terima tidak rapat; kepadatan
+   peristiwa mikro dipenuhi gerak ilustrasi dan kamera, bukan pergantian
+   teks. Lihat butir 11.)**
+8. **Ilustrasi (pembawa setara — amendemen produksi Adryan 2026-12-07
+   malam; DINAIKKAN menjadi MENDOMINASI — amendemen produksi Adryan
+   2026-12-08)**: ilustrasi berukuran BESAR dengan bobot visual
+   MELAMPAUI blok teks yang aktif (tipografi berperan pendukung; still
+   mapan yang terbaca teks-saja = gagal, dan still yang bobot teksnya
+   melampaui ilustrasinya = gagal). Dominasi adalah KEHADIRAN visual
+   (isian, massa, detail, cakupan piksel berwarna), bukan kotak batas:
+   ilustrasi kerangka garis tipis renggang tidak dihitung dominan. Wilayah 0,45–0,88H adalah wilayah awal, bukan
+   satu-satunya rumah: posisi BERVARIASI per beat (bawah/kiri/kanan/
+   atas/tengah mengikuti komposisi beat — referensi menempatkan foto
+   ±0,31–0,63H, tanda tanya raksasa 0,16–0,46H, gelas di tengah
+   bingkai), dan dua beat berurutan tidak berbagi posisi yang sama.
+   Foto B&W tinggi 25–35%H + kredit mungil di frame. Ilustrasi mulai
+   terbangun SEDIKIT LEBIH DULU daripada kata pertama beat-nya
+   (memimpin: diagram menggambar diri membuka panggung, kata mendarat
+   pada proses yang sudah berjalan) dengan gerak yang dirancang
+   spesifik per isi, bukan pola masuk yang berulang.
 9. **Tekstur**: grain + vignette radial selalu; cakupan aksen 3–8% frame
    pada beat biasa, ≤25% hanya pada puncak wahyu.
-10. **Zoom sinematik**: push-in satu arah selama pembangunan/tahanan
-    beat, total +1–3% per beat (laju ±0,9–1,3%/dtk), easing halus
-    (smoothstep), diterapkan pada lapisan tipografi + ilustrasi;
-    pull-out lembut hanya sebagai pelepasan pada momen serah/transisi.
-    DILARANG: zoom bolak-balik/loop, zoom sebagai satu-satunya gerak
-    pada panel statis, dan zoom yang menggantikan gerak subjek
-    (lihat bagian "Zoom sinematik" untuk angka terukur dan batasnya).
+10. **Lapisan kamera (amendemen produksi Adryan 2026-12-07 malam —
+    MELAMPAUI temuan terukur, atas keputusan pemilik kanal)**: kamera
+    adalah lapisan berdiri pada setiap beat kecuali ketukan diam yang
+    disengaja: push-in satu arah selama pembangunan/tahanan beat,
+    total +1–3% per beat (laju ±0,9–1,3%/dtk), easing halus
+    (smoothstep), DITAMBAH geser (pan) lambat yang mengikuti
+    penempatan ilustrasi beat itu; diterapkan pada lapisan tipografi
+    + ilustrasi; pull-out lembut hanya sebagai pelepasan pada momen
+    serah/transisi. DILARANG: zoom bolak-balik/loop, zoom sebagai
+    satu-satunya gerak pada panel statis, dan zoom yang menggantikan
+    gerak subjek. (Catatan kejujuran: yang TERUKUR dari referensi
+    hanyalah push-in selektif +1–3% pada sebagian beat — lihat bagian
+    "Zoom sinematik" untuk angka dan batasnya; status lapisan berdiri
+    dan komponen geser adalah keputusan produksi 2026-12-07, bukan
+    temuan terukur.)
+11. **Model teks per frame: KELOMPOK FRASA (keputusan produksi Adryan
+    2026-12-08, dari audit video #11 v1 — produksi menyimpang dari
+    perilaku kumulatif-satu-frame referensi atas penilaian pemilik
+    kanal bahwa dinding teks satu kalimat terasa seperti poster
+    kampanye)**: kalimat dipecah menjadi kelompok frasa mengikuti klausa
+    dan napas narasi; satu frame hanya memuat kelompok frasa yang sedang
+    berjalan; bangun kumulatif per kata berlaku DI DALAM kelompok;
+    kelompok selesai keluar/menyusut memberi jalan sebelum kelompok
+    berikut masuk; TIDAK ada frame berisi teks satu kalimat penuh.
+    Retensi konteks berlaku pada tingkat frasa (maksimal frasa terakhir
+    kalimat sebelumnya) dan gugur bila bersaing dengan dominasi
+    ilustrasi butir 8. **Klausul ritme napas (Adryan 2026-12-08 01:23
+    WIB)**: setiap kelompok diberi waktu mapan sesudah terbangun pada
+    jeda klausa narasinya sebelum kelompok berikut masuk; gerak
+    keluar/masuk antar frame diperlambat (durasi serah frasa 0,6–0,75
+    dtk, easing in-out) dan diselingi celah napas visual; celah antar
+    frasa diukur dari timing trek final dan dilaporkan per serah-terima.
+12. **Konsistensi karakter suara (keputusan produksi Adryan 2026-12-08,
+    dari audit video #11 v1)**: trek narasi satu karakter suara konsisten
+    awal sampai akhir; jalur utama SATU TAKE PENUH; strategi segmen hanya
+    bila QC tempo memaksa, dengan pemeriksaan kontinuitas terukur
+    (laju, F0 median, centroid spektrum, energi RMS pada jendela
+    ±2,5 dtk kedua sisi sambungan) + pendengaran pada setiap sambungan;
+    sambungan yang terdengar = ambil ulang segmennya.
 
 ## Rekonsiliasi dengan studi kualitatif 2026-12-05
 
