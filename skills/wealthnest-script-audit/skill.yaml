@@ -1,0 +1,5 @@
+name: "wealthnest_script_audit"
+title: "Wealthnest Script Audit"
+description: "Write and retention-audit Wealthnest IDN short-form scripts (hook, retention, payoff) under the channel's locked BRAND.md rules, duration class, and TTS standards."
+category: "Work and knowledge"
+include_in_prompt: false
