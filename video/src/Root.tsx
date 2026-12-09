@@ -58,6 +58,10 @@ import { VideoHargaSaham, HARGA_FRAMES } from "./VideoHargaSaham";
 import { VideoPortofolio, PORTOFOLIO_FRAMES } from "./VideoPortofolio";
 import { VideoPortofolioV2, PORTOFOLIO_V2_FRAMES } from "./VideoPortofolioV2";
 import { VideoMenabung, MENABUNG_FRAMES } from "./VideoMenabung";
+import { VideoJudi, JUDI_FRAMES } from "./VideoJudi";
+import { CoverJudi } from "./CoverJudi";
+import { VideoUtangNegara, UTANG_FRAMES } from "./VideoUtangNegara";
+import { CoverUtangNegara } from "./CoverUtangNegara";
 import { VideoBBCA, BBCA_FRAMES } from "./VideoBBCA";
 import { CoverMenabung } from "./CoverMenabung";
 import { CoverMenabungFusi } from "./CoverMenabungFusi";
@@ -115,6 +119,8 @@ const labComps: { id: string; component: React.FC }[] = [
   { id: "CoverPortofolio", component: CoverPortofolio },
   { id: "CoverMenabung", component: CoverMenabung },
   { id: "CoverMenabungFusi", component: CoverMenabungFusi },
+  { id: "CoverJudi", component: CoverJudi },
+  { id: "CoverUtangNegara", component: CoverUtangNegara },
   { id: "CoverBBCA", component: CoverBBCA },
   { id: "CoverRans", component: CoverRans },
 ];
@@ -328,6 +334,22 @@ export const Root: React.FC = () => {
         height={1920}
         fps={FPS}
         durationInFrames={MENABUNG_FRAMES}
+      />
+      <Composition
+        id="VideoUtangNegara"
+        component={VideoUtangNegara}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={UTANG_FRAMES}
+      />
+      <Composition
+        id="VideoJudi"
+        component={VideoJudi}
+        width={1080}
+        height={1920}
+        fps={FPS}
+        durationInFrames={JUDI_FRAMES}
       />
       <Composition
         id="VideoBBCA"
