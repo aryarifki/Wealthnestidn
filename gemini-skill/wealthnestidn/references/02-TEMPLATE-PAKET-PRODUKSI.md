@@ -73,6 +73,7 @@ Aturan pengisiannya:
 ## I. Daftar periksa sebelum paket dikirim ke GRIM
 - [ ] Diserahkan sebagai SATU dokumen Markdown utuh dalam satu blok; bagian yang belum bisa diisi ditulis BELUM ADA + alasannya, tidak ada bagian yang hilang
 - [ ] Semua angka ada sumber + periodenya, atau ditandai PERLU VERIFIKASI GRIM
+- [ ] Kunci Vivid: naskah memuat jangkar konkret terverifikasi (benda / pecahan / harga / peristiwa nyata yang bisa dibayangkan penonton); detail konkret TIDAK dibuang demi kehati-hatian — yang belum terverifikasi ditandai PERLU VERIFIKASI GRIM dan disebut di Bagian J, bukan dihapus
 - [ ] Naskah lolos audit (hook, retensi, payoff, durasi)
 - [ ] Penutup baru, bukan daur ulang; frasa "ikuti akun ini"
 - [ ] Umpan TTS: angka dieja, "broker tep" huruf kecil, istilah selalu "Broker Tape"
