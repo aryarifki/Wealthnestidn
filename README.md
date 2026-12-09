@@ -120,7 +120,7 @@ The kit never freezes the scenes of one video into a template. Only the brand fr
 1. **Topic and format.** The topic is picked from the money psychology topic bank or from verified market data, and the format decision follows the rule above.
 2. **Script and audit gate.** The script is written sentence by sentence, one sentence per visual beat, and passes a retention audit: the first sentence states the claim itself with no meta introduction, every beat earns the next, one single takeaway governs the whole script, and an empathy beat precedes the harshest line whenever the topic touches victims of scams. Every figure is verified arithmetically, and market data is queried on the production day. The channel owner audits the script before any production step begins.
 3. **Storyboard.** Every sentence receives its visual plan in a storyboard document stored under `content/`, including archetype and variant choices, the data to show, and sound cues per beat.
-4. **Voice.** Narration is rendered with Gemini text to speech using the Orus expressive preset on the `gemini-2.5-flash-preview-tts` model and the locked documentary style prompt, chosen for varied intonation: questions lift, statements land at varied depths, and each sentence stresses its key word or number. The opening of every render is checked by speech recognition, because the style prompt text must never be spoken aloud, and all numbers in the script are spelled out as words. An approved narration take is final and is never replaced wholesale; a defective segment alone is replaced with a take selected by measured timbre distance.
+4. **Voice.** Narration is produced as one full take through the Gemini API (`voice/tts_api_penuh.py`, with `voice/tts_api_batch.py` to harvest several takes for selection) using the Orus expressive preset on the `gemini-3.8-flash-lite-tts` model and the locked documentary style prompt; the conditioning recipe and the tempo quality control every take must pass are documented in `voice/README-TTS-API.md`, chosen for varied intonation: questions lift, statements land at varied depths, and each sentence stresses its key word or number. The opening of every render is checked by speech recognition, because the style prompt text must never be spoken aloud, and all numbers in the script are spelled out as words. An approved narration take is final and is never replaced wholesale; a defective segment alone is replaced with a take selected by measured timbre distance.
 5. **Pause build.** Silence of 0.5 seconds is padded into the narration track at every scene boundary, and an opinion piece may add one dramatic pause of 0.7 to 1.0 seconds after its climax line before the closing call to action. All later timings shift with the padded track; audio is never time stretched to create a pause.
 6. **Timing props.** Word and sentence timings are derived from speech recognition on the final paused track. Recognition supplies timing only; displayed text always comes from the script.
 7. **Assembly.** The composition is assembled from the kit: brand frame, one scene per sentence range, cover wipe transitions at scene boundaries, data layers drawn programmatically from real values, and a sound cue on every motion.
@@ -129,6 +129,8 @@ The kit never freezes the scenes of one video into a template. Only the brand fr
 ### Chunked rendering and the chunk lifecycle
 
 Long renders run in chunks of 400 frames through the scripts beside the compositions, for example `render-chunks.sh` and the per video variants such as `render-chunks-opini-v3.sh`. Each finished chunk is verified by frame count and skipped on a rerun, the chunks are concatenated with FFmpeg, and an interrupted render loses at most the chunk in progress.
+
+An optional parallel path renders the same chunks on Kaggle CPUs instead of the local machine: the project ships to a private dataset, four kernels render four frame shards at once, and the chunks are concatenated locally. It measured about 2.4 times faster end to end on a 3,854 frame video, but its output is only visually identical (SSIM about 0.999), never bit identical, because encoder thread layout differs between machines. Local rendering stays the default and the only bit exact path. The generalized scripts, the account requirements (your own Kaggle account and your own `kaggle.json`), and the production lessons locked into them live in `render/kaggle/README.md`.
 
 When a video is published, its chunk folder is registered in `video/chunk-manifest.tsv` with the publication date. `cleanup-chunks.sh` deletes the chunk folders of published videos fourteen days after publication; a folder whose entry carries the never delete marker is kept permanently, and chunks of unpublished videos are never deleted. What is kept forever is the final video, the composition, the script, the props, and the voice files, so any video can be rebuilt with one full render.
 
@@ -152,16 +154,53 @@ These gates were locked after a screenshot audit of video number 7 caught defect
 
 Finished text blocks obey the read hold rule: they stay fully readable until their narration sentence ends, plus a short settle beat, and never exit mid sentence. Inside a scene the build is cumulative: typography that has appeared persists while later typography arrives, elements leave only at deliberate scene transitions, and no visual element may overlap text. Counters start together with the spoken number phrase, with anticipation of at most 0.3 seconds, land exactly on the narrated value at the end of the phrase, and run under the coin tick sound that closes with a ding on the final value. In dark scenes the render order is fixed as background, then illustration, then text, and illustrations behind text are dimmed or given a backing plate so the text always wins.
 
+## Reproducing a video from a fresh clone
+
+Everything needed to rebuild a channel video exactly is in this repository: the rulebooks, the two governing skills, the voice scripts, the component kit, the assets (fonts, backgrounds, mascot set, logos, sound library), and every composition, props file, script, storyboard, and publishing package under `content/` and `video/src/`. What is deliberately not here is listed at the end of this README: credentials, narration WAV files, and render chunks. Narration is regenerated from its script; chunks are a render cache, not a source.
+
+### Prerequisites
+
+- Node.js with npm (the Remotion toolchain in `video/`), FFmpeg and ffprobe on the PATH, and Python 3 for the voice and timing tools. Run `tools/setup.sh` once for the whisper.cpp timing toolchain.
+- Your own Gemini API key for narration. No key ships with this repository; `voice/README-TTS-API.md` shows the three ways to supply one (environment variable or a gitignored local file). Key values are never printed by the scripts and must never be committed.
+- Optional, only for the parallel render path: your own Kaggle account with the Kaggle CLI configured (`~/.kaggle/kaggle.json`). Nobody needs Kaggle to use this repository; local rendering is the default.
+
+### The rulebook map
+
+Read in this order; higher entries win any conflict.
+
+1. `BRAND.md` — the locked brand and production rules: formats, palette, voice, pauses, covers, hashtags, and the numbered production rules. Supreme over everything else.
+2. `video/KIT.md` — the component kit manual and the 25 quality gates every finished video must pass.
+3. `skills/wealthnest-script-audit/` — governs pre-production only: script writing, the retention audit, and TTS preparation.
+4. `skills/wealthnest-dynamic-illustration/` — governs motion in both formats, under BRAND.md.
+5. `gemini-skill/` — the Gemini skill package used for pre-production in the Gemini web app, with its own install README. Its BRAND and KIT reference files are copies of entries 1 and 2 and go stale when those change.
+
+### The end to end flow
+
+1. **Pre-production.** Draft the production package (script, storyboard, publishing package) with the Gemini skill or directly, following the template in `gemini-skill/wealthnestidn/references/`.
+2. **Script audit.** Run the script through `skills/wealthnest-script-audit/`: hook, retention, payoff, verified figures, duration class, then prepare the TTS variant (numbers spelled out, per the variant rules in BRAND.md). The format choice (Format 1 or Format 2) is made and recorded before production.
+3. **Voice.** Generate one full API take with `voice/tts_api_penuh.py` (Orus, `gemini-3.8-flash-lite-tts`), then pass it through the tempo and recognition quality control in `voice/README-TTS-API.md`. Pad the boundary and dramatic pauses, derive word and sentence timings from recognition on the final track, and write the props file.
+4. **Composition.** Build the composition from the kit in `video/src/kit/` under the storyboard, register it in `video/src/Root.tsx`, and typecheck.
+5. **Render.** Local chunked render (default, bit exact) or the optional Kaggle parallel path in `render/kaggle/` (faster, visually identical only). Concatenate the chunks.
+6. **Quality gates.** Run all 25 gates from `video/KIT.md` on the joined file, including the quarter second text integrity sweep (gate 25) and the silent pass. One clipped or covered glyph anywhere, transitions included, fails the video.
+7. **Cover and publishing package.** Render the cover composition, verify it at 270 by 480, and complete the publishing package under `content/` (titles, captions, 3 to 5 targeted hashtags per platform rules in BRAND.md). Publishing itself is a separate, explicit step.
+
 ## Repository layout
 
 ```
 wealthnest-tools/
 ├─ README.md          this public overview
+├─ CHANGELOG.md       dated history of the system and its rules
 ├─ BRAND.md           internal brand and production rulebook (Indonesian)
+├─ skills/            the two governing production skills (script audit, dynamic illustration)
+├─ gemini-skill/      the Gemini pre-production skill package (see its README)
+├─ render/kaggle/     optional parallel render path on Kaggle CPUs (see its README)
 ├─ LICENSE            Apache 2.0
 ├─ content/           scripts, storyboards, topic bank, hook formula bank, style studies
 ├─ voice/
-│  ├─ gemini_tts.py   Gemini narration renderer
+│  ├─ tts_api_penuh.py  production voice route: one full API take with key failover
+│  ├─ tts_api_batch.py  harvests one full take per key for tempo QC selection
+│  ├─ README-TTS-API.md  how to supply your own Gemini key and run the voice route
+│  ├─ gemini_tts.py   earlier Gemini narration renderer (archive)
 │  ├─ qc.py           voice quality control: tail energy scan plus recognition check
 │  └─ luna/           the channel owner recorded voice path on Kaggle GPU (archive era)
 ├─ tools/
@@ -208,6 +247,7 @@ Voice and timings, from the repository root, after one run of `tools/setup.sh`:
 
 ```bash
 export GEMINI_API_KEY="your key"
+python3 voice/tts_api_penuh.py content/<script>-tts.txt --outdir output/<video> --expect-sentences 20
 python3 voice/gemini_tts.py content/<script>.md --voice Orus --out output/<name>.wav
 python3 voice/qc.py <segments directory> <manifest or script>
 python3 tools/caption_timestamps.py <narration>.wav --out captions.json
