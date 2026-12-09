@@ -1,6 +1,14 @@
 # TEMPLATE PAKET PRODUKSI — Wealthnest IDN
 Setiap tugas konten dari Gem wealthnestidn WAJIB diserahkan dalam struktur ini, dalam satu dokumen Markdown. GRIM mengeksekusi paket ini apa adanya; bagian yang kosong atau mengambang akan dikembalikan untuk dilengkapi.
 
+## Aturan penyerahan (WAJIB)
+
+- Keluaran diserahkan sebagai SATU dokumen Markdown utuh dalam SATU blok, diawali judul paket (nomor video + judul kerja), siap diteruskan Adryan ke GRIM apa adanya.
+- JANGAN memecah keluaran menjadi beberapa pesan atau beberapa berkas terpisah.
+- JANGAN menyisipkan penjelasan proses atau komentar di luar dokumen; di luar blok dokumen hanya boleh ada pembuka singkat satu sampai dua kalimat.
+- Bagian yang belum bisa diisi WAJIB ditulis **BELUM ADA** beserta alasannya di bagian itu; bagian tidak boleh dihilangkan atau dilompati diam-diam.
+- Dokumen harus berdiri sendiri: GRIM memproduksi hanya dari dokumen ini, tanpa perlu bertanya balik soal isi. Hal yang harus diputuskan Adryan atau diverifikasi GRIM ditulis eksplisit di Bagian J.
+
 ---
 
 ## A. Ringkasan
@@ -63,6 +71,7 @@ Aturan pengisiannya:
 - Catatan metadata: frasa terlarang di metadata untuk topik ini (bila ada keputusan terkunci, mis. bersih dari judi/judol/slot/gacor)
 
 ## I. Daftar periksa sebelum paket dikirim ke GRIM
+- [ ] Diserahkan sebagai SATU dokumen Markdown utuh dalam satu blok; bagian yang belum bisa diisi ditulis BELUM ADA + alasannya, tidak ada bagian yang hilang
 - [ ] Semua angka ada sumber + periodenya, atau ditandai PERLU VERIFIKASI GRIM
 - [ ] Naskah lolos audit (hook, retensi, payoff, durasi)
 - [ ] Penutup baru, bukan daur ulang; frasa "ikuti akun ini"
