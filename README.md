@@ -1,8 +1,33 @@
 # Wealthnest Tools
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Stack-TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white" alt="Primary Stack: TypeScript" />
+  <img src="https://img.shields.io/badge/License-Apache--2.0-475569?style=flat-square" alt="License: Apache-2.0" />
+</p>
+
 Wealthnest Tools is the production system behind **Wealthnest IDN**, a short form education channel about money psychology, published as @Wealthnestidn on Instagram, TikTok, YouTube, and Facebook. The repository carries a video from its first script draft to a finished vertical file that is ready to upload: scripts and storyboards, voice production, a reusable Remotion component kit, chunked rendering, and the quality gates that every published video has passed.
 
 Public repository: https://github.com/aryarifki/Wealthnestidn. The code is licensed under Apache 2.0; see `LICENSE`.
+
+## Table of Contents
+
+<details>
+<summary><strong>Expand Table of Contents</strong></summary>
+
+- [What this repository is](#what-this-repository-is)
+- [The two formats](#the-two-formats)
+- [Brand system](#brand-system)
+- [The component kit](#the-component-kit)
+- [Production pipeline](#production-pipeline)
+- [Quality gates](#quality-gates)
+- [Reproducing a video from a fresh clone](#reproducing-a-video-from-a-fresh-clone)
+- [Repository layout](#repository-layout)
+- [Commands](#commands)
+- [Deliberately not in this repository](#deliberately-not-in-this-repository)
+- [Maintenance](#maintenance)
+- [Ownership and license](#ownership-and-license)
+
+</details>
 
 ## What this repository is
 
@@ -267,3 +292,7 @@ Dependabot opens weekly pull requests for the npm dependencies in `video/`, with
 ## Ownership and license
 
 The logos in `video/public/` and the editorial content in `content/` belong to the Wealthnest IDN channel. They are present as the working material of a live pipeline, not as assets for reuse: anyone who clones this repository must replace them with their own logos, scripts, and content. The code is available under the Apache 2.0 license in `LICENSE`.
+
+---
+
+<p align="center">Maintained by <a href="https://github.com/aryarifki">Arya Rifki</a> · <a href="https://avenia.my.id">avenia.my.id</a></p>
