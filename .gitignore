@@ -34,10 +34,3 @@ __pycache__/
 
 # Perpustakaan efek suara resmi (aset brand, bukan render)
 !video/public/sfx/*.wav
-
-# Berkas kunci lokal skrip voice/ (kunci API Gemini milik sendiri)
-*.keys
-*.keys.*
-gemini-keys*
-.gemini-keys*
-voice/keys*.txt

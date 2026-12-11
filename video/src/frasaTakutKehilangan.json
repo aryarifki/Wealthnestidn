@@ -1,0 +1,2838 @@
+[
+ {
+  "k": 0,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Kita",
+     "wi": 0,
+     "size": 96,
+     "flag": "pf"
+    },
+    {
+     "t": "LEBIH",
+     "wi": 1,
+     "size": 170,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "TAKUT",
+     "wi": 2,
+     "size": 190,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 3,
+     "size": 195,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 0,
+  "dari": 4,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "daripada",
+     "wi": 4,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "INGIN",
+     "wi": 5,
+     "size": 190,
+     "flag": ""
+    },
+    {
+     "t": "KAYA",
+     "wi": 6,
+     "size": 210,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 1,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Bukan",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "karena",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "kita",
+     "wi": 2,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PENGECUT",
+     "wi": 3,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 2,
+  "dari": 0,
+  "sampai": 1,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "OTAK",
+     "wi": 0,
+     "size": 200,
+     "flag": ""
+    },
+    {
+     "t": "kita",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 2,
+  "dari": 2,
+  "sampai": 4,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "memang",
+     "wi": 2,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "DIRANCANG",
+     "wi": 3,
+     "size": 185,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "BEGITU",
+     "wi": 4,
+     "size": 185,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 3,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "RUGI",
+     "wi": 0,
+     "size": 133,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "seratus",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "ribu",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 3,
+  "dari": 3,
+  "sampai": 4,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "terasa",
+     "wi": 3,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MENYAKITKAN",
+     "wi": 4,
+     "size": 81,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 4,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "UNTUNG",
+     "wi": 0,
+     "size": 125,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "seratus",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "ribu",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 4,
+  "dari": 3,
+  "sampai": 5,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "terasa",
+     "wi": 3,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "BIASA",
+     "wi": 4,
+     "size": 125,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "SAJA",
+     "wi": 5,
+     "size": 125,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 5,
+  "dari": 0,
+  "sampai": 1,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "JUMLAHNYA",
+     "wi": 0,
+     "size": 93,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "SAMA",
+     "wi": 1,
+     "size": 140,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 6,
+  "dari": 0,
+  "sampai": 0,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "RASANYA",
+     "wi": 0,
+     "size": 125,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 6,
+  "dari": 1,
+  "sampai": 3,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "tidak",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "pernah",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "SAMA",
+     "wi": 3,
+     "size": 148,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 7,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Sebab",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "bagi",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "OTAK",
+     "wi": 2,
+     "size": 140,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 7,
+  "dari": 3,
+  "sampai": 5,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 3,
+     "size": 93,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "bukan",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "sekadar",
+     "wi": 5,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 7,
+  "dari": 6,
+  "sampai": 7,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "ANGKA",
+     "wi": 6,
+     "size": 129,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "MINUS",
+     "wi": 7,
+     "size": 129,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 8,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 0,
+     "size": 93,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "adalah",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "ANCAMAN",
+     "wi": 2,
+     "size": 114,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 9,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Dan",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "ANCAMAN",
+     "wi": 1,
+     "size": 114,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "selalu",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 9,
+  "dari": 3,
+  "sampai": 5,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "DIDAHULUKAN",
+     "wi": 3,
+     "size": 83,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "daripada",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PELUANG",
+     "wi": 5,
+     "size": 125,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 10,
+  "dari": 0,
+  "sampai": 2,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Itulah",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "sebabnya",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "ORANG",
+     "wi": 2,
+     "size": 180,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 10,
+  "dari": 3,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "BERANI",
+     "wi": 3,
+     "size": 170,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "MENAHAN",
+     "wi": 4,
+     "size": 170,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KERUGIAN",
+     "wi": 5,
+     "size": 185,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "bertahun-tahun",
+     "wi": 6,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 10,
+  "dari": 7,
+  "sampai": 10,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "tapi",
+     "wi": 7,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "GEMETAR",
+     "wi": 8,
+     "size": 185,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "mengambil",
+     "wi": 9,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PELUANG",
+     "wi": 10,
+     "size": 185,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 10,
+  "dari": 11,
+  "sampai": 13,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "yang",
+     "wi": 11,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MASUK",
+     "wi": 12,
+     "size": 180,
+     "flag": ""
+    },
+    {
+     "t": "AKAL",
+     "wi": 13,
+     "size": 180,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 11,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Bukan",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "karena",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PELUANGNYA",
+     "wi": 2,
+     "size": 185,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "BURUK",
+     "wi": 3,
+     "size": 185,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 12,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Karena",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MEMBAYANGKAN",
+     "wi": 1,
+     "size": 139,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 2,
+     "size": 175,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "saja",
+     "wi": 3,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 12,
+  "dari": 4,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "SUDAH",
+     "wi": 4,
+     "size": 170,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "TERASA",
+     "wi": 5,
+     "size": 170,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "seperti",
+     "wi": 6,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 12,
+  "dari": 7,
+  "sampai": 8,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 7,
+     "size": 190,
+     "flag": "wipe"
+    }
+   ],
+   [
+    {
+     "t": "SUNGGUHAN",
+     "wi": 8,
+     "size": 190,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 13,
+  "dari": 0,
+  "sampai": 2,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Apalagi",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "saat",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "UANG",
+     "wi": 2,
+     "size": 200,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 13,
+  "dari": 3,
+  "sampai": 4,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "sedang",
+     "wi": 3,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "SEMPIT",
+     "wi": 4,
+     "size": 200,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 14,
+  "dari": 0,
+  "sampai": 2,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "TAGIHAN",
+     "wi": 0,
+     "size": 185,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "belum",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "LUNAS",
+     "wi": 2,
+     "size": 185,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 14,
+  "dari": 3,
+  "sampai": 5,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "KEBUTUHAN",
+     "wi": 3,
+     "size": 185,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "terus",
+     "wi": 4,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "DATANG",
+     "wi": 5,
+     "size": 185,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 14,
+  "dari": 6,
+  "sampai": 10,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "dan",
+     "wi": 6,
+     "size": 59,
+     "flag": "pf"
+    },
+    {
+     "t": "RUANG",
+     "wi": 7,
+     "size": 127,
+     "flag": "aksen"
+    },
+    {
+     "t": "BERPIKIR",
+     "wi": 8,
+     "size": 127,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "kita",
+     "wi": 9,
+     "size": 59,
+     "flag": "pf"
+    },
+    {
+     "t": "MENYEMPIT",
+     "wi": 10,
+     "size": 127,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 14,
+  "dari": 11,
+  "sampai": 13,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "jadi",
+     "wi": 11,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "satu",
+     "wi": 12,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "TEROWONGAN",
+     "wi": 13,
+     "size": 176,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 14,
+  "dari": 14,
+  "sampai": 16,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "BERTAHAN",
+     "wi": 14,
+     "size": 190,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "BULAN",
+     "wi": 15,
+     "size": 190,
+     "flag": ""
+    },
+    {
+     "t": "INI",
+     "wi": 16,
+     "size": 190,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 15,
+  "dari": 0,
+  "sampai": 3,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Bukan",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "karena",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "kita",
+     "wi": 2,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "tidak",
+     "wi": 3,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 15,
+  "dari": 4,
+  "sampai": 7,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "TAHU",
+     "wi": 4,
+     "size": 185,
+     "flag": ""
+    },
+    {
+     "t": "mana",
+     "wi": 5,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "yang",
+     "wi": 6,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "BENAR",
+     "wi": 7,
+     "size": 200,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 16,
+  "dari": 0,
+  "sampai": 3,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Karena",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "SEMUA",
+     "wi": 1,
+     "size": 180,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KEPUTUSAN",
+     "wi": 2,
+     "size": 190,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "terasa",
+     "wi": 3,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 16,
+  "dari": 4,
+  "sampai": 6,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "HARUS",
+     "wi": 4,
+     "size": 155,
+     "flag": "neg"
+    },
+    {
+     "t": "DIAMBIL",
+     "wi": 5,
+     "size": 155,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "SEKARANG",
+     "wi": 6,
+     "size": 168,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 16,
+  "dari": 7,
+  "sampai": 10,
+  "top": 980,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "dengan",
+     "wi": 7,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "TENAGA",
+     "wi": 8,
+     "size": 180,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "yang",
+     "wi": 9,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "TERSISA",
+     "wi": 10,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 17,
+  "dari": 0,
+  "sampai": 2,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Peneliti",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "pernah",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MENGUJI",
+     "wi": 2,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 17,
+  "dari": 3,
+  "sampai": 9,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "464",
+     "wi": 3,
+     "size": 300,
+     "flag": "wipe"
+    }
+   ],
+   [
+    {
+     "t": "PETANI",
+     "wi": 8,
+     "size": 185,
+     "flag": ""
+    },
+    {
+     "t": "TEBU",
+     "wi": 9,
+     "size": 185,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 17,
+  "dari": 10,
+  "sampai": 11,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "di",
+     "wi": 10,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "INDIA",
+     "wi": 11,
+     "size": 200,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 17,
+  "dari": 12,
+  "sampai": 15,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "sebelum",
+     "wi": 12,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "dan",
+     "wi": 13,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "SESUDAH",
+     "wi": 14,
+     "size": 190,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "PANEN",
+     "wi": 15,
+     "size": 190,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 18,
+  "dari": 0,
+  "sampai": 2,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "ORANG",
+     "wi": 0,
+     "size": 185,
+     "flag": ""
+    },
+    {
+     "t": "yang",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "SAMA",
+     "wi": 2,
+     "size": 185,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 18,
+  "dari": 3,
+  "sampai": 5,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "OTAK",
+     "wi": 3,
+     "size": 195,
+     "flag": ""
+    },
+    {
+     "t": "yang",
+     "wi": 4,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "SAMA",
+     "wi": 5,
+     "size": 195,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 19,
+  "dari": 0,
+  "sampai": 2,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Saat",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "UANG",
+     "wi": 1,
+     "size": 190,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "SEMPIT",
+     "wi": 2,
+     "size": 190,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 19,
+  "dari": 3,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "KEMAMPUAN",
+     "wi": 3,
+     "size": 180,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "BERPIKIR",
+     "wi": 4,
+     "size": 180,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "mereka",
+     "wi": 5,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "TURUN",
+     "wi": 6,
+     "size": 200,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 19,
+  "dari": 7,
+  "sampai": 11,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "setara",
+     "wi": 7,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "13",
+     "wi": 8,
+     "size": 300,
+     "flag": "wipe"
+    },
+    {
+     "t": "POIN",
+     "wi": 10,
+     "size": 170,
+     "flag": ""
+    },
+    {
+     "t": "IQ",
+     "wi": 11,
+     "size": 170,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 20,
+  "dari": 0,
+  "sampai": 2,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Seperti",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KEHILANGAN",
+     "wi": 1,
+     "size": 190,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "TIDUR",
+     "wi": 2,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 20,
+  "dari": 3,
+  "sampai": 4,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "SEMALAM",
+     "wi": 3,
+     "size": 200,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "PENUH",
+     "wi": 4,
+     "size": 200,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 21,
+  "dari": 0,
+  "sampai": 3,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Jadi",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KEPUTUSAN",
+     "wi": 1,
+     "size": 100,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KEUANGAN",
+     "wi": 2,
+     "size": 109,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "yang",
+     "wi": 3,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 21,
+  "dari": 4,
+  "sampai": 6,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "BURUK",
+     "wi": 4,
+     "size": 136,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "sering",
+     "wi": 5,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "bukan",
+     "wi": 6,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 21,
+  "dari": 7,
+  "sampai": 9,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "LAHIR",
+     "wi": 7,
+     "size": 133,
+     "flag": ""
+    },
+    {
+     "t": "dari",
+     "wi": 8,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KEBODOHAN",
+     "wi": 9,
+     "size": 97,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 22,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Ia",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "LAHIR",
+     "wi": 1,
+     "size": 133,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "dari",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 22,
+  "dari": 3,
+  "sampai": 6,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "OTAK",
+     "wi": 3,
+     "size": 136,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "yang",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KEHABISAN",
+     "wi": 5,
+     "size": 103,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "RUANG",
+     "wi": 6,
+     "size": 144,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 23,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "PINJOL",
+     "wi": 0,
+     "size": 140,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "terasa",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "seperti",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 23,
+  "dari": 3,
+  "sampai": 4,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "JALAN",
+     "wi": 3,
+     "size": 136,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KELUAR",
+     "wi": 4,
+     "size": 136,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 23,
+  "dari": 5,
+  "sampai": 8,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "karena",
+     "wi": 5,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "yang",
+     "wi": 6,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "TERLIHAT",
+     "wi": 7,
+     "size": 121,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "hanya",
+     "wi": 8,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 23,
+  "dari": 9,
+  "sampai": 10,
+  "top": 360,
+  "kiri": 90,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "PINTU",
+     "wi": 9,
+     "size": 144,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "TERDEKAT",
+     "wi": 10,
+     "size": 118,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 24,
+  "dari": 0,
+  "sampai": 1,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "KABAR",
+     "wi": 0,
+     "size": 136,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "BAIKNYA",
+     "wi": 1,
+     "size": 136,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 24,
+  "dari": 2,
+  "sampai": 4,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "RUANG",
+     "wi": 2,
+     "size": 140,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "itu",
+     "wi": 3,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "bisa",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 24,
+  "dari": 5,
+  "sampai": 6,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "DIBELI",
+     "wi": 5,
+     "size": 140,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "KEMBALI",
+     "wi": 6,
+     "size": 130,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 0,
+  "sampai": 3,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Bukan",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "dengan",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KAYA",
+     "wi": 2,
+     "size": 144,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "MENDADAK",
+     "wi": 3,
+     "size": 102,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 4,
+  "sampai": 7,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "tapi",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "dengan",
+     "wi": 5,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KELONGGARAN",
+     "wi": 6,
+     "size": 80,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "KECIL",
+     "wi": 7,
+     "size": 144,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 8,
+  "sampai": 10,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "DANA",
+     "wi": 8,
+     "size": 133,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "DARURAT",
+     "wi": 9,
+     "size": 121,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "MINI",
+     "wi": 10,
+     "size": 144,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 11,
+  "sampai": 14,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "satu",
+     "wi": 11,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "TAGIHAN",
+     "wi": 12,
+     "size": 125,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "yang",
+     "wi": 13,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "BERES",
+     "wi": 14,
+     "size": 144,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 15,
+  "sampai": 16,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "lebih",
+     "wi": 15,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "DULU",
+     "wi": 16,
+     "size": 144,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 25,
+  "dari": 17,
+  "sampai": 20,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "satu",
+     "wi": 17,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "NAPAS",
+     "wi": 18,
+     "size": 140,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "sebelum",
+     "wi": 19,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MEMUTUSKAN",
+     "wi": 20,
+     "size": 81,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 26,
+  "dari": 0,
+  "sampai": 2,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "KELONGGARAN",
+     "wi": 0,
+     "size": 80,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "KECIL",
+     "wi": 1,
+     "size": 133,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "tidak",
+     "wi": 2,
+     "size": 62,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 26,
+  "dari": 3,
+  "sampai": 4,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "MENYELESAIKAN",
+     "wi": 3,
+     "size": 70,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "SEMUANYA",
+     "wi": 4,
+     "size": 104,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 27,
+  "dari": 0,
+  "sampai": 3,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "Tapi",
+     "wi": 0,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "ia",
+     "wi": 1,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "MEMBERI",
+     "wi": 2,
+     "size": 119,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "JARAK",
+     "wi": 3,
+     "size": 144,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 27,
+  "dari": 4,
+  "sampai": 8,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "antara",
+     "wi": 4,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "RASA",
+     "wi": 5,
+     "size": 129,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "TAKUT",
+     "wi": 6,
+     "size": 129,
+     "flag": "neg"
+    }
+   ],
+   [
+    {
+     "t": "dan",
+     "wi": 7,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KEPUTUSAN",
+     "wi": 8,
+     "size": 100,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 27,
+  "dari": 9,
+  "sampai": 13,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "dan",
+     "wi": 9,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "di",
+     "wi": 10,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "JARAK",
+     "wi": 11,
+     "size": 136,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "itulah",
+     "wi": 12,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PILIHAN",
+     "wi": 13,
+     "size": 133,
+     "flag": "pos"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 27,
+  "dari": 14,
+  "sampai": 17,
+  "top": 360,
+  "kiri": 560,
+  "lebar": 430,
+  "baris": [
+   [
+    {
+     "t": "yang",
+     "wi": 14,
+     "size": 62,
+     "flag": "pf"
+    },
+    {
+     "t": "lebih",
+     "wi": 15,
+     "size": 62,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "JERNIH",
+     "wi": 16,
+     "size": 144,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "LAHIR",
+     "wi": 17,
+     "size": 144,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 28,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Karena",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "kita",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "TIDAK",
+     "wi": 2,
+     "size": 190,
+     "flag": "neg"
+    },
+    {
+     "t": "BUTUH",
+     "wi": 3,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 28,
+  "dari": 4,
+  "sampai": 7,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "OTAK",
+     "wi": 4,
+     "size": 200,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "yang",
+     "wi": 5,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "lebih",
+     "wi": 6,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "PINTAR",
+     "wi": 7,
+     "size": 195,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 29,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "Kita",
+     "wi": 0,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "BUTUH",
+     "wi": 1,
+     "size": 195,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "OTAK",
+     "wi": 2,
+     "size": 210,
+     "flag": "wipe"
+    },
+    {
+     "t": "yang",
+     "wi": 3,
+     "size": 84,
+     "flag": "pf"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 29,
+  "dari": 4,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "TIDAK",
+     "wi": 4,
+     "size": 190,
+     "flag": "pos"
+    },
+    {
+     "t": "sedang",
+     "wi": 5,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "KETAKUTAN",
+     "wi": 6,
+     "size": 205,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 0,
+  "sampai": 3,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "SIMPAN",
+     "wi": 0,
+     "size": 195,
+     "flag": "wipe"
+    },
+    {
+     "t": "ini",
+     "wi": 1,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "untuk",
+     "wi": 2,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "HARI",
+     "wi": 3,
+     "size": 195,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 4,
+  "sampai": 6,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "ketika",
+     "wi": 4,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "RASA",
+     "wi": 5,
+     "size": 180,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "TAKUT",
+     "wi": 6,
+     "size": 180,
+     "flag": "neg"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 7,
+  "sampai": 9,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "itu",
+     "wi": 7,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "DATANG",
+     "wi": 8,
+     "size": 185,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "LAGI",
+     "wi": 9,
+     "size": 185,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 10,
+  "sampai": 13,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "dan",
+     "wi": 10,
+     "size": 84,
+     "flag": "pf"
+    }
+   ],
+   [
+    {
+     "t": "IKUTI",
+     "wi": 11,
+     "size": 200,
+     "flag": "wipe"
+    },
+    {
+     "t": "AKUN",
+     "wi": 12,
+     "size": 200,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "INI",
+     "wi": 13,
+     "size": 200,
+     "flag": "aksen"
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 14,
+  "sampai": 16,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "supaya",
+     "wi": 14,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "RUANG",
+     "wi": 15,
+     "size": 190,
+     "flag": "aksen"
+    }
+   ],
+   [
+    {
+     "t": "BERPIKIRMU",
+     "wi": 16,
+     "size": 190,
+     "flag": ""
+    }
+   ]
+  ]
+ },
+ {
+  "k": 30,
+  "dari": 17,
+  "sampai": 20,
+  "top": 300,
+  "kiri": 96,
+  "lebar": 888,
+  "baris": [
+   [
+    {
+     "t": "selalu",
+     "wi": 17,
+     "size": 84,
+     "flag": "pf"
+    },
+    {
+     "t": "PUNYA",
+     "wi": 18,
+     "size": 185,
+     "flag": ""
+    }
+   ],
+   [
+    {
+     "t": "TEMPAT",
+     "wi": 19,
+     "size": 190,
+     "flag": "pos"
+    }
+   ],
+   [
+    {
+     "t": "PULANG",
+     "wi": 20,
+     "size": 190,
+     "flag": "wipe"
+    }
+   ]
+  ]
+ }
+]

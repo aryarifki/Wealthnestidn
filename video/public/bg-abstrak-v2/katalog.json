@@ -1,0 +1,931 @@
+{
+ "versi": "bg-abstrak-v2",
+ "dibuat": "2026-12-11",
+ "diperbarui": "2026-12-12",
+ "jumlah": 40,
+ "peredaman_standar_gelap": {
+  "wajib_di_komposisi": true,
+  "urutan": "background tools -> blur ringan (sudah inherent di berkas) -> scrim #141210 -> vignette radial -> tipografi/ilustrasi",
+  "blur_radius_px_1080": 18,
+  "scrim_opacity_dasar": 0.35,
+  "scrim_opacity_maks": 0.7,
+  "aturan_opacity": "Mulai 0,35; naik per 0,05 sampai kontras teks tengah dan frame >=7:1. Nilai per berkas di aset[].peredaman.scrim_opacity.",
+  "vignette": "radial, tepi digelapkan s.d. 35%",
+  "target_kontras_teks": ">=7:1 terhadap area terterang pita tengah dan seluruh frame",
+  "sumber_gelap": "tools/build-bg-gelap-tools.py (prosedural medan cahaya, 540x960); Google Flow DILARANG untuk background sejak 2026-12-12 (render Flow 26m07 vs prosedural 9m36)."
+ },
+ "aset": [
+  {
+   "berkas": "bg-terang-01.jpg",
+   "mode": "terang",
+   "motif": "titik-grid",
+   "seed": 20261228,
+   "warna": [
+    "#FFDCC2",
+    "#166534",
+    "#991B1B"
+   ],
+   "p1": 0.4782,
+   "p5": 0.7678,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9311,
+   "kontras_pola": 1.11,
+   "kontras_teks_terburuk": 8.69
+  },
+  {
+   "berkas": "bg-terang-02.jpg",
+   "mode": "terang",
+   "motif": "garis-diagonal",
+   "seed": 20261245,
+   "warna": [
+    "#166534",
+    "#8C5000",
+    "#D7C2B4"
+   ],
+   "p1": 0.4368,
+   "p5": 0.4657,
+   "p50": 0.8053,
+   "p95": 0.9029,
+   "p99": 0.9245,
+   "kontras_pola": 1.77,
+   "kontras_teks_terburuk": 8.01
+  },
+  {
+   "berkas": "bg-terang-03.jpg",
+   "mode": "terang",
+   "motif": "busur-konsentris",
+   "seed": 20261262,
+   "warna": [
+    "#166534",
+    "#84746A",
+    "#991B1B"
+   ],
+   "p1": 0.4436,
+   "p5": 0.4813,
+   "p50": 0.8371,
+   "p95": 0.9029,
+   "p99": 0.9245,
+   "kontras_pola": 1.72,
+   "kontras_teks_terburuk": 8.12
+  },
+  {
+   "berkas": "bg-terang-04.jpg",
+   "mode": "terang",
+   "motif": "gelombang",
+   "seed": 20261279,
+   "warna": [
+    "#E2D1C4",
+    "#84746A",
+    "#991B1B"
+   ],
+   "p1": 0.4527,
+   "p5": 0.4977,
+   "p50": 0.8452,
+   "p95": 0.9113,
+   "p99": 0.9245,
+   "kontras_pola": 1.66,
+   "kontras_teks_terburuk": 8.27
+  },
+  {
+   "berkas": "bg-terang-05.jpg",
+   "mode": "terang",
+   "motif": "blob",
+   "seed": 20261296,
+   "warna": [
+    "#8C5000",
+    "#FFDCC2",
+    "#E2D1C4"
+   ],
+   "p1": 0.4624,
+   "p5": 0.5152,
+   "p50": 0.6506,
+   "p95": 0.8696,
+   "p99": 0.9029,
+   "kontras_pola": 1.61,
+   "kontras_teks_terburuk": 8.43
+  },
+  {
+   "berkas": "bg-terang-06.jpg",
+   "mode": "terang",
+   "motif": "siluet-batang",
+   "seed": 20261313,
+   "warna": [
+    "#84746A",
+    "#8C5000",
+    "#166534"
+   ],
+   "p1": 0.4364,
+   "p5": 0.4695,
+   "p50": 0.8452,
+   "p95": 0.9113,
+   "p99": 0.9245,
+   "kontras_pola": 1.75,
+   "kontras_teks_terburuk": 8.0
+  },
+  {
+   "berkas": "bg-terang-07.jpg",
+   "mode": "terang",
+   "motif": "kontur-topografi",
+   "seed": 20261330,
+   "warna": [
+    "#166534",
+    "#991B1B",
+    "#E2D1C4"
+   ],
+   "p1": 0.4706,
+   "p5": 0.5539,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9311,
+   "kontras_pola": 1.51,
+   "kontras_teks_terburuk": 8.57
+  },
+  {
+   "berkas": "bg-terang-08.jpg",
+   "mode": "terang",
+   "motif": "kotak-catur",
+   "seed": 20261347,
+   "warna": [
+    "#D7C2B4",
+    "#FFDCC2",
+    "#8C5000"
+   ],
+   "p1": 0.4813,
+   "p5": 0.5099,
+   "p50": 0.8053,
+   "p95": 0.901,
+   "p99": 0.9245,
+   "kontras_pola": 1.63,
+   "kontras_teks_terburuk": 8.74
+  },
+  {
+   "berkas": "bg-terang-09.jpg",
+   "mode": "terang",
+   "motif": "cincin",
+   "seed": 20261364,
+   "warna": [
+    "#E2D1C4",
+    "#84746A",
+    "#991B1B"
+   ],
+   "p1": 0.4751,
+   "p5": 0.5285,
+   "p50": 0.8452,
+   "p95": 0.9113,
+   "p99": 0.9245,
+   "kontras_pola": 1.58,
+   "kontras_teks_terburuk": 8.64
+  },
+  {
+   "berkas": "bg-terang-10.jpg",
+   "mode": "terang",
+   "motif": "tanda-tambah",
+   "seed": 20261381,
+   "warna": [
+    "#8C5000",
+    "#166534",
+    "#FFDCC2"
+   ],
+   "p1": 0.483,
+   "p5": 0.7187,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9311,
+   "kontras_pola": 1.19,
+   "kontras_teks_terburuk": 8.77
+  },
+  {
+   "berkas": "bg-terang-11.jpg",
+   "mode": "terang",
+   "motif": "segitiga",
+   "seed": 20261398,
+   "warna": [
+    "#991B1B",
+    "#D7C2B4",
+    "#8C5000"
+   ],
+   "p1": 0.4566,
+   "p5": 0.5109,
+   "p50": 0.8452,
+   "p95": 0.9113,
+   "p99": 0.9251,
+   "kontras_pola": 1.62,
+   "kontras_teks_terburuk": 8.34
+  },
+  {
+   "berkas": "bg-terang-12.jpg",
+   "mode": "terang",
+   "motif": "heksagon",
+   "seed": 20261415,
+   "warna": [
+    "#E2D1C4",
+    "#8C5000",
+    "#FFDCC2"
+   ],
+   "p1": 0.4468,
+   "p5": 0.4863,
+   "p50": 0.8434,
+   "p95": 0.9029,
+   "p99": 0.9245,
+   "kontras_pola": 1.7,
+   "kontras_teks_terburuk": 8.17
+  },
+  {
+   "berkas": "bg-terang-13.jpg",
+   "mode": "terang",
+   "motif": "lengkung-bebas",
+   "seed": 20261432,
+   "warna": [
+    "#D7C2B4",
+    "#166534",
+    "#84746A"
+   ],
+   "p1": 0.4703,
+   "p5": 0.5335,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9305,
+   "kontras_pola": 1.56,
+   "kontras_teks_terburuk": 8.56
+  },
+  {
+   "berkas": "bg-terang-14.jpg",
+   "mode": "terang",
+   "motif": "cincin-putus",
+   "seed": 20261449,
+   "warna": [
+    "#166534",
+    "#FFDCC2",
+    "#991B1B"
+   ],
+   "p1": 0.4647,
+   "p5": 0.5416,
+   "p50": 0.8528,
+   "p95": 0.9113,
+   "p99": 0.9305,
+   "kontras_pola": 1.54,
+   "kontras_teks_terburuk": 8.47
+  },
+  {
+   "berkas": "bg-terang-15.jpg",
+   "mode": "terang",
+   "motif": "arsir-silang",
+   "seed": 20261466,
+   "warna": [
+    "#FFDCC2",
+    "#84746A",
+    "#166534"
+   ],
+   "p1": 0.4489,
+   "p5": 0.4937,
+   "p50": 0.8452,
+   "p95": 0.9053,
+   "p99": 0.9245,
+   "kontras_pola": 1.68,
+   "kontras_teks_terburuk": 8.21
+  },
+  {
+   "berkas": "bg-terang-16.jpg",
+   "mode": "terang",
+   "motif": "tangga-step",
+   "seed": 20261483,
+   "warna": [
+    "#E2D1C4",
+    "#84746A",
+    "#8C5000"
+   ],
+   "p1": 0.4611,
+   "p5": 0.5256,
+   "p50": 0.8509,
+   "p95": 0.9113,
+   "p99": 0.9251,
+   "kontras_pola": 1.58,
+   "kontras_teks_terburuk": 8.41
+  },
+  {
+   "berkas": "bg-terang-17.jpg",
+   "mode": "terang",
+   "motif": "lingkaran-tumpang",
+   "seed": 20261500,
+   "warna": [
+    "#8C5000",
+    "#84746A",
+    "#166534"
+   ],
+   "p1": 0.5141,
+   "p5": 0.5478,
+   "p50": 0.6452,
+   "p95": 0.8614,
+   "p99": 0.8969,
+   "kontras_pola": 1.52,
+   "kontras_teks_terburuk": 9.28
+  },
+  {
+   "berkas": "bg-terang-18.jpg",
+   "mode": "terang",
+   "motif": "pita-diagonal",
+   "seed": 20261517,
+   "warna": [
+    "#991B1B",
+    "#166534",
+    "#D7C2B4"
+   ],
+   "p1": 0.5055,
+   "p5": 0.5354,
+   "p50": 0.8371,
+   "p95": 0.9029,
+   "p99": 0.9245,
+   "kontras_pola": 1.56,
+   "kontras_teks_terburuk": 9.14
+  },
+  {
+   "berkas": "bg-terang-19.jpg",
+   "mode": "terang",
+   "motif": "grid-perspektif",
+   "seed": 20261534,
+   "warna": [
+    "#FFDCC2",
+    "#8C5000",
+    "#D7C2B4"
+   ],
+   "p1": 0.4755,
+   "p5": 0.5413,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9305,
+   "kontras_pola": 1.54,
+   "kontras_teks_terburuk": 8.65
+  },
+  {
+   "berkas": "bg-terang-20.jpg",
+   "mode": "terang",
+   "motif": "percikan-titik",
+   "seed": 20261551,
+   "warna": [
+    "#D7C2B4",
+    "#991B1B",
+    "#E2D1C4"
+   ],
+   "p1": 0.4698,
+   "p5": 0.5637,
+   "p50": 0.8533,
+   "p95": 0.9113,
+   "p99": 0.9311,
+   "kontras_pola": 1.49,
+   "kontras_teks_terburuk": 8.55
+  },
+  {
+   "berkas": "bg-gelap-01.jpg",
+   "mode": "gelap",
+   "motif": "gumpalan-kaca-cair",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261249,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 18355,
+   "kontras_teks_mentah_tengah": 3.7,
+   "kontras_teks_mentah_frame": 3.15,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.5,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.72,
+   "kontras_teks_teredam_frame": 7.06,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-02.jpg",
+   "mode": "gelap",
+   "motif": "pita-cahaya",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261286,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 19999,
+   "kontras_teks_mentah_tengah": 2.77,
+   "kontras_teks_mentah_frame": 2.37,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.6,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.88,
+   "kontras_teks_teredam_frame": 7.31,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-03.jpg",
+   "mode": "gelap",
+   "motif": "gelembung-kaca",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261323,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 17359,
+   "kontras_teks_mentah_tengah": 4.41,
+   "kontras_teks_mentah_frame": 4.06,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.44,
+   "kontras_teks_teredam_frame": 7.05,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-04.jpg",
+   "mode": "gelap",
+   "motif": "aurora-lembut",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261360,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 16134,
+   "kontras_teks_mentah_tengah": 3.67,
+   "kontras_teks_mentah_frame": 3.47,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.5,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.71,
+   "kontras_teks_teredam_frame": 7.48,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-05.jpg",
+   "mode": "gelap",
+   "motif": "gelombang-sutra",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261397,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 17105,
+   "kontras_teks_mentah_tengah": 4.47,
+   "kontras_teks_mentah_frame": 4.44,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.5,
+   "kontras_teks_teredam_frame": 7.46,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-06.jpg",
+   "mode": "gelap",
+   "motif": "kolam-warna",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261434,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 13565,
+   "kontras_teks_mentah_tengah": 3.55,
+   "kontras_teks_mentah_frame": 2.41,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.6,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 8.81,
+   "kontras_teks_teredam_frame": 7.37,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-07.jpg",
+   "mode": "gelap",
+   "motif": "cincin-halo",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261471,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 14987,
+   "kontras_teks_mentah_tengah": 4.8,
+   "kontras_teks_mentah_frame": 4.31,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.83,
+   "kontras_teks_teredam_frame": 7.33,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-08.jpg",
+   "mode": "gelap",
+   "motif": "kristal-cair",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261508,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 20283,
+   "kontras_teks_mentah_tengah": 4.43,
+   "kontras_teks_mentah_frame": 4.4,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.46,
+   "kontras_teks_teredam_frame": 7.43,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-09.jpg",
+   "mode": "gelap",
+   "motif": "kabut-berwarna",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261545,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 7987,
+   "kontras_teks_mentah_tengah": 6.96,
+   "kontras_teks_mentah_frame": 6.39,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.35,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 9.36,
+   "kontras_teks_teredam_frame": 8.88,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-10.jpg",
+   "mode": "gelap",
+   "motif": "tetesan-kaca",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261582,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 17694,
+   "kontras_teks_mentah_tengah": 2.99,
+   "kontras_teks_mentah_frame": 3.08,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.55,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.49,
+   "kontras_teks_teredam_frame": 7.6,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-11.jpg",
+   "mode": "gelap",
+   "motif": "pusaran-kaca",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261619,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 11309,
+   "kontras_teks_mentah_tengah": 5.11,
+   "kontras_teks_mentah_frame": 5.17,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.35,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.69,
+   "kontras_teks_teredam_frame": 7.74,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-12.jpg",
+   "mode": "gelap",
+   "motif": "lapisan-kaca",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261656,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 17354,
+   "kontras_teks_mentah_tengah": 3.06,
+   "kontras_teks_mentah_frame": 2.78,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.55,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.58,
+   "kontras_teks_teredam_frame": 7.2,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-13.jpg",
+   "mode": "gelap",
+   "motif": "sungai-cahaya",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261693,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 13511,
+   "kontras_teks_mentah_tengah": 2.84,
+   "kontras_teks_mentah_frame": 2.58,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.6,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.97,
+   "kontras_teks_teredam_frame": 7.61,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-14.jpg",
+   "mode": "gelap",
+   "motif": "gelembung-dalam",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261730,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 9880,
+   "kontras_teks_mentah_tengah": 7.49,
+   "kontras_teks_mentah_frame": 3.76,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.45,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 10.55,
+   "kontras_teks_teredam_frame": 7.24,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-15.jpg",
+   "mode": "gelap",
+   "motif": "asap-sutra",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261767,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 11969,
+   "kontras_teks_mentah_tengah": 4.68,
+   "kontras_teks_mentah_frame": 4.31,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.72,
+   "kontras_teks_teredam_frame": 7.33,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-16.jpg",
+   "mode": "gelap",
+   "motif": "kubah-kaca",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261804,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 9566,
+   "kontras_teks_mentah_tengah": 3.9,
+   "kontras_teks_mentah_frame": 3.85,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.45,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.39,
+   "kontras_teks_teredam_frame": 7.33,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-17.jpg",
+   "mode": "gelap",
+   "motif": "danau-malam",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261841,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 13555,
+   "kontras_teks_mentah_tengah": 5.8,
+   "kontras_teks_mentah_frame": 5.52,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.35,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 8.35,
+   "kontras_teks_teredam_frame": 8.09,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-18.jpg",
+   "mode": "gelap",
+   "motif": "prisma-lembut",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261878,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 10533,
+   "kontras_teks_mentah_tengah": 4.24,
+   "kontras_teks_mentah_frame": 4.19,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.4,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 7.25,
+   "kontras_teks_teredam_frame": 7.2,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-19.jpg",
+   "mode": "gelap",
+   "motif": "bukit-kabut",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261915,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 12550,
+   "kontras_teks_mentah_tengah": 3.18,
+   "kontras_teks_mentah_frame": 2.32,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.6,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 8.39,
+   "kontras_teks_teredam_frame": 7.23,
+   "qc_lulus_teredam": true
+  },
+  {
+   "berkas": "bg-gelap-20.jpg",
+   "mode": "gelap",
+   "motif": "inti-energi",
+   "sumber": "tools sendiri (prosedural medan cahaya)",
+   "generator": "tools/build-bg-gelap-tools.py",
+   "seed": 20261952,
+   "tanggal_generate": "2026-12-12",
+   "biaya_kredit": 0,
+   "dimensi_produksi": [
+    540,
+    960
+   ],
+   "catatan_dimensi": "540x960 setengah resolusi, di-upscale halus komposisi ke 1080x1920; background blur/redup, render cepat.",
+   "ukuran_byte": 13281,
+   "kontras_teks_mentah_tengah": 3.79,
+   "kontras_teks_mentah_frame": 2.75,
+   "peredaman": {
+    "scrim_warna": "#141210",
+    "scrim_opacity": 0.55,
+    "blur_radius_px_1080": 18,
+    "vignette": "radial, tepi digelapkan s.d. 35%"
+   },
+   "kontras_teks_teredam_tengah": 8.43,
+   "kontras_teks_teredam_frame": 7.18,
+   "qc_lulus_teredam": true
+  }
+ ],
+ "benchmark_render": {
+  "chunk_uji": "VideoTakutKehilangan frame 400-799 (400 frame), A/B berurutan mesin sama 2026-12-12",
+  "flow_detik": 121.6,
+  "tools_detik": 81.3,
+  "flow_detik_per_frame": 0.304,
+  "tools_detik_per_frame": 0.203,
+  "proyeksi_3733_frame_menit": {
+   "flow": 18.9,
+   "tools": 12.7
+  },
+  "catatan": "Load mesin bersama render Vexy saat benchmark; angka absolut terpengaruh beban, rasio A/B berurutan yang sahih. Catatan historis: v4 Flow 26m07, v3 prosedural 9m36 pada beban lebih ringan."
+ }
+}
