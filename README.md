@@ -1,19 +1,42 @@
-# Wealthnest Tools
+# jaritangan.studio — Wealthnest Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Stack-TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white" alt="Primary Stack: TypeScript" />
   <img src="https://img.shields.io/badge/License-Apache--2.0-475569?style=flat-square" alt="License: Apache-2.0" />
 </p>
 
-Wealthnest Tools is the production system behind **Wealthnest IDN**, a short form education channel about money psychology, published as @Wealthnestidn on Instagram, TikTok, YouTube, and Facebook. The repository carries a video from its first script draft to a finished vertical file that is ready to upload: scripts and storyboards, voice production, a reusable Remotion component kit, chunked rendering, and the quality gates that every published video has passed.
+Repo ini adalah sistem produksi di balik **jaritangan.studio**, kanal
+edukasi psikologi uang format pendek. Brand-nya sudah rebrand total dari
+Wealthnest IDN menjadi jaritangan.studio pada Desember 2026; nama repo
+tetap `Wealthnestidn` sebagai nama historisnya. Repo ini membawa satu video
+dari draf naskah pertama sampai berkas vertikal final yang siap unggah:
+naskah dan storyboard, produksi suara, kit komponen Remotion yang bisa
+dipakai ulang, render per chunk, dan gerbang mutu yang dilewati setiap
+video terbit.
 
-Public repository: https://github.com/aryarifki/Wealthnestidn. The code is licensed under Apache 2.0; see `LICENSE`.
+Halaman project: [avenia.my.id/jaritangan-studio](https://avenia.my.id/jaritangan-studio/).
+Repo publik: https://github.com/aryarifki/Wealthnestidn. Kode berlisensi
+Apache 2.0; lihat `LICENSE`.
+
+## Kanal resmi
+
+| Platform | Alamat | Status |
+| --- | --- | --- |
+| Instagram | [@jaritangan.studio](https://www.instagram.com/jaritangan.studio/) | Nama tampil "jaritangan.studio \| Psikologi Uang", logo sidik jari |
+| YouTube | [@jaritangan.studio](https://www.youtube.com/@jaritangan.studio) | Nama kanal "jaritangan.studio \| Psikologi Uang", avatar dan banner logo sidik jari |
+| Facebook | [facebook.com/jaritangan.studio](https://www.facebook.com/jaritangan.studio/) | Username, avatar, dan sampul sudah jaritangan.studio; nama tampil Page masih "Wealthnest Indonesia Channel" menunggu permintaan perubahan nama lama selesai |
+| TikTok | @wealthnestidn | Masih memakai username lama |
+
+Seri **Kaya Tapi Bohong** adalah seri di dalam jaritangan.studio yang
+sedang disiapkan, membedah gaya hidup yang terlihat kaya padahal ditopang
+cicilan dan kebutuhan status. Seri ini belum tayang sebagai seri.
 
 ## Table of Contents
 
 <details>
 <summary><strong>Expand Table of Contents</strong></summary>
 
+- [Kanal resmi](#kanal-resmi)
 - [What this repository is](#what-this-repository-is)
 - [The two formats](#the-two-formats)
 - [Brand system](#brand-system)
@@ -33,7 +56,7 @@ Public repository: https://github.com/aryarifki/Wealthnestidn. The code is licen
 
 The channel publishes one kind of video: a vertical education short of about one hundred seconds that explains one money psychology idea with verified numbers. Production is written as code. Narration is synthesized, timing comes from speech recognition on the final audio, and every visual element is a React component in a Remotion composition, so a finished video can be rebuilt exactly from the files in this repository.
 
-The binding production rules live in two internal rulebooks written in Indonesian: `BRAND.md` at the repository root and `video/KIT.md` for the component kit. This README is the public English overview. It describes the system as it operates today and never overrides the rulebooks.
+The binding production rules live in two internal rulebooks written in Indonesian: `BRAND.md` at the repository root and `video/KIT.md` for the component kit. This README is the public overview; the channel status above is current as of 17 December 2026, and the technical sections below describe the production system. It never overrides the rulebooks.
 
 ## The two formats
 
@@ -95,13 +118,19 @@ Dark mode:
 
 ### Layout and safe zone
 
-Branding sits at the top center for every format: the logo mark, black on light scenes and white on dark scenes, with a strip of Instagram, TikTok, and YouTube icons and the handle @wealthnestidn directly under it at 0.4 opacity. The main content block lives in the middle band of the frame, its top edge between about 26 and 32 percent of frame height and its center between about 42 and 48 percent. An accent progress bar runs along the bottom edge. Chapter numbers are banned in every format.
+Branding sits at the top center for every format: the logo mark, black on light scenes and white on dark scenes, with a strip of Instagram, TikTok, and YouTube icons and the handle @jaritangan.studio directly under it at 0.4 opacity. (TikTok itself still carries the old @wealthnestidn username; see Kanal resmi above.) The main content block lives in the middle band of the frame, its top edge between about 26 and 32 percent of frame height and its center between about 42 and 48 percent. An accent progress bar runs along the bottom edge. Chapter numbers are banned in every format.
 
 Platform interface elements overlay the edges of a vertical video, so all essential typography and elements keep inside a strict safe zone on the 1080 by 1920 canvas: the content box runs from x 90 to x 990, nothing essential sits below y 1530, and the lower right action rail stays free of essential text. Decorative backgrounds may fill the whole frame; text may not leave the box.
 
 ### Logo, fonts, and sound
 
-The master logo is a gold letter W drawn with compass and ruler geometry and an infinity mark at its center, used for avatars and profiles. Inside videos the logo appears only in black and white, from `logo-mark-black.png` and `logo-mark-white.png` in `video/public/`; the light or dark scene decides which one renders.
+Logo kanal sejak rebrand adalah ikon sidik jari hitam dalam blok putih
+bersudut terpangkas di latar hitam, dipakai sebagai avatar Instagram,
+YouTube, dan Facebook, dengan lockup "jaritangan / .studio" untuk banner
+dan sampul. Logo lama Wealthnest (huruf W emas) pensiun sebagai identitas
+kanal. Di dalam video, tanda logo tampil hitam-putih dari
+`logo-mark-black.png` dan `logo-mark-white.png` di `video/public/`; adegan
+terang atau gelap menentukan mana yang dirender.
 
 Format 1 text uses Baloo for banners, titles, large numbers, and captions, with Plus Jakarta Sans for body text and labels. Format 2 uses Anton and Playfair Display Italic as described above.
 
@@ -291,7 +320,7 @@ Dependabot opens weekly pull requests for the npm dependencies in `video/`, with
 
 ## Ownership and license
 
-The logos in `video/public/` and the editorial content in `content/` belong to the Wealthnest IDN channel. They are present as the working material of a live pipeline, not as assets for reuse: anyone who clones this repository must replace them with their own logos, scripts, and content. The code is available under the Apache 2.0 license in `LICENSE`.
+The logos in `video/public/` and the editorial content in `content/` belong to the jaritangan.studio channel (formerly Wealthnest IDN). They are present as the working material of a live pipeline, not as assets for reuse: anyone who clones this repository must replace them with their own logos, scripts, and content. The code is available under the Apache 2.0 license in `LICENSE`.
 
 ---
 
