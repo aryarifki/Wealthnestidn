@@ -276,7 +276,6 @@ wealthnest-tools/
 ├─ BRAND.md           internal brand and production rulebook (Indonesian)
 ├─ skills/            retired Wealthnest era skills (superseded; see Workflow + skills)
 ├─ gemini-skill/      the Gemini pre-production skill package (see its README)
-├─ render/kaggle/     optional parallel render path on Kaggle CPUs (see its README)
 ├─ LICENSE            Apache 2.0
 ├─ content/           scripts, storyboards, topic bank, hook formula bank, style studies
 ├─ voice/
