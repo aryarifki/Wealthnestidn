@@ -7,7 +7,7 @@
 
 Repo ini adalah sistem produksi di balik **jaritangan.studio**, kanal
 edukasi psikologi uang format pendek. Brand-nya sudah rebrand total dari
-Wealthnest IDN menjadi jaritangan.studio pada Desember 2026; nama repo
+Wealthnest IDN menjadi jaritangan.studio pada 17 Desember 2026; nama repo
 tetap `Wealthnestidn` sebagai nama historisnya. Repo ini membawa satu video
 dari draf naskah pertama sampai berkas vertikal final yang siap unggah:
 naskah dan storyboard, produksi suara, kit komponen Remotion yang bisa
@@ -27,9 +27,9 @@ Apache 2.0; lihat `LICENSE`.
 | Facebook | [facebook.com/jaritangan.studio](https://www.facebook.com/jaritangan.studio/) | Username, avatar, dan sampul sudah jaritangan.studio; nama tampil Page masih "Wealthnest Indonesia Channel" menunggu permintaan perubahan nama lama selesai |
 | TikTok | @wealthnestidn | Masih memakai username lama |
 
-Seri **Kaya Tapi Bohong** adalah seri di dalam jaritangan.studio yang
-sedang disiapkan, membedah gaya hidup yang terlihat kaya padahal ditopang
-cicilan dan kebutuhan status. Seri ini belum tayang sebagai seri.
+Seri **Kaya Tapi Bohong** adalah seri di dalam jaritangan.studio,
+membedah gaya hidup yang terlihat kaya padahal ditopang cicilan dan
+kebutuhan status; nama seri ini bukan nama kanal.
 
 ## Table of Contents
 
@@ -38,7 +38,8 @@ cicilan dan kebutuhan status. Seri ini belum tayang sebagai seri.
 
 - [Kanal resmi](#kanal-resmi)
 - [What this repository is](#what-this-repository-is)
-- [The two formats](#the-two-formats)
+- [Workflow + skills](#workflow--skills)
+- [The three formats](#the-three-formats)
 - [Brand system](#brand-system)
 - [The component kit](#the-component-kit)
 - [Production pipeline](#production-pipeline)
@@ -56,11 +57,29 @@ cicilan dan kebutuhan status. Seri ini belum tayang sebagai seri.
 
 The channel publishes one kind of video: a vertical education short of about one hundred seconds that explains one money psychology idea with verified numbers. Production is written as code. Narration is synthesized, timing comes from speech recognition on the final audio, and every visual element is a React component in a Remotion composition, so a finished video can be rebuilt exactly from the files in this repository.
 
-The binding production rules live in two internal rulebooks written in Indonesian: `BRAND.md` at the repository root and `video/KIT.md` for the component kit. This README is the public overview; the channel status above is current as of 17 December 2026, and the technical sections below describe the production system. It never overrides the rulebooks.
+The binding production rules live in two internal rulebooks written in Indonesian: `BRAND.md` at the repository root and `video/KIT.md` for the component kit. This README is the public overview; the channel status above is current as of 30 December 2026, and the technical sections below describe the production system. It never overrides the rulebooks.
 
-## The two formats
+## Workflow + skills
 
-Every video is produced in one of two locked formats. The format is chosen before production starts, with a written recommendation that weighs topic fit, data strength, variety against the previous video, and production cost. The channel owner makes the final call.
+This project runs as a workflow plus an agent skill, two layers with
+different jobs. This repository is the workflow: `BRAND.md`, `video/KIT.md`,
+the Remotion code, the tools, the voice route, and the per video artifacts.
+The skill, `jaritangan-studio` (created 30 December 2026), is the
+instruction layer for whichever agent runs a production: the locked rules,
+the verdict gates, and the order of work, pointing back to this repository
+and to the channel status notes instead of copying episode state. The
+workflow without the skill can drift from the locked rules; the skill
+without the workflow has no pipeline to execute.
+
+The older Wealthnest era skills are retired as entry points.
+`wealthnest-script-audit` was deleted on 30 December 2026, its content
+covered by the new skill and `BRAND.md`. `wealthnest-dynamic-illustration`
+is superseded and kept only as a technical reference for its motion
+primitive catalogue.
+
+## The three formats
+
+Every video is produced in one of three locked formats. Before any production the agent asks which format and actively recommends one, with a written recommendation that weighs topic fit, data strength, variety against the previous video, and production cost. The channel owner makes the final call.
 
 ### Format 1, Mascot
 
@@ -80,11 +99,22 @@ Format 2 is a kinetic typography documentary style. Typography itself is the sta
 
 Large words use Anton and small connective words use Playfair Display Italic. Public domain black and white photographs with a small credit inside the frame may support a scene. Every motion in Format 2 carries a sound cue, finished text blocks stay readable until their sentence ends, and typography that has appeared persists inside a scene until the deliberate scene transition.
 
+### Format 4, Dynamic Data Infographic
+
+Format 4 (locked 19 December 2026, already used in production, for example
+the December 2026 dividend and online lending videos) is a full dynamic
+data infographic: no mascot and no pure kinetic typography stage. The stage
+is a navy gradient background with a fine grid, animated data elements that
+build cumulatively on each narration beat, a running ticker label below the
+safe zone, and a small source citation at the lower right in the exact form
+"source: <source name>". It is the format of choice when the story is
+carried by verified numbers that deserve to be seen moving, not just heard.
+
 ## Brand system
 
 ### The Terminal palette
 
-The official palette is the Terminal palette, taken from the channel companion site terminal.avenia.my.id, a warm Material 3 scheme with a light mode and a dark mode. It replaced every earlier palette for both formats. Every text and background pair below is measured to pass WCAG AA contrast, and no colour value is adjusted locally.
+The official palette is the Terminal palette, taken from the channel companion site terminal.avenia.my.id, a warm Material 3 scheme with a light mode and a dark mode. It replaced every earlier palette for all formats. Every text and background pair below is measured to pass WCAG AA contrast, and no colour value is adjusted locally.
 
 Light mode:
 
@@ -118,7 +148,7 @@ Dark mode:
 
 ### Layout and safe zone
 
-Branding sits at the top center for every format: the logo mark, black on light scenes and white on dark scenes, with a strip of Instagram, TikTok, and YouTube icons and the handle @jaritangan.studio directly under it at 0.4 opacity. (TikTok itself still carries the old @wealthnestidn username; see Kanal resmi above.) The main content block lives in the middle band of the frame, its top edge between about 26 and 32 percent of frame height and its center between about 42 and 48 percent. An accent progress bar runs along the bottom edge. Chapter numbers are banned in every format.
+Branding inside the video is a small watermark at the top right only: the fingerprint logo lockup with the name jaritangan.studio. There is no intro; an intro after the hook is a Vexy rule and applying it here is a scope error. (TikTok itself still carries the old @wealthnestidn username; see Kanal resmi above.) The main content block lives in the middle band of the frame, its top edge between about 26 and 32 percent of frame height and its center between about 42 and 48 percent. An accent progress bar runs along the bottom edge. Chapter numbers are banned in every format.
 
 Platform interface elements overlay the edges of a vertical video, so all essential typography and elements keep inside a strict safe zone on the 1080 by 1920 canvas: the content box runs from x 90 to x 990, nothing essential sits below y 1530, and the lower right action rail stays free of essential text. Decorative backgrounds may fill the whole frame; text may not leave the box.
 
@@ -134,7 +164,7 @@ terang atau gelap menentukan mana yang dirender.
 
 Format 1 text uses Baloo for banners, titles, large numbers, and captions, with Plus Jakarta Sans for body text and labels. Format 2 uses Anton and Playfair Display Italic as described above.
 
-Both formats share one music bed, `musik-latar.wav`, looped at low volume under the narration, and one official sound effects library in `video/public/sfx/`, synthesized programmatically by `tools/build_sfx.py` and free of licensing restrictions. Motion without a sound cue is treated as a production defect.
+The backsound is generated per video with Flow Music, dynamic per chapter; if a generated bed does not fit, a new one is generated instead of forcing it. The old Vox music assets were deleted on 17 December 2026 and must not be used. One official sound effects library lives in `video/public/sfx/`; every sound effect that airs must have a clean licence recorded per file, CC0 preferred. Motion without a sound cue is treated as a production defect.
 
 ### Captions, Format 1 only
 
@@ -172,19 +202,19 @@ The kit never freezes the scenes of one video into a template. Only the brand fr
 ## Production pipeline
 
 1. **Topic and format.** The topic is picked from the money psychology topic bank or from verified market data, and the format decision follows the rule above.
-2. **Script and audit gate.** The script is written sentence by sentence, one sentence per visual beat, and passes a retention audit: the first sentence states the claim itself with no meta introduction, every beat earns the next, one single takeaway governs the whole script, and an empathy beat precedes the harshest line whenever the topic touches victims of scams. Every figure is verified arithmetically, and market data is queried on the production day. The channel owner audits the script before any production step begins.
+2. **Script and audit gate.** Scripts follow the ruanganpsikologi pattern: a wound or status hook in the first two seconds, a memorable concept label, a numbered list, a save bait with a series hook, a one word comment call to action, and a series promise in the caption, rejecting manipulation and unanchored claims; exactly one save invitation per video. The script is written sentence by sentence, one sentence per visual beat, and passes a retention audit: the first sentence states the claim itself with no meta introduction, every beat earns the next, one single takeaway governs the whole script, and an empathy beat precedes the harshest line whenever the topic touches victims of scams. Every figure is verified arithmetically, and market data is queried on the production day. The channel owner audits the script before any production step begins.
 3. **Storyboard.** Every sentence receives its visual plan in a storyboard document stored under `content/`, including archetype and variant choices, the data to show, and sound cues per beat.
-4. **Voice.** Narration is produced as one full take through the Gemini API (`voice/tts_api_penuh.py`, with `voice/tts_api_batch.py` to harvest several takes for selection) using the Orus expressive preset on the `gemini-3.8-flash-lite-tts` model and the locked documentary style prompt; the conditioning recipe and the tempo quality control every take must pass are documented in `voice/README-TTS-API.md`, chosen for varied intonation: questions lift, statements land at varied depths, and each sentence stresses its key word or number. The opening of every render is checked by speech recognition, because the style prompt text must never be spoken aloud, and all numbers in the script are spelled out as words. An approved narration take is final and is never replaced wholesale; a defective segment alone is replaced with a take selected by measured timbre distance.
-5. **Pause build.** Silence of 0.5 seconds is padded into the narration track at every scene boundary, and an opinion piece may add one dramatic pause of 0.7 to 1.0 seconds after its climax line before the closing call to action. All later timings shift with the padded track; audio is never time stretched to create a pause.
+4. **Voice.** Narration is produced as one single generate, sent straight to the channel owner without an agent audit, through the Gemini API (`voice/tts_api_penuh.py`) using the Orus expressive preset on the `gemini-3.8-flash-lite-tts` model and the locked documentary style prompt; the conditioning recipe and the tempo quality control every take must pass are documented in `voice/README-TTS-API.md`, chosen for varied intonation: questions lift, statements land at varied depths, and each sentence stresses its key word or number. The opening of every render is checked by speech recognition, because the style prompt text must never be spoken aloud, and all numbers in the script are spelled out as words. An approved narration take is final and is never replaced wholesale; a defective segment alone is replaced with a take selected by measured timbre distance.
+5. **Pause build.** The universal voice pause rule (locked 15 December 2026, all formats) inserts silence from the real word alignment before any verdict or render: +0.70 seconds after the opening sentence, +0.45 seconds at sentence and section boundaries, and +0.65 seconds before the closing sentence, on top of the natural pauses. Insertion points sit at the true end of speech, machine verified; audio is never time stretched, and a raw take without the pauses is not a final candidate. The first spoken words must match the first script sentence exactly, with no director's notes tail.
 6. **Timing props.** Word and sentence timings are derived from speech recognition on the final paused track. Recognition supplies timing only; displayed text always comes from the script.
 7. **Assembly.** The composition is assembled from the kit: brand frame, one scene per sentence range, cover wipe transitions at scene boundaries, data layers drawn programmatically from real values, and a sound cue on every motion.
-8. **Quality control and render.** Stills first quality control, then the chunked render described below, then a full decode verification of the finished file.
+8. **Quality control and render.** Stills first quality control, then the chunked render described below on the official render worker (InstaBox, with the main VM as backup), then a full decode verification of the finished file. On screen text is viewer text only: beat, scene, file, or production labels never appear in a frame, transitions included.
 
 ### Chunked rendering and the chunk lifecycle
 
 Long renders run in chunks of 400 frames through the scripts beside the compositions, for example `render-chunks.sh` and the per video variants such as `render-chunks-opini-v3.sh`. Each finished chunk is verified by frame count and skipped on a rerun, the chunks are concatenated with FFmpeg, and an interrupted render loses at most the chunk in progress.
 
-An optional parallel path renders the same chunks on Kaggle CPUs instead of the local machine: the project ships to a private dataset, four kernels render four frame shards at once, and the chunks are concatenated locally. It measured about 2.4 times faster end to end on a 3,854 frame video, but its output is only visually identical (SSIM about 0.999), never bit identical, because encoder thread layout differs between machines. Local rendering stays the default and the only bit exact path. The generalized scripts, the account requirements (your own Kaggle account and your own `kaggle.json`), and the production lessons locked into them live in `render/kaggle/README.md`.
+The official render worker is InstaBox (locked 21 December 2026), with the main VM as backup; other machines render only on the channel owner's explicit per production order. Render speed never trades against quality.
 
 When a video is published, its chunk folder is registered in `video/chunk-manifest.tsv` with the publication date. `cleanup-chunks.sh` deletes the chunk folders of published videos fourteen days after publication; a folder whose entry carries the never delete marker is kept permanently, and chunks of unpublished videos are never deleted. What is kept forever is the final video, the composition, the script, the props, and the voice files, so any video can be rebuilt with one full render.
 
@@ -210,13 +240,13 @@ Finished text blocks obey the read hold rule: they stay fully readable until the
 
 ## Reproducing a video from a fresh clone
 
-Everything needed to rebuild a channel video exactly is in this repository: the rulebooks, the two governing skills, the voice scripts, the component kit, the assets (fonts, backgrounds, mascot set, logos, sound library), and every composition, props file, script, storyboard, and publishing package under `content/` and `video/src/`. What is deliberately not here is listed at the end of this README: credentials, narration WAV files, and render chunks. Narration is regenerated from its script; chunks are a render cache, not a source.
+Everything needed to rebuild a channel video exactly is in this repository: the rulebooks, the voice scripts, the component kit, the assets (fonts, backgrounds, mascot set, logos, sound library), and every composition, props file, script, storyboard, and publishing package under `content/` and `video/src/`. What is deliberately not here is listed at the end of this README: credentials, narration WAV files, and render chunks. Narration is regenerated from its script; chunks are a render cache, not a source.
 
 ### Prerequisites
 
 - Node.js with npm (the Remotion toolchain in `video/`), FFmpeg and ffprobe on the PATH, and Python 3 for the voice and timing tools. Run `tools/setup.sh` once for the whisper.cpp timing toolchain.
 - Your own Gemini API key for narration. No key ships with this repository; `voice/README-TTS-API.md` shows the three ways to supply one (environment variable or a gitignored local file). Key values are never printed by the scripts and must never be committed.
-- Optional, only for the parallel render path: your own Kaggle account with the Kaggle CLI configured (`~/.kaggle/kaggle.json`). Nobody needs Kaggle to use this repository; local rendering is the default.
+- Rendering runs on the official render worker with the main VM as backup; a fresh clone can render locally with the same chunked scripts.
 
 ### The rulebook map
 
@@ -224,19 +254,18 @@ Read in this order; higher entries win any conflict.
 
 1. `BRAND.md` — the locked brand and production rules: formats, palette, voice, pauses, covers, hashtags, and the numbered production rules. Supreme over everything else.
 2. `video/KIT.md` — the component kit manual and the 25 quality gates every finished video must pass.
-3. `skills/wealthnest-script-audit/` — governs pre-production only: script writing, the retention audit, and TTS preparation.
-4. `skills/wealthnest-dynamic-illustration/` — governs motion in both formats, under BRAND.md.
-5. `gemini-skill/` — the Gemini skill package used for pre-production in the Gemini web app, with its own install README. Its BRAND and KIT reference files are copies of entries 1 and 2 and go stale when those change.
+3. The `jaritangan-studio` agent skill — the instruction layer described above: locked rules, verdict gates, and order of work for every production. It replaces the retired Wealthnest era skills; `wealthnest-script-audit` was deleted on 30 December 2026 and `wealthnest-dynamic-illustration` remains only as a motion primitive reference.
+4. `gemini-skill/` — the Gemini skill package used for pre-production in the Gemini web app, with its own install README. Its BRAND and KIT reference files are copies of entries 1 and 2 and go stale when those change.
 
 ### The end to end flow
 
 1. **Pre-production.** Draft the production package (script, storyboard, publishing package) with the Gemini skill or directly, following the template in `gemini-skill/wealthnestidn/references/`.
-2. **Script audit.** Run the script through `skills/wealthnest-script-audit/`: hook, retention, payoff, verified figures, duration class, then prepare the TTS variant (numbers spelled out, per the variant rules in BRAND.md). The format choice (Format 1 or Format 2) is made and recorded before production.
-3. **Voice.** Generate one full API take with `voice/tts_api_penuh.py` (Orus, `gemini-3.8-flash-lite-tts`), then pass it through the tempo and recognition quality control in `voice/README-TTS-API.md`. Pad the boundary and dramatic pauses, derive word and sentence timings from recognition on the final track, and write the props file.
+2. **Script audit.** Audit the script under the `jaritangan-studio` skill: hook, retention, payoff, verified figures, duration class, then prepare the TTS variant (numbers spelled out, per the variant rules in BRAND.md). The format choice (Format 1, 2, or 4) is asked, recommended, decided by the channel owner, and recorded before production.
+3. **Voice.** Generate one full API take with `voice/tts_api_penuh.py` (Orus, `gemini-3.8-flash-lite-tts`), then pass it through the tempo and recognition quality control in `voice/README-TTS-API.md`. Insert the universal voice pauses (+0.70 opening, +0.45 boundaries, +0.65 before the closing), derive word and sentence timings from recognition on the final track, and write the props file.
 4. **Composition.** Build the composition from the kit in `video/src/kit/` under the storyboard, register it in `video/src/Root.tsx`, and typecheck.
-5. **Render.** Local chunked render (default, bit exact) or the optional Kaggle parallel path in `render/kaggle/` (faster, visually identical only). Concatenate the chunks.
+5. **Render.** Chunked render on the official render worker (InstaBox; main VM backup). Concatenate the chunks.
 6. **Quality gates.** Run all 25 gates from `video/KIT.md` on the joined file, including the quarter second text integrity sweep (gate 25) and the silent pass. One clipped or covered glyph anywhere, transitions included, fails the video.
-7. **Cover and publishing package.** Render the cover composition, verify it at 270 by 480, and complete the publishing package under `content/` (titles, captions, 3 to 5 targeted hashtags per platform rules in BRAND.md). Publishing itself is a separate, explicit step.
+7. **Cover and publishing package.** Render the cover composition, verify it at 270 by 480, and complete the publishing package under `content/` (titles, captions, 3 to 5 targeted hashtags). Instagram and Facebook publish simultaneously as one crosspost, verified on both surfaces with two URLs reported; a follow up Page upload happens only when the crosspost provably did not go through. Publishing itself is a separate, explicit step.
 
 ## Repository layout
 
@@ -245,7 +274,7 @@ wealthnest-tools/
 ├─ README.md          this public overview
 ├─ CHANGELOG.md       dated history of the system and its rules
 ├─ BRAND.md           internal brand and production rulebook (Indonesian)
-├─ skills/            the two governing production skills (script audit, dynamic illustration)
+├─ skills/            retired Wealthnest era skills (superseded; see Workflow + skills)
 ├─ gemini-skill/      the Gemini pre-production skill package (see its README)
 ├─ render/kaggle/     optional parallel render path on Kaggle CPUs (see its README)
 ├─ LICENSE            Apache 2.0
@@ -316,7 +345,7 @@ python3 tools/caption_timestamps.py <narration>.wav --out captions.json
 
 ## Maintenance
 
-Dependabot opens weekly pull requests for the npm dependencies in `video/`, with the Remotion packages grouped into a single group, and updates land only through reviewed pull requests. `tools/check-updates.sh` reports installed against latest versions for npm, yt-dlp, whisper.cpp, and FFmpeg; it reports only and applies nothing.
+The Remotion toolchain in `video/` is at 4.0.552 (30 December 2026). Dependabot opens weekly pull requests for the npm dependencies in `video/`, with the Remotion packages grouped into a single group, and updates land only through reviewed pull requests. `tools/check-updates.sh` reports installed against latest versions for npm, yt-dlp, whisper.cpp, and FFmpeg; it reports only and applies nothing.
 
 ## Ownership and license
 
